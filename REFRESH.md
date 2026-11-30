@@ -293,3 +293,11 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   whose `timeline` names a step the news tab has since overtaken is the cheapest correction there is: grep news.json for the row's
   vendor before each run. Also, inl.gov now serves a bot-verification page to headless Playwright (supersedes the 10-21 note), and a
   merged-twice source on `policy/licensing` passed every gate until `NoDuplicateSources` was added to `tests/test_data.py`.
+
+- **2026-11-30: a GlobeNewswire release that 403s agents, curl and headless Playwright reads in the browser pane.** NANO's FY2026
+  results (the day's most concrete item: KRONOS permit decision and UIUC construction start both targeted for 2H CY2027) were an
+  absence in three agents. `document.body.innerText` in the pane returned the full release after a 3s wait; write the cited
+  paragraphs to HTML and cache with `fetch_source.py URL --from-file --force`. Same-day company releases on globenewswire.com are
+  main-session work. Also: after a run gap (no runs 11-27..11-29), widen recently-checked.md to the last runs that exist rather
+  than the calendar window, or it comes out nearly empty.
+

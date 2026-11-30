@@ -1,0 +1,63 @@
+{
+  "_meta": {
+    "captured": "2026-11-30",
+    "agent": "deals",
+    "scope": "Deals tab: Type G checks on shipped opportunities rows (not on the recently-checked skip list), plus Type N items for buyer deals dated after 2026-11-23 that skip/news.json lacks. No new in-window buyer deals were found.",
+    "angles_run": [
+      "Army Janus OTA awards and site assignments (check janus, fetched army.mil)",
+      "Eielson AFB Oklo NOITA and NRC licensing status (no check written: nothing newer than the June 2026 Air Force newsletter)",
+      "DOE Reactor Pilot Program criticality count (no check written: five critical matches shipped row)",
+      "Equinix-Radiant 20-unit preorder 2026 status (no 2026 update found; no check written)",
+      "Saskatchewan Research Council eVinci status (check canada-src, fetched SRC FAQ)",
+      "ANPI Buckley and Malmstrom vendor pairings 2026 update (only April 2026 coverage found; no check written)",
+      "VEENA Atomics / WhistleLAB / Orion EnC WAVE-MR MOU (fetched EIN Presswire release; signed 2026-11-16, before the 2026-11-23 window, not filed as an item)",
+      "New microreactor buyer deals after 2026-11-23: PPA, MOU, LOI, site selection (Aalo-Idaho Falls, Valar/Deployable/Last Energy, data-center deals, general MOU sweep)"
+    ],
+    "absences": [
+      "No buyer deal dated 2026-11-24 to 2026-11-30 found in six searches. The search index shows little late-November 2026 coverage, so a dated deal may exist that this pass could not see.",
+      "Lead VEENA Atomics / WhistleLAB / Orion EnC WAVE-MR MOU (signed 2026-11-16, source: EIN Presswire wire release, parties, date and reactor confirmed in the fetch) is before the 2026-11-23 window in this pass's brief, so it is not filed. The main session may want to backfill it as a news item if the 60-day gap rule applies.",
+      "Aalo and Idaho Falls Power: PPA still under negotiation, no signed PPA found in 2026 coverage. Not filed.",
+      "Valar Atomics, Deployable Energy, Last Energy: no November 2026 agreement found.",
+      "Eielson (oklo): no primary 2026 NRC licensing decision found. The latest Air Force material is the June 2026 newsletter, which says the project is still in early regulatory stages.",
+      "Reactor Pilot Program: no November 2026 criticality found; the latest DOE criticality announcement is 2026-08-06 (fifth critical).",
+      "Equinix-Radiant: no 2026 update on delivery, deposits or site assignment found; all results date from August 2025.",
+      "ANPI Buckley (Radiant) and Malmstrom (Westinghouse): no milestones after the April 2026 selections found.",
+      "Janus: four of the nine candidate sites remain unassigned per the army.mil release; no later site announcement found."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-janus-1",
+      "target": "janus",
+      "file": "opportunities",
+      "claim": "Five vendors selected for five named bases on 2026-08-26, up to $2.2bn across FY2027-FY2031 under milestone-based Other Transactions agreements the Army says it is negotiating; four of the nine candidate sites are still unassigned",
+      "verdict": "confirmed",
+      "evidence": "Army release (army.mil, dated 2026-08-26) names five vendors and five initial installations: Antares at Fort Bragg, BWXT at Fort Campbell, General Atomics at Fort Hood, Radiant at Fort Benning, Westinghouse at Fort Drum. It says additional Army and other Service sites will be announced at a later date, and that the program brings together approximately $2.2 billion across FY2027-2031. Five of the nine candidate sites are assigned, so four remain open, matching the row.",
+      "sources": [
+        {
+          "label": "U.S. Army — Army reaches agreement with private industry for nuclear micro-reactors (2026-08-26)",
+          "url": "https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors",
+          "quote": "Additional Army and other Service sites will be announced at a later date.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "check-canada-src-1",
+      "target": "canada-src",
+      "file": "opportunities",
+      "claim": "Cancelled; vendor withdrew",
+      "verdict": "confirmed",
+      "evidence": "The Saskatchewan Research Council's own FAQ on nuclear project status says Westinghouse cancelled the SRC project contract in fall 2025 to shift its focus to space, defence and government applications. The FAQ carries no publication date beyond that reference. SRC says its wider microreactor work continues with other technologies.",
+      "sources": [
+        {
+          "label": "Saskatchewan Research Council — FAQs About Nuclear (project status)",
+          "url": "https://www.src.sk.ca/src-nuclear/additional-information",
+          "quote": "In fall 2025, Westinghouse canceled the project contract with SRC due to their decision to shift focus",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "items": []
+}
