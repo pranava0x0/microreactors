@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "captured": "2026-11-30",
+    "agent": "costs",
+    "scope": "Costs tab: Type G checks on unsettled costs.json rows (up to 10 numbers) and Type N items for dated fuel-supply or financing events after 2026-11-23 not in skip/news.json.",
+    "angles_run": [
+      "arXiv 2506.13361 version history and abstract LCOE range (v1 2025-06-16, v2 2025-12-19)",
+      "ScienceDirect S2210670723002317 diesel breakeven threshold (403 at fetch)",
+      "RCA PCE order L2300184 Lime Village / Kotzebue rows (PDF not text-readable via WebFetch)",
+      "OBBBA 45Y nuclear energy community bonus (secondary summaries only; no IRS or statute text fetched)",
+      "HALEU deliveries, enrichment contracts and DOE fuel awards after 2026-11-23",
+      "MARVEL fuel delivery in December 2026 (INL page, OSTI, ANS)",
+      "DOE and other nuclear loans or financing dated 2026-11-24 to 2026-11-30",
+      "INL RPT-25-87273 archetype LCOE (PDF not text-readable via WebFetch)",
+      "arXiv 2506.13361 capex range $2,500-4,000/kW (PDF not text-readable via WebFetch)"
+    ],
+    "absences": [
+      "No check written. arXiv 2506.13361 v2 (2025-12-19) abstract states $48.21-78.32/MWh with PTC, matching microreactor_lcoe[5], but that row is on the skip list, so it was not checked.",
+      "Could not verify microreactor_lcoe[4] (Nuclear Business Platform market review): no primary source fetched.",
+      "Could not verify incentives.points[1] to [3] (OBBBA 45Y nuclear energy community 10% adder, 2034 construction-start cutoff, FEOC from 2026, 6418 MLP eligibility): only law-firm secondary summaries surfaced; statute text Pub. L. 119-21 and IRS guidance not fetched within budget.",
+      "Could not verify displaced_alternatives diesel breakeven $1.50/litre: ScienceDirect returned HTTP 403.",
+      "Could not verify Alaska PCE Lime Village $1.95/kWh and Kotzebue rows: RCA order L2300184 PDF returned binary content with no text layer via WebFetch and no local PDF text extractor is installed.",
+      "Could not verify arch LCOE (INL/RPT-25-87273: 330, 410, 980 $/MWh) or the optimized capex band (2,515-3,970 $/kWe) against source text: both PDFs returned binary content via WebFetch.",
+      "No DOE HALEU delivery, enrichment contract, or DOE fuel award dated 2026-11-24 to 2026-11-30 found in search. Latest HALEU/fuel item found: DOE third HALEU round (2026-07-23, conditional commitments to NASA and Radiant), already older than the shipped news.",
+      "MARVEL fuel delivery in December 2026 not confirmed: INL and OSTI pages say fuel loading mid-2027 and operation late 2027; no dated delivery after 2026-11-23 found.",
+      "No loan or financing announced 2026-11-24 to 2026-11-30 found. Latest large nuclear loan found: DOE $17.5B conditional commitments for AP1000 long-lead components (2026-06-23), which is outside the window and not an SMR.",
+      "Nuclea Energy completion of the Moltex acquisition: no primary page with a completion date found."
+    ]
+  },
+  "checks": [],
+  "items": []
+}

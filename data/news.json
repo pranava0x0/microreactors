@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "captured": "2026-11-25",
+    "captured": "2026-11-30",
     "what_this_is": "Dated events in the microreactor market, newest first. Each row says which instrument the event rests on.",
-    "binding_note": "64 of 116 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 52 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
-    "window": "2026-01-05 to 2026-11-23",
+    "binding_note": "64 of 119 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 55 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
+    "window": "2026-01-05 to 2026-11-30",
     "refresh": "New items come from watching six trade and government news feeds and SEC filings. Each one is read against its source document before it goes up, because a headline alone cannot tell a selection from a signed contract."
   },
   "categories": [
@@ -17,7 +17,7 @@
     },
     {
       "id": "contract",
-      "count": 16
+      "count": 17
     },
     {
       "id": "award",
@@ -25,11 +25,11 @@
     },
     {
       "id": "financing",
-      "count": 12
+      "count": 13
     },
     {
       "id": "construction",
-      "count": 8
+      "count": 9
     },
     {
       "id": "policy",
@@ -49,6 +49,48 @@
     }
   ],
   "items": [
+    {
+      "id": "nano-fy2026-results-kronos-targets-2026-11-30",
+      "date": "2026-11-30",
+      "headline": "NANO Nuclear targets KRONOS construction permit and UIUC construction start in the second half of 2027",
+      "companies": [
+        "NANO Nuclear Energy"
+      ],
+      "category": "financing",
+      "what_happened": "In its fiscal 2026 results, NANO Nuclear reported about $563 million in cash, cash equivalents and short-term investments at September 30, 2026, and $33.1 million used in operating activities for the year. It targets NRC approval of the construction permit application for the KRONOS MMR at the University of Illinois Urbana-Champaign, and the start of construction there, in the second half of calendar 2027. Fuel qualification testing at NRG PALLAS' High Flux Reactor is also targeted for the second half of 2027, and the company expects to sign a definitive fuel supply agreement for the UIUC project in the coming months. It plans $150 million to $190 million of cash spending in fiscal 2027.",
+      "why_it_matters": "It puts a date on the first permit decision for a KRONOS unit, the earliest point a buyer could see a licensed build, and the company's cash is about three times its stated fiscal 2027 spending plan. The dates are the company's own targets.",
+      "binding": false,
+      "binding_note": "Company results release; the 2027 dates are forward-looking targets, not regulatory or contractual commitments.",
+      "sources": [
+        {
+          "label": "GlobeNewswire (NANO Nuclear Energy press release) — NANO Nuclear Reports FY 2026 Financial Results and Provides Business Update (2026-11-30)",
+          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412452/0/en/nano-nuclear-reports-fy-2026-financial-results-and-provides-business-update.html",
+          "quote": "cash, cash equivalents and short-term investments totaling approximately $563 million as of September 30, 2026",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "elena-am-yakutia-construction-2026-11-27",
+      "date": "2026-11-27",
+      "headline": "Russia reports construction under way on pilot Elena-AM microreactor in Yakutia",
+      "companies": [
+        "Rosatom"
+      ],
+      "category": "construction",
+      "what_happened": "World Nuclear News reports that construction is under way on a pilot Elena-AM microreactor in the Republic of Sakha (Yakutia), with an electric capacity of up to 400 kW and a heating capacity of up to 14 MW. The article cites a Russian Arctic strategy document as its basis.",
+      "why_it_matters": "This is one of the few sub-1 MWe reactors in the Russian program. Its size is in the range a remote-community buyer would consider, but no tariff, customer, or permit for the build is named in the source.",
+      "binding": false,
+      "binding_note": "Reported from a strategy document; no permit, contract, or Rosatom release for the construction was found. Earlier reporting describes the pilot as still under consideration.",
+      "sources": [
+        {
+          "label": "World Nuclear News — Construction of pilot Elena-AM microreactor 'under way' (2026-11-27)",
+          "url": "https://www.world-nuclear-news.org/articles/construction-of-pilot-elena-am-microreactor-under-way",
+          "quote": "construction is under way in the Republic of Sakha (Yakutia)",
+          "status": "fetched"
+        }
+      ]
+    },
     {
       "id": "radiant-oak-ridge-fuel-packing-fonsi-2026-11-23",
       "date": "2026-11-23",
@@ -122,6 +164,29 @@
           "label": "WAMC, At a summit in Rochester, Hochul announces the release of a nuclear power plan for New York (2026-11-18)",
           "url": "https://www.wamc.org/2026-11-18/at-a-summit-in-rochester-hochul-announces-the-release-of-a-nuclear-power-plan-for-new-york",
           "quote": "The Advanced Nuclear Master Plan addresses issues like commercial viability, workforce readiness and supply chain capacity.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "veena-whistlelab-orion-wave-mr-mou-2026-11-16",
+      "date": "2026-11-16",
+      "headline": "Canada VEENA Atomics and Korea Orion EnC sign WAVE-MR transportable microreactor MOU",
+      "companies": [
+        "VEENA Atomics",
+        "WhistleLAB",
+        "Orion EnC"
+      ],
+      "category": "contract",
+      "what_happened": "Canada's VEENA Atomics, Seoul National University spin-off WhistleLAB, and South Korea's Orion EnC signed a collaboration agreement on November 16 at Seoul National University to advance WAVE-MR, a transportable microreactor initiative. The release gives no power output for the reactor.",
+      "why_it_matters": "Transportable designs matter to remote and military buyers, but an MOU with no stated size, price, or site is not an orderable product for a 1-20 MW buyer.",
+      "binding": false,
+      "binding_note": "A memorandum of understanding, which is non-binding by nature. The only source is a press-wire release (EIN Presswire) published by the parties, not an agency or trade-press report.",
+      "sources": [
+        {
+          "label": "EIN Presswire — Canada and South Korea partner to develop next-generation transportable microreactors (2026-11-27)",
+          "url": "https://www.einpresswire.com/article/959139234/canada-and-south-korea-partner-to-develop-next-generation-transportable-microreactors",
+          "quote": "The agreement, signed November 16 at Seoul National University, establishes a collaboration",
           "status": "fetched"
         }
       ]
