@@ -1,0 +1,66 @@
+{
+  "_meta": {
+    "captured": "2026-11-30",
+    "agent": "vendors",
+    "scope": "Vendors tab: Type G checks on shipped vendor rows (skip/vendors.json, excluding radiant), and Type N items for vendor milestones dated after 2026-11-23 that skip/news.json lacks, including unlisted 1-20 MWe designs.",
+    "angles_run": [
+      "Type G: antares (JBSA ANPI, Mark-1 timing, Centrus/BWXT fuel, Janus Fort Bragg)",
+      "Type G: evinci (Malmstrom ANPI, Janus Fort Drum, NCERC criticality dates)",
+      "Type G: bwxt-banr (Janus Fort Campbell, operation timing)",
+      "Type G: general-atomics-ga-tes (Janus Fort Hood, milestones)",
+      "Type G: valar-ward250 (Project Beehive BLM status, Utah Trust Lands approval)",
+      "Type G: aalo-x (criticality, 2027 demonstration plant)",
+      "Type G: oklo-aurora (Q3 2026 startup framing, DPSA/PDSA steps)",
+      "Vendor milestones after 2026-11-23: NANO Nuclear FY2026 results and KRONOS/ZEUS (web lead)",
+      "Vendor milestones after 2026-11-23: Deployable Energy Unity, Last Energy PWR-5, Natura MSR-1, Terra Innovatum SOLO, Steady Energy LOTUS, Blue Energy, Aalo, Valar, GA-TES"
+    ],
+    "absences": [
+      "NANO Nuclear FY2026 results and business update (web lead dated 2026-11-30): the GlobeNewswire copy and ir.nanonuclearenergy.com both returned HTTP 403, and search did not surface a full-year release. The latest NANO release found is the Q3 FY2026 update (2026-08-12), which is before the window. Nothing filed.",
+      "NANO ZEUS: no search result mentions ZEUS in connection with NANO Nuclear. KRONOS docketing (NRC acceptance letter 2026-05-18, review start 2026-06-23) is before the window; nothing filed.",
+      "Antares shipped milestones omit three pre-window events the main session may want to add: DOE Nuclear Safety Design Agreement for Mark-1 (2026-10-23), BWXT TRISO fuel deal (2026-10-27), and the $161M DoD R1-S space award (2026-09-14). All three were seen only in search summaries, not fetched, so none was filed.",
+      "Antares base timing conflicts across secondary sources: one places the base unit around 2029 and another says installed by 2030. The shipped 2028 target comes from the April 2026 Businesswire release, which was not re-fetched. No verdict filed.",
+      "Last Energy PWR-5: the PDSA approval is dated 2026-05-28 (fetched Last Energy release). A secondary report dates DSA approval to 2026-10-07 without a primary page. No criticality or fuel-receipt news found after 2026-09. Nothing in the window.",
+      "Natura MSR-1: DOE Nuclear Safety Design Agreement announced 2026-07-21 (Natura release datelined Abilene), which is before the window.",
+      "Terra Innovatum SOLO: 18 PSAR chapters delivered 2026-11-04 (before the window). The NRC readiness-review result the company expected by end of November 2026 was not found.",
+      "Steady Energy LOTUS: EIB up-to-EUR 40M loan dated 2026-09-15 (European Commission release). Before the window; not filed.",
+      "Blue Energy: its 2026 work is a 300 MW BWRX-300 gas-plus-nuclear plant in Texas, outside the 1-20 MWe band. Excluded.",
+      "Deployable Energy Unity, Aalo-X, Valar Ward 250, GA-TES and Oklo Aurora: no dated vendor event after 2026-11-23 found in search.",
+      "Out of lane, for news/deals: VEENA Atomics / WhistleLAB / Orion EnC WAVE-MR MOU (signed 2026-11-16, press-wire source), and Rosatom Elena-AM construction (WNN 2026-11-27). Not filed here."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-evinci-1",
+      "target": "evinci",
+      "file": "vendors",
+      "claim": "Westinghouse Government Services was selected for the Army's Janus program at Fort Drum, NY on 2026-08-26.",
+      "verdict": "confirmed",
+      "evidence": "U.S. Army release dated 2026-08-26 lists the Janus award pairings, including 'Westinghouse Government Services – Fort Drum, New York'. This confirms the shipped Fort Drum selection, which the skip list marks snippet-only. No eVinci base assignment beyond Fort Drum is named in the release.",
+      "sources": [
+        {
+          "label": "U.S. Army — Army reaches agreement with private industry for nuclear micro-reactors (2026-08-26)",
+          "url": "https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors",
+          "quote": "Westinghouse Government Services – Fort Drum, New York",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "check-valar-ward250-1",
+      "target": "valar-ward250",
+      "file": "vendors",
+      "claim": "the BLM has not approved it, but Utah's Trust Lands Administration Board approved a lease of more than 640 acres of state trust land in Carbon County on Sept. 17, 2026.",
+      "verdict": "confirmed",
+      "evidence": "East Idaho News, 2026-10-01, reports that more than 640 acres were unanimously approved by the Utah Trust Lands Administration Board on Sept. 17. The same article says the BLM has submitted an initial application for the campus, which matches 'the BLM has not approved it'. No later BLM decision was found in search.",
+      "sources": [
+        {
+          "label": "East Idaho News — Nuclear-powered AI data center proposed on state and federal land in central eastern Utah (2026-10-01)",
+          "url": "https://www.eastidahonews.com/2026/10/nuclear-powered-ai-data-center-proposed-on-state-and-federal-land-in-central-eastern-utah/",
+          "quote": "More than 640 acres were unanimously approved by the Trust Lands Administration Board on Sept. 17.",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "items": []
+}

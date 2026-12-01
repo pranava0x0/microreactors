@@ -9,8 +9,11 @@ this file. A human running a refresh by hand follows it too.
   label-free. Find it with `gh pr list --state open --search "head:refresh/" --json number,headRefName,createdAt`.
 - **Each daily run commits onto that branch.** No open refresh PR -> create the branch from an
   up-to-date `main` and open one.
-- **Merge when the PR is 2 days old or older** (createdAt), after the review gate below passes.
+- **Merge when the PR is 3 days old or older** (createdAt), after the review gate below passes.
   A run that merges starts no new PR; the next day's run opens one.
+- **A merge is not done until the site serves it.** After every merge, `python3 tools/check_deploy.py`
+  waits for the `pages` run on the merge commit, re-runs a failed deploy once, and compares the live
+  `data.js` and `index.html` with the committed bytes. Exit 0 or the run is not finished.
 - Every run validates shipped data as well as adding new data (the `checks` agents and the gates).
 
 ## One run, step by step
@@ -54,8 +57,14 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
    ```
 7. **Commit** to the refresh branch (`Refresh <D>: <n> news, <n> corrections`), push, and append a
    section for the day to the PR body.
-8. **Merge gate** (PR >= 2 days old): run `/code-review` on the PR diff in the main session,
-   fix real findings, re-run step 6, then `gh pr merge <n> --merge`. Never merge red.
+8. **Merge gate** (PR >= 3 days old): run `/code-review` on the PR diff in the main session,
+   fix real findings, re-run step 6, confirm `gh pr checks <n>` is green, then
+   `gh pr merge <n> --squash --delete-branch && git checkout main && git pull --ff-only`. Never merge red.
+9. **Verify the deploy:** `python3 tools/check_deploy.py` (must exit 0). If it still fails after its one
+   re-run, say so at the top of the run's summary and in `docs/agent-runs.md`; the next run re-checks
+   with the same command before doing anything else.
+10. **Branch hygiene after a merge:** `git branch -d` local `refresh/*` branches already merged into
+   main, and `git fetch --prune`. Never delete a branch that is not merged.
 
 ## Setup this needs
 
@@ -293,3 +302,15 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   whose `timeline` names a step the news tab has since overtaken is the cheapest correction there is: grep news.json for the row's
   vendor before each run. Also, inl.gov now serves a bot-verification page to headless Playwright (supersedes the 10-21 note), and a
   merged-twice source on `policy/licensing` passed every gate until `NoDuplicateSources` was added to `tests/test_data.py`.
+
+- **2026-11-30: a GlobeNewswire release that 403s agents, curl and headless Playwright reads in the browser pane.** NANO's FY2026
+  results (the day's most concrete item: KRONOS permit decision and UIUC construction start both targeted for 2H CY2027) were an
+  absence in three agents. `document.body.innerText` in the pane returned the full release after a 3s wait; write the cited
+  paragraphs to HTML and cache with `fetch_source.py URL --from-file --force`. Same-day company releases on globenewswire.com are
+  main-session work. Also: after a run gap (no runs 11-27..11-29), widen recently-checked.md to the last runs that exist rather
+  than the calendar window, or it comes out nearly empty.
+
+- **2026-12-01: a failed Pages deploy went unnoticed for three days.** PR #40 merged on 11-23 and the `pages`
+  run failed in `deploy-pages`; the routine checked CI before the merge but never the deploy after it, so the site
+  served pre-11-20 data until #41 merged on 11-26. `tools/check_deploy.py` now closes the loop (step 9), and the
+  merge age moved from 2 days to 3.
