@@ -734,3 +734,16 @@ Seven Haiku agents, 2 at a time, after 3 main-session web searches (one `extende
 | ideas | 150K | 0 records | no |
 
 ~1.10M agent tokens for 3 news items (1 sourced by the main session) and 2 applications.
+
+## 2026-12-01 daily refresh (odd day: news, deals, vendors, politics)
+
+Deploy check first: live site matched 4ebd434 (exit 0). Four Haiku agents, 2 at a time, after 3 main-session web searches (one `extended`); the main session read the NRC Part 57 release in headless Playwright and found it dated 2026-04-24 (already shipped), so it went into `web-leads.md` as do-not-file. Watcher: 2 out-of-band candidates; SEC EDGAR still unreachable. 0 news, 0 corrections, 2 checks confirmed. Gates: verify_quotes MISMATCH 0 (1131 cache-verified), 158 tests OK. No data changed; only the pass dir is committed.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 150K | 0 items | no |
+| deals | 146K | 1 check confirmed (doe-pilot, five critical) | no |
+| vendors | 149K | 0 records; leads: Last Energy Texas site naming (Caldwell vs Haskell), Terra Innovatum NRC SE target (Oct 2026) passed | no |
+| politics | 163K | 1 check confirmed (Part 57 still proposed) | no |
+
+~608K agent tokens for 2 confirmations. Open leads for a human: LANL ZiaCore zero-power criticality (2026-07-30) is unshipped (band unclear); Louisiana PSC 20-cent nuclear tariff vote (2026-09-16) outcome unfound.

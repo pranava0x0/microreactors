@@ -314,3 +314,10 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   run failed in `deploy-pages`; the routine checked CI before the merge but never the deploy after it, so the site
   served pre-11-20 data until #41 merged on 11-26. `tools/check_deploy.py` now closes the loop (step 9), and the
   merge age moved from 2 days to 3.
+
+- **2026-12-01: an odd-day Monday after a heavy 11-30 run had nothing left to find.** The watcher's two candidates were
+  out of band and three main-session searches found no event after 11-30; four lanes cost ~608K tokens for two
+  confirmations. When the watcher and the main-session searches both come back empty, run news and politics only
+  (deals and vendors re-confirm rows on a 4-day rotation that one skipped day does not hurt). Also: a search result's
+  "NRC proposes microreactor framework" URL was the April Part 57 release; open the page date before treating any
+  regulator headline as new.
