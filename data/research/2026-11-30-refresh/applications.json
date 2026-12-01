@@ -1,0 +1,75 @@
+{
+ "_meta": {
+  "captured": "2026-11-30",
+  "agent": "applications",
+  "scope": "Applications tab: Type G checks on shipped segments and deployment_sites (north sites, lunar, district heat, data centers, ports); Type S new applications in district heat; Type E and Type N filed none. Not filed: a lunar power-level correction (unverified), CVEA Valdez status (no 2026 source), hydrogen, hospitals, disaster recovery.",
+  "angles_run": [
+   "Type G: NASA/DOE lunar fission surface power (energy.gov node 4855740, NASA 2025 RFI, NASA 2026-01-13 release)",
+   "Type G: Last Energy PWR-20 and DP World London Gateway (search only, no 2026 update)",
+   "Type G: Terra Innovatum and Uvation 1 MWe pilot (search only, no 2026 update)",
+   "Type G: Copper Valley Electric Association Valdez MMR (search; cvea.org Jan 2026 PDF not readable)",
+   "Type G: Global First Power Chalk River MMR (CNSC status page, archived, last modified 2025-10-10)",
+   "Type S: hospitals, hydrogen and ammonia, mines, desalination, disaster recovery and military loads, Alaska villages, Nunavut, Iqaluit and Yukon, data centers behind the meter",
+   "Type S: Finnish district heat beyond Helen and Jyvaskyla (Kuopio, Kerava); TerraPower and Sabey (checked, not filed)"
+  ],
+  "absences": [
+   "Lunar power level: a search summary said DOE's January 2026 materials give up to 40 kWe. The fetched energy.gov node 4855740 and the NASA 2026-01-13 release state no kWe figure, so the shipped 'at least 100 kWe' (NASA's 2025 RFI) was not marked outdated. No check filed.",
+   "Valdez (CVEA): searches found no 2026 decision, contract or construction. The cvea.org January 2026 PDF returned as binary and was not readable through WebFetch. No verdict; shipped 'tabled' not verified.",
+   "Chalk River (Global First Power): the CNSC status page is archived (last modified 2025-10-10) and gives no paused status sentence in its own wording, so no verdict. Search summaries cite NANO Nuclear's October 2025 acquisition, which the shipped row already reflects.",
+   "London Gateway (Last Energy): searches found no 2026 update on the MOU or the 2030 start. No verdict.",
+   "Uvation (Terra Innovatum): a later investor timeline (first-of-a-kind 2027) is from a search summary only and does not contradict the shipped LOI text. No verdict.",
+   "Hospitals: no 2026 microreactor power agreement with a hospital found.",
+   "Hydrogen and ammonia: no microreactor-powered hydrogen or ammonia offtake with an MWe rating found in 2026 (Uniper and AM Green, Plug Power and Allied Green Ammonia, and Topsoe-First Ammonia are not microreactor-powered).",
+   "Disaster recovery: no source found tying the Army's August 2026 microreactor awards to disaster recovery; those awards are already shipped as Janus sites.",
+   "Mines: no 2026 mine power purchase agreement with a stated MW figure found. Red Dog and the Prodigy-Des Nedhe MOU are already shipped.",
+   "Alaska villages: no 2026 microreactor deal for a village. A search summary says most Alaska Village Electric Cooperative communities run about 1 MW; not fetched, not filed.",
+   "Iqaluit and Yukon: no 2026 microreactor project found; Iqaluit's 2025-2026 federal track is hydro (Nukkiksautiit). Not filed.",
+   "TerraPower and Sabey Data Centers: the MOU is dated 2025-01-21 (not 2026). The TerraPower page gives a 345 MW Natrium size with no MWe label and no load or price. Not filed as out of band and a portfolio MOU.",
+   "Searches used: 16 of about 25. Fetches used: 8 of about 20."
+  ]
+ },
+ "applications": [
+  {
+   "id": "steady-energy-kuopio-2023-12",
+   "segment": "district heating",
+   "name": "Kuopion Energia and Steady Energy district heat letter of intent (Kuopio, Finland)",
+   "status": "studied",
+   "power_class": "50 MWth per LDR-50 reactor; option for up to five reactors",
+   "timeline": "Letter of intent signed December 2023 with an option for up to five reactors starting in 2030; a one-year pre-planning agreement (July 2024) targets district heat in the early 2030s",
+   "sponsor": "Kuopion Energia (municipal energy company)",
+   "vendor": "Steady Energy (LDR-50)",
+   "what_it_says": "Kuopion Energia signed a letter of intent with Steady Energy in December 2023. It includes an option for up to five district heating reactors, each with a thermal output of 50 MW, starting in 2030. A one-year pre-planning agreement signed in July 2024 aims to produce district heat in the early 2030s.",
+   "microreactor_read": "Each LDR-50 is 50 MWth of heat, above the 1-20 MW electric band, and the product is heat, not electricity. The option is for a heat plant, not a purchase, and no price is published.",
+   "sources": [
+    {
+     "label": "World Nuclear News — Steady Energy, Kuopion Energy enhance cooperation (2024)",
+     "url": "https://world-nuclear-news.org/articles/steady-energy,-kuopion-energy-enhance-cooperation",
+     "quote": "includes an option for the construction of up to five district heating reactors starting in 2030",
+     "status": "fetched"
+    }
+   ],
+   "group": "heat"
+  },
+  {
+   "id": "steady-energy-kerava-2024-10",
+   "segment": "district heating",
+   "name": "Keravan Energia and Steady Energy nuclear district heating study (Kerava, Finland)",
+   "status": "studied",
+   "power_class": "50 MWth per LDR-50 reactor",
+   "timeline": "Agreement reported 2024-10-10; if it proceeds to investment, construction could begin as early as 2029, with district heating from 2032",
+   "sponsor": "Keravan Energia (municipal energy company)",
+   "vendor": "Steady Energy (LDR-50)",
+   "what_it_says": "Keravan Energia signed an agreement with Steady Energy in October 2024 to study nuclear-powered district heating for Kerava, a town in the Helsinki metropolitan area. The LDR-50 design has a thermal output of 50 MW. The article does not say how many reactors Kerava would deploy. If the project proceeds to investment, construction could begin as early as 2029, with district heating from 2032.",
+   "microreactor_read": "The 50 MWth unit is heat, not electricity, and is above the 1-20 MW electric band. A development agreement is not a purchase, and no heat price is published.",
+   "sources": [
+    {
+     "label": "World Nuclear News — Third Finnish city considers SMRs for district heating (2024)",
+     "url": "https://wnn.world-nuclear.org/articles/third-finnish-city-considers-smrs-for-district-heating",
+     "quote": "thermal output of 50 MW",
+     "status": "fetched"
+    }
+   ],
+   "group": "heat"
+  }
+ ]
+}

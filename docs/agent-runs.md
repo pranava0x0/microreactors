@@ -718,3 +718,19 @@ Seven Haiku agents, 2 at a time, after 4 main-session web searches (one `extende
 | ideas | 143K | 1 check confirmed (Price-Anderson $158,026,000) | no |
 
 ~1.08M agent tokens for 0 news items, 3 corrections, 1 docket, 1 application. 4 FABRICATED quote flags were all extractor artifacts (trailing period mid-sentence x2, arXiv `\$`, Cornell LII curly quotes); spans trimmed. Phone cost 1.70 (baseline 1.69).
+
+## 2026-11-30 daily refresh (even day: all seven lanes)
+
+Seven Haiku agents, 2 at a time, after 3 main-session web searches (one `extended`). `skip/recently-checked.md` covered 11-24..11-26 (no runs 11-27..11-29). 3 news, 0 corrections, 2 applications. The NANO FY2026 release 403'd every agent, curl and headless Playwright; the main session read it in the browser pane and cached the cited paragraphs with `--from-file`. One confirmed politics check dropped (quote not verbatim; no data change). Phone cost 1.71 (baseline 1.69; data growth, no UI change).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 159K | 2 items (Elena-AM construction, WAVE-MR MOU) | yes |
+| deals | 145K | 2 checks confirmed (janus, canada-src) | no |
+| applications | 169K | 2 applications (Kuopio, Kerava district heat) | yes |
+| politics | 174K | 1 check confirmed, dropped (quote not verbatim) | no |
+| vendors | 174K | 2 checks confirmed (eVinci Fort Drum, Valar Ward250) | no |
+| costs | 133K | 0 records | no |
+| ideas | 150K | 0 records | no |
+
+~1.10M agent tokens for 3 news items (1 sourced by the main session) and 2 applications.

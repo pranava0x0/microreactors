@@ -1,0 +1,38 @@
+{
+ "_meta": {
+  "captured": "2026-11-30",
+  "agent": "politics",
+  "scope": "Rules & deal design tab: policy and regulation. Type G checks on shipped policy.json rows outside the recently-checked skip list; Type F dockets (last 90 days, not in skip/dockets.json); Type N items after 2026-11-23 (policy, regulatory). Licensing and liability groups excluded per recently-checked.md.",
+  "angles_run": [
+   "SB 978 California backup-generator bill status (diesel pathway 2)",
+   "NRC Part 57 final-rule status (checked, but licensing group is on the skip list, so not filed)",
+   "FERC EL25-49 co-located load rehearing (interconnection pathway 5)",
+   "Texas Backup Power Package Program rule 16 TAC 25.513 adoption (diesel pathway 3)",
+   "Illinois Tier 4 data-center generator date (diesel pathway 1; settled in recently-checked, not re-flagged)",
+   "FY2027 NDAA nuclear and microreactor provisions (H.R. 8800, S. 9022)",
+   "FY2027 Energy and Water appropriations, DOE Office of Nuclear Energy",
+   "Utility IRP and SMR cost-recovery filings, last 90 days",
+   "Microreactor RFP and state-commission dockets, 2026",
+   "State microreactor and SMR bills signed, late 2026",
+   "NRC commission votes and approvals, November 2026",
+   "Army Janus program, late November 2026",
+   "CNSC microreactor and SMR policy, November 2026",
+   "Congressional bills naming microreactors, November 2026",
+   "DOE advanced reactor policy, 25-30 November 2026"
+  ],
+  "absences": [
+   "SB 978 (CA, shipped diesel pathway 2 says held in Senate Appropriations since 2026-05-14 and stalled): leginfo billStatusClient returned HTTP 403, so the current status could not be read from the primary record. A Bloomberg Law piece dated 2026-09-01 says data-center bills cleared the Legislature and are 'now in front of Gov. Gavin Newsom', but it does not name SB 978, does not mention backup generators, and the excerpt is truncated. The shipped 'stalled' text is neither confirmed nor refuted; no check written.",
+   "FERC EL25-49-002 (rehearing order 2026-06-18, shipped interconnection pathway 5): the order text is only available as a 2.4 MB binary PDF, and no PDF text extractor was installed (no pdftotext, PyMuPDF, pypdf or PyPDF2). Corroboration is from search summaries only (Willkie, July 2026; Troutman, June 2026). No check written.",
+   "Texas 16 TAC 25.513 (shipped diesel pathway 3): adoption is confirmed by the Texas Register 2026-05-22 page, but the shipped '$1.8B', 'under 2.5 MW' and 'natural gas or propane generation, battery storage and solar' clauses were not verified. The adopted-rule text beyond the first 100,000 characters of the page was not read. The verdict covers the adoption clause only.",
+   "Part 57 (proposed 2026-04-24, final not yet issued as of the October 2026 ANS report), Part 53, ADVANCE Act fees, DOE Reactor Pilot Program, Texas HB 14, Alaska SB 177 and the state-activity row: all in the licensing group on the skip list (recently-checked: 'policy licensing'), so not checked.",
+   "Price-Anderson, 45Y/48E credits and state moratoria: no such rows in skip/policy.json (its four groups are diesel, batteries, interconnection, licensing), so there is nothing shipped to check. Not searched.",
+   "Dockets, last 90 days (filed or decided since about 2026-09-01): no new state IRP, SMR cost-recovery, microreactor RFP or PUC filing found outside skip/dockets.json. The Appalachian Power and Ameren Missouri filings are already shipped. West Virginia HB 4491 (SMR and microreactor siting certificates, introduced 2026-01-19) falls outside the window; its passage status is unknown.",
+   "Items after 2026-11-23: no dated political or regulatory event found. House passage of six nuclear bills (2026-11-09 and 2026-11-11) predates the window. Army Janus vendor selection is dated 2026-08-26. NRC Long Mott construction permit (2026-11-09) is already shipped. No NRC commission vote, DOE or DoD policy, CNSC or ONR change, or new state law dated 2026-11-24 or later was found. The FY2027 NDAA (HASC H.R. 8800 with a Harrigan transportable-microreactor amendment; SASC S. 9022) has no conference text in search results, so its status is unknown.",
+   "Search budget: about 17 web searches and 5 fetches used, of about 25 and 20 allowed. Several angles returned nothing citable within two searches and were closed.",
+   "Main session dropped check-diesel-1 (confirmed, no data change): its quote did not verify verbatim against the Texas Register page."
+  ]
+ },
+ "checks": [],
+ "dockets": [],
+ "items": []
+}
