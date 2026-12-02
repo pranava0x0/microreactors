@@ -1,0 +1,42 @@
+{
+  "_meta": {
+    "captured": "2026-12-02",
+    "agent": "applications",
+    "scope": "Applications tab: Type G checks on shipped deployment_sites and segments rows, Type S new named buyer projects, Type E regions. Window 2026-11-02 to 2026-12-02. Newest shipped news 2026-11-30.",
+    "angles_run": [
+      "G: nasa-doe-fsp-lunar (segments) vs NASA-DOE Oct 2026 MOU (ANS fetched)",
+      "G: psu-frontier (deployment_sites) vs 2026 NRC construction-permit filing",
+      "G: tamus-rellis (deployment_sites) and tamus-rellis-aalo (segments) vs Aalo RELLIS ESP filings",
+      "G: steady-energy-jyvaskyla-alva and steady-energy-kuopio-2023-12 (segments) vs 2026 status",
+      "G: last-energy-london-gateway (segments) vs 2026 DP World update",
+      "G: lastenergy-haskell (deployment_sites) vs 2026 ERCOT and site status",
+      "G: cvea-valdez (deployment_sites) vs 2026 status",
+      "G: oklo-wyoming-hyperscale-aspen-mountain (segments) vs original deal (DCF fetched)",
+      "S: hospital campus microreactor or SMR agreements with MW figures (none found)",
+      "S: disaster recovery and emergency power (only Janus GA-TES, already shipped as janus-hood)",
+      "S: Army SCI power leases 2026-09-21 (ANS fetched; nuclear legs have no MW figure)",
+      "S: data-center behind-the-meter PPAs dated November 2026 (none found)",
+      "E: island diesel-grid microreactor studies with MW and $/kWh, 2026 (none found)"
+    ],
+    "absences": [
+      "Type G nasa-doe-fsp-lunar: the ANS 2026-10-13 MOU article (fetched) does not restate the shipped NASA Q1 FY2030 launch target or the 2026-01-13 agreement date, so no verdict. The January 2026 NASA release was not fetched.",
+      "Type G psu-frontier: no 2026 NRC construction-permit application for Penn State found in search. The NRC ADAMS docket was not fetched, so the shipped 'intends to file' wording is unverified against the current docket.",
+      "Type G tamus-rellis / tamus-rellis-aalo: an NRC PDF (ML26265A272, Aalo letter) returned no readable text in the browser. Aalo's July 2026 ESP intent and Q4 2026 submission target come from search summaries only (snippet-only), so no verdict was written.",
+      "Type G steady-energy-jyvaskyla-alva: the May 2026 letter of intent (2-6 LDR-50 units, 100-300 MW heat) is consistent with the shipped row, but the primary release was not fetched. No check written.",
+      "Type G steady-energy-kuopio-2023-12: no 2026 Kuopio news found; the latest pages are from 2024-2025 and the shipped pre-planning and 2030s dates stand unchallenged.",
+      "Type G last-energy-london-gateway: no 2026 update found after the 2025-09-15 MOU. Coverage shows the MOU and a 2030 target only.",
+      "Type G lastenergy-haskell: a 2026 search summary says the first full core load of fuel was scheduled to arrive in September 2026 and that Last Energy has named no customers. Not fetched, so no verdict.",
+      "Type G cvea-valdez: no 2026 news found. The tabled status stands. Searched once.",
+      "Type G oklo-wyoming-hyperscale-aspen-mountain: the Data Center Frontier article headlined a '20-yr PPA' for 100 MW, but it is dated 2024-05-29, and the shipped row's 'letter of intent' label is the more conservative reading. Not a correction.",
+      "Type S hospitals: two searches returned no hospital or health-system microreactor or SMR agreement with a MW figure.",
+      "Type S disaster recovery: the only match is Army Janus GA-TES (about 5 MWe, scalable to about 20 MWe, dated 2026-08-26), which is already shipped as janus-hood.",
+      "Type S military civilian load: the Army SCI leases of 2026-09-21 (fetched, ANS) give no MW figure for the Ameresco Picatinny microreactor or SMR leg. Terrestrial IMSR at Aberdeen is 390 MWe, outside the 1-20 MW band. Navy Naval Weapons Station Crane (news id navy-crane-microreactor-2026-09-09) is a base-internal load, not civilian, so not filed.",
+      "Type S data centers behind the meter: no named deal dated November 2026 with a MW figure found. The Equinix-Radiant pre-order is already settled.",
+      "Type E islands: no 2026 study pairing a microreactor on an island diesel grid with a MW size and $/kWh price was found."
+    ]
+  },
+  "checks": [],
+  "applications": [],
+  "regions": [],
+  "items": []
+}

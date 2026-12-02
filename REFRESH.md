@@ -321,3 +321,8 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   (deals and vendors re-confirm rows on a 4-day rotation that one skipped day does not hurt). Also: a search result's
   "NRC proposes microreactor framework" URL was the April Part 57 release; open the page date before treating any
   regulator headline as new.
+
+- **2026-12-02: an agent will re-file a shipped docket under its own id.** The politics agent filed NJ S4849 with the
+  exact id already in `data/dockets.json`; `check_pass_numbers.py` flagged its companion-bill number, and integrate would
+  have skipped the id anyway. Grep each new record's id in `data/` before reviewing its prose. Also, a news item that says
+  its own subject "cannot yet be read against the 1-20 MW band" (Bluecore BC-15, 45 MWt) is out of band: drop it.

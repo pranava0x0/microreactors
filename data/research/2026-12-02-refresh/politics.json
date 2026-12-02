@@ -1,0 +1,65 @@
+{
+ "_meta": {
+  "captured": "2026-12-02",
+  "agent": "politics",
+  "scope": "Rules and deal design tab: policy and regulation. Type G checks on shipped policy pathways outside the settled and skipped rows; Type F dockets filed or decided since about 2026-09-03; Type N items dated after 2026-11-30 in the policy and regulatory lane.",
+  "angles_run": [
+   "CA SB 978 diesel backup bill status (diesel group, proposed pathway): leginfo and legiscan blocked (HTTP 403); Newsom 2026-09-21 signing list checked, SB 978 not named",
+   "FERC EL25-49 co-located load (interconnection group): post-June-2026 orders searched, none found dated after 2026-06-18",
+   "FERC RM26-4 large-load interconnection rulemaking (interconnection group): status search only, no final rule or NOPR confirmed",
+   "NJ Micro-Reactor Incentive Act S4849 / A5726 (new legislation docket)",
+   "NJ BPU advanced nuclear expression-of-interest process (QO26100661): newsroom fetched; notice PDF unreadable",
+   "Pennsylvania HB 2017 / Act 37 of 2026 (state law, enacted July 2026, outside 90-day window)",
+   "Dominion Energy 2026 IRP update, Virginia SCC and NCUC (new utility docket)",
+   "Louisiana PSC nuclear tariff (Skrmetta, 20-cent fee): postponed Aug 2026; Sept 16 vote outcome not found",
+   "FY2027 NDAA microreactor provisions (HASC Harrigan amendment, Senate text): committee action only",
+   "FY2027 Energy and Water appropriations and any December 2026 omnibus: no final figures found",
+   "Army Janus and DoD microreactor policy after 2026-11-30: no new policy memo found",
+   "NRC, DOE and DoD microreactor policy news dated 2026-12-01 to 2026-12-02: none found",
+   "CNSC and Ontario microreactor regulatory policy: no 2026 decision found",
+   "Utility PUC microreactor RFPs and IRPs filed Sept-Dec 2026: only Dominion and the NJ docket surfaced"
+  ],
+  "absences": [
+   "Checks: no Type G check written. The CA SB 978 status (diesel group, shipped as proposed and held in Senate Appropriations since 2026-05-14) could not be confirmed: leginfo and legiscan returned 403, and the 2026-09-21 Newsom signing release lists SB 1168, AB 1577 and AB 2383 but not SB 978. Needs a leginfo read by hand.",
+   "Checks: FERC EL25-49 ('proposed', interconnection group) and RM26-4 status after the June 2026 orders: no primary page dated after 2026-06-18 was found, so no verdict.",
+   "Checks: the policy licensing group (Part 57, Part 53, ADVANCE Act fees, DOE pilot) is on the settled and skip list, so not checked. Price-Anderson, 45Y/48E and state moratoria are not rows in skip/policy.json, so no check was written for them.",
+   "Items: no dated policy or regulatory event after 2026-11-30 was found in Congress, DoD, DOE, NRC or state lanes. The FY2027 NDAA Harrigan microreactor amendment (HASC, transportable reactor up to 50 MW for the Indo-Pacific) has committee action only, with no dated floor vote found.",
+   "Items: the FY2027 Energy and Water bill (House committee 2026-05-20; Senate summary repurposes $1B IIJA funds) has no final enactment found. The NRC Radiant R-50 review target of 2026-12-18 is a future target, not an event.",
+   "Dockets: Louisiana PSC nuclear tariff (Aug 2026 postponement, vote scheduled Sept 16, 2026): the outcome could not be found, and the LPSC Sept 16 minutes URL returned 404. Needs the LPSC portal.",
+   "Dockets: Dominion docket number PUR-2026-00163 appeared in one search summary only and is not fetched, so it is omitted from the record. Confirm on the SCC docket system.",
+   "Dockets: NJ BPU expression-of-interest matter (QO26100661, notice 2026-11-09, comments through 2026-12-04) is real per the BPU newsroom, but the fetched text does not name microreactors or SMRs, so it is not filed as a Type F record. It is a candidate if the notice PDF is read by hand.",
+   "Dockets: Pennsylvania Act 37 of 2026 (HB 2017, adds SMR and microreactor definitions, enacted July 2026) falls outside the 90-day window. Effective date 2026-09-18 per PSATS, not fetched.",
+   "Surprises for the main session: the NJ Micro-Reactor Incentive Act (S4849, introduced 2026-10-19, 20 MW cap) is the first state bill I found that would have BPU solicit microreactor proposals directly, and the Dominion IRP filing (2 GW of SMRs in a Virginia roadmap) is the first major utility plan in the window with SMR MW in it. Neither source has a date after 2026-11-30.",
+   "Main-session review 2026-12-02: dropped nj-s4849-micro-reactor-incentive-act-2026; the same id already ships in data/dockets.json (and A5726 was unsupported by the fetched text)."
+  ]
+ },
+ "dockets": [
+  {
+   "id": "dominion-va-2026-irp-update-smr",
+   "forum": "Virginia State Corporation Commission",
+   "url": "https://www.selc.org/?p=44854",
+   "utility": "Dominion Energy",
+   "state": "VA",
+   "type": "IRP",
+   "date": "2026-10-15",
+   "size_class": "small",
+   "status": "pending",
+   "what_it_says": "Dominion Energy filed its 2026 Integrated Resource Plan update with the Virginia SCC on 2026-10-15. The planning case includes 2 GW of small modular reactors alongside 9 GW of new gas and 3.3 GW of wind. The SCC will review the filing and accept the plan if it is deemed sufficient.",
+   "microreactor_read": "SMRs appear as a planning assumption in a utility roadmap, not as a procurement, so a 1-20 MW unit would have to compete in a later solicitation.",
+   "sources": [
+    {
+     "label": "News From the States (Virginia Mercury) — Dominion Energy roadmap keeps fossil fuels in the mix, expands solar (2026-10-19)",
+     "url": "https://www.newsfromthestates.com/article/dominions-energy-road-map-keeps-fossil-fuels-mix-expands-solar",
+     "quote": "9 gigawatts of natural gas, 3.3 gigawatts of wind, and 2 gigawatts of small modular reactors.",
+     "status": "fetched"
+    },
+    {
+     "label": "Southern Environmental Law Center — press release (2026-10-16)",
+     "url": "https://www.selc.org/?p=44854",
+     "quote": "Yesterday, Dominion Energy filed its 2026 Integrated Resource Plan (IRP) update with the State Corporation Commission (SCC).",
+     "status": "fetched"
+    }
+   ]
+  }
+ ]
+}

@@ -747,3 +747,15 @@ Deploy check first: live site matched 4ebd434 (exit 0). Four Haiku agents, 2 at 
 | politics | 163K | 1 check confirmed (Part 57 still proposed) | no |
 
 ~608K agent tokens for 2 confirmations. Open leads for a human: LANL ZiaCore zero-power criticality (2026-07-30) is unshipped (band unclear); Louisiana PSC 20-cent nuclear tariff vote (2026-09-16) outcome unfound.
+
+## 2026-12-02 daily refresh (even day, slimmed: news, politics, applications)
+
+Deploy check first: live site matched 4ebd434 (exit 0). Watcher: 3 out-of-band candidates; SEC EDGAR still unreachable. Three main-session searches found no event after 11-30, so per the 12-01 note deals, vendors, costs and ideas were skipped; applications ran as the lane that checks stale milestones. Main session dropped two agent records: Bluecore BC-15 (45 MWt, no electric rating, cannot be placed in band) and NJ S4849 (already shipped). 1 news, 1 utility filing, 0 corrections. Gates: verify_quotes MISMATCH 0 (1134 cache-verified), 158 tests OK, uat_paths mean 1.69.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 180K | 2 items, 1 shipped (SRS H Canyon HALEU head end) | yes |
+| applications | 162K | 0 records, 7 Type G rows left unverdicted (snippet-only) | no |
+| politics | 179K | 2 dockets, 1 shipped (Dominion 2026 IRP update, 2 GW SMRs) | yes |
+
+~521K agent tokens for 1 news item and 1 utility filing.
