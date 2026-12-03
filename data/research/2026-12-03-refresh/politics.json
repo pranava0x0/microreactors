@@ -1,0 +1,60 @@
+{
+  "_meta": {
+    "captured": "2026-12-03",
+    "agent": "politics",
+    "scope": "Rules & deal design tab: politics and regulation. Type G checks on shipped policy pathways, Type F dockets not in skip/dockets.json, Type N items dated after 2026-11-30.",
+    "angles_run": [
+      "NRC Part 57 final-rule status (fetched ANS 2026-10-22 article; NRC page returned 403)",
+      "FY2027 NDAA microreactor and nuclear provisions (committee drafts only; no conference text found)",
+      "FERC EL25-49 co-located load and PJM compliance (search only; PDFs unreadable through WebFetch)",
+      "FY2027 Energy and Water appropriations, Office of Nuclear Energy",
+      "California SB 978 diesel backup status (leginfo and legiscan returned 403; sources conflict)",
+      "State microreactor and SMR legislation, 2026 (PA Act 37 enacted July 2026, outside 90 days)",
+      "Utility SMR and IRP filings, Sept-Dec 2026 (Georgia Power, Duke, Dominion, Kentucky PSC, Virginia SCC)",
+      "Louisiana PSC nuclear tariff (proposal Aug 2026, vote postponed to Sept 16; outcome not found; docket number not given)",
+      "New Jersey S4734, S4878, A4970 micro-reactor and nuclear bills",
+      "NRC commission actions and DOE microreactor policy after 2026-11-30 (none found)"
+    ],
+    "absences": [
+      "No NRC Part 57 final rule found. The shipped 'proposed' status is consistent with the ANS 2026-10-22 article, but the licensing group is on recently-checked.md, so no check was written.",
+      "FY2027 NDAA: no conference report or final text found. Only House and Senate committee drafts (June-July 2026) were visible; the Harrigan microreactor amendment (50 MWe, Indo-Pacific) is in the HASC print and was not verified as enacted.",
+      "FERC EL25-49 / PJM co-location: the Aug 14, 2026 extension (TO compliance due Nov 16, 2026) was seen only in search snippets. No order after Aug 2026 was found, and the PJM and Willkie PDFs were not readable through WebFetch.",
+      "California SB 978: status could not be confirmed. LegiScan and leginfo returned 403 or gave conflicting snippets. A Sept 22, 2026 governor's release lists SB 1168, AB 1577 and AB 2383 as signed, not SB 978. The shipped 'held in Senate Appropriations since May 14, 2026' reading is neither confirmed nor corrected.",
+      "Louisiana PSC 'nuclear tariff' (20-cent monthly fee on Entergy Louisiana, Cleco and SWEPCO bills for small-reactor feasibility work): postponed from Aug 12, 2026 to a Sept 16, 2026 vote. The outcome and docket number were not found, and the item is not in the 90-day window as a dated filing or order, so it was not written as a docket.",
+      "Dockets in the 90-day window (Sept 4 to Dec 3, 2026): only one qualifying filing was found with a fetched source. Duke Carolinas (Aug 24, 2026) and Georgia Power's Sept 21, 2026 uprate filings (Dockets 44280 and 56002) fall outside the SMR scope or the window. Kentucky PSC Case 2025-00186 has no order found after April 24, 2026. Virginia SCC Appalachian Power cost recovery was anticipated mid-2026 but not confirmed as filed.",
+      "NJ S4734 (referred to Senate Environment and Energy Committee Oct 5, 2026): bill text not accessible, so not written.",
+      "No Type N items after 2026-11-30 found in NRC, DOE, DoD, Congress, state or CNSC/ONR sources. The search index appeared to stop in early December. Out of band and not filed: the AP1000 design-certification direct final rule (effective Dec 28, 2026), a large reactor.",
+      "Budget: about 22 web searches and 13 fetches used; many primary pages (NRC, leginfo, LegiScan, FERC PDFs, lailluminator) returned 403 or unreadable binaries."
+    ]
+  },
+  "dockets": [
+    {
+      "id": "nj-s4878-micro-reactor-bpu-2026",
+      "forum": "New Jersey Senate",
+      "docket": "S4878",
+      "url": "https://pub.njleg.gov/Bills/2026/S5000/4878_I1.HTM",
+      "utility": "None (state bill; would direct the New Jersey Board of Public Utilities)",
+      "state": "NJ",
+      "type": "legislation",
+      "date": "2026-11-23",
+      "size_class": "micro",
+      "status": "filed",
+      "what_it_says": "S4878 amends the Power NJ Act (P.L.2026, c.42) so that the Board of Public Utilities' implementing rules authorize the construction and operation of micro-reactors, defined as advanced nuclear reactors with a power production capacity of 20 megawatts or less, provided the design has NRC approval. Introduced 2026-11-23 by Sen. Carmen F. Amato, Jr. It is separate from S4849, the Micro-Reactor Incentive Act; this bill carries no incentive, cost recovery or siting terms.",
+      "microreactor_read": "It would make New Jersey's advanced-nuclear rules name 20 MW-class reactors explicitly; it creates no funding or buyer by itself.",
+      "sources": [
+        {
+          "label": "New Jersey Legislature — S4878, introduced text (23 Nov 2026)",
+          "url": "https://pub.njleg.gov/Bills/2026/S5000/4878_I1.HTM",
+          "quote": "The rules and regulations shall authorize the construction and operation of micro-reactors",
+          "status": "fetched"
+        },
+        {
+          "label": "Quorum Policy Pulse — New Jersey Senate files micro-reactor, data center and outage bills (Nov 30, 2026)",
+          "url": "https://www.quorum.us/policy-pulse/new-jersey-senate-files-micro-reactor-data-center-and-outage-bills/",
+          "quote": "These are advanced nuclear reactors that produce 20 megawatts or less",
+          "status": "fetched"
+        }
+      ]
+    }
+  ]
+}

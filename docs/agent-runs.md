@@ -759,3 +759,16 @@ Deploy check first: live site matched 4ebd434 (exit 0). Watcher: 3 out-of-band c
 | politics | 179K | 2 dockets, 1 shipped (Dominion 2026 IRP update, 2 GW SMRs) | yes |
 
 ~521K agent tokens for 1 news item and 1 utility filing.
+
+## 2026-12-03 daily refresh (odd day: news, deals, vendors, politics)
+
+Deploy check first: live site matched 4ebd434 (exit 0). Watcher: 7 candidates, one in band (WNN, Antares-ConverDyn); SEC EDGAR still unreachable. Three main-session searches found nothing else after 11-30. Four Haiku agents, 2 at a time. The main session re-read every record against its page: it widened the Antares quote to carry the "more than 20 reactors" figure, and re-cited NJ S4878 to the bill text on pub.njleg.gov (the agent had only a Quorum summary). 2 news, 1 utility filing, 0 corrections. Gates: verify_pass_quotes 4/4 verified, verify_quotes MISMATCH 0 (1138 cache-verified), 158 tests OK, uat_paths mean 1.68. check_pass_numbers flags "42" and "4849" on S4878: 42 is P.L.2026, c.42 in the bill text; 4849 is the cross-reference to the shipped bill.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 160K | 2 items (Antares-ConverDyn, NANO NRG PALLAS) | yes |
+| politics | 169K | 1 docket (NJ S4878, 20 MW micro-reactor authorization) | yes |
+| deals | 151K | 0 records; lead: Eielson completion slipped to 2030 (AF newsletter snippet, 403) | no |
+| vendors | 149K | 0 records (its one item duplicated news) | no |
+
+~629K agent tokens for 2 news items and 1 utility filing. Open leads for a human: Eielson 2030 slip (needs the AF page); CA SB 978 status (governor's 9-22 signing list omits it; leginfo 403).

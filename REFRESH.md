@@ -326,3 +326,8 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   exact id already in `data/dockets.json`; `check_pass_numbers.py` flagged its companion-bill number, and integrate would
   have skipped the id anyway. Grep each new record's id in `data/` before reviewing its prose. Also, a news item that says
   its own subject "cannot yet be read against the 1-20 MW band" (Bluecore BC-15, 45 MWt) is out of band: drop it.
+
+- **2026-12-03: a policy newsletter names a bill; the legislature's own text URL is guessable.** The politics agent cited NJ S4878 to a
+  Quorum digest only. The shipped S4849 row's URL pattern (`pub.njleg.gov/Bills/2026/S5000/<n>_I1.HTM`) fetched S4878's introduced
+  text by curl on the first try, and its wording (amends the Power NJ Act, P.L.2026, c.42) was sharper than the digest's. For any
+  state bill a digest names, try the pattern a shipped row already uses before accepting a secondary source.
