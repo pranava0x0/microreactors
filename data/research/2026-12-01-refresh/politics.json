@@ -1,0 +1,51 @@
+{
+  "_meta": {
+    "captured": "2026-12-01",
+    "agent": "politics",
+    "scope": "Rules and deal design tab: politics and regulation. Type G checks on shipped policy rules; Type F state/utility dockets filed or decided in the last 90 days (since 2026-09-02); Type N policy/regulatory items dated after 2026-11-30.",
+    "angles_run": [
+      "NRC Part 57 final-rule status (NRC page and ANS fetch; NRC and leginfo pages returned 403)",
+      "California SB 978 status (leginfo 403; search summaries only)",
+      "Texas Backup Power Package nuclear eligibility (adopted rule text not reached in fetch)",
+      "State utility dockets naming SMRs: Louisiana nuclear tariff, Kentucky PSC 2025-00186, Dominion SB 454 rider, Georgia PSC, Alaska RCA, Virginia SCC",
+      "State microreactor laws (governor signings)",
+      "NDAA FY2027 microreactor provisions and Army Janus",
+      "NRC microreactor highlights for 2026-12-01 (none found)",
+      "Utility IRPs filed September 2026 with SMR content"
+    ],
+    "absences": [
+      "NRC Part 57 final rule: no Commission vote or final-rule date found. The NRC rulemaking page and regulations.gov returned 403 or search-only results; latest primary-adjacent evidence is ANS 2026-10-22 ('has yet to be finalized'). Shipped 'proposed' status stands; no correction.",
+      "California SB 978 (diesel backup restriction, shipped as 'proposed'): current status not confirmed. leginfo.legislature.ca.gov returned 403. Last confirmed status is May 2026 (held in committee, pending Senate Appropriations). Did not verify whether it was dropped or folded into another bill (search surfaced SB 886 and a September 22, 2026 signing package, neither confirmed to include SB 978). A check needs a fetched primary page.",
+      "Texas Backup Power Package (16 TAC 25.513, adopted May 2026): the adopted-rule text was not reached in the fetch (page 305,916 characters; reads of 0-200,000 showed only the proposed subsection and PUC preamble). The preamble reportedly says the commission declined to add hydrogen or fuel cells, citing PURA 34.0204(5)(A); nuclear eligibility in the adopted text is unverified. The shipped claim is not checked.",
+      "Louisiana PSC 'nuclear tariff' (20-cent fee on Entergy Louisiana, Cleco and SWEPCO bills to fund SMR and microreactor feasibility work): postponed at an August 2026 meeting, with a vote scheduled for the September 16, 2026 meeting per the Louisiana Illuminator (2026-08-13). Outcome of the September vote not found in search. Filing is not a Type F record yet: needs the LPSC docket number and a primary order or minutes.",
+      "Kentucky PSC Case 2025-00186 (nuclear investigation): April 24, 2026 order set a May 12-13, 2026 technical conference. No post-conference order found. Outside the 90-day window except as a possible later order; not filed.",
+      "Dominion Energy Virginia SMR development cost rider (SB 454, 2024): the SCC petition date and docket number were not found. Dominion's North Anna early site permit renewal (NRC, filed July 14, 2026) is federal and outside the Type F scope.",
+      "Georgia PSC: no 2026 SMR or Vogtle-uprate vote found in the window. The December 2025 Georgia Power capacity approval is already context, not new.",
+      "Alaska RCA: no 2026 microreactor filing by Copper Valley Electric Association or Chugach found. Alaska microreactor siting is handled by DEC and NRC, not the RCA.",
+      "FY2027 NDAA (S. 4784 / H.R. 8800): a House Armed Services-passed microreactor amendment and $160M for DOE Office of Nuclear Energy were reported in a trade-press summary, but the amendment text, the final status, and any December 2026 floor or conference date were not verified. No dated in-window item filed.",
+      "Army microreactor program (Janus; Antares at Fort Bragg, Radiant at Fort Benning, Westinghouse eVinci at Fort Drum; up to $2.2B milestone-based, FY2027-2031): already covered by shipped Janus and Army rows; the army.mil release date was not read, so no new dated item.",
+      "NRC advanced reactor highlights and news for 2026-12-01: no dated in-window event found. The NRC highlights page was not fetched successfully; search index's newest NRC item was 2026-11 or earlier.",
+      "Utility IRPs filed September 2026 with SMR content: Ameren Missouri (2026-09-28) is already shipped (ameren-missouri-2026-irp-smr). DTE, Black Hills and Duke Carolinas filings showed no confirmed SMR content in-window (Duke Carolinas filed 2026-08-24, outside the 90-day window)."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-licensing-part57-status-1",
+      "target": "licensing",
+      "file": "policy",
+      "claim": "NRC's proposed microreactor framework (May 2026, for reactors of 100 MWe or less)",
+      "verdict": "confirmed",
+      "evidence": "ANS, dated 2026-10-22, on the NRC's October finalization of the separate DOE/DOD-authorization rule, states that the proposed Part 57 'is aimed at microreactor designs and has yet to be finalized.' No final Part 57 rule or Commission vote date was found through 2026-12-01. The shipped 'proposed' status stands.",
+      "sources": [
+        {
+          "label": "American Nuclear Society (ANS) Nuclear Newswire — NRC finalizes rule on licensing reactors with prior DOE or DOD authorization (2026-10-22)",
+          "url": "https://www.ans.org/news/2026-10-22/article-8512/nrc-finalizes-rule-on-licensing-reactors-with-prior-doe-or-dod-authorization%EF%BC%9BAdvanced/",
+          "quote": "Part 57 is aimed at microreactor designs and has yet to be finalized.",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "dockets": [],
+  "items": []
+}

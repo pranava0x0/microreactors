@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "captured": "2026-12-04",
+    "agent": "news",
+    "scope": "News tab: 1-20 MW microreactor market events dated after 2026-12-03, then a gap-fill over 2026-10-05 to 2026-12-03. Candidates from skip/candidates.json triaged first. Searches only, no sub-agents. 0 fetches: no unshipped in-window event with a dated source was found to fetch.",
+    "angles_run": [
+      "skip/candidates.json triage (Doosan, X-energy/Centrica UK, Ontario-Europe SMR, GE Vernova cost window, Bluecore): all out of band or in web-leads 'do not file'",
+      "DOE Reactor Pilot Program criticality after 2026-12-03",
+      "MARVEL dry criticality (INL): dated action after 2026-12-03",
+      "SPAC and financing: NuCube/Launch Two, Hadron/GigCapital7, Valar, Terra Innovatum",
+      "INL DOME and LOTUS test beds",
+      "Radiant Kaleidos DOME fueled start (main-session item, not filed)",
+      "Aalo, Deployable Energy Unity, Last Energy PWR-5, Natura MSR-1, Terrestrial Project TETRA, Oklo, Valar company sweeps",
+      "Westinghouse eVinci (vendors lane, not filed), BWXT Project Pele (vendors lane), General Atomics EM2 and GA-TES",
+      "HALEU and TRISO fuel deliveries (Centrus, Standard Nuclear, DOE shipments)",
+      "Key hires and departures (Antares CNO, NANO Nuclear CTO, Hadron engineering hires)",
+      "Hadron Energy ConverDyn UF6 agreement (dated 2026-04-30, outside window)"
+    ],
+    "absences": [
+      "No event dated after 2026-12-03 was found in any search result. The search index returned nothing newer than about 2026-11-16 for the sweep companies, so the 12-item target could not be approached from post-12-03 news.",
+      "Gap window 2026-10-05 to 2026-12-03: every dated in-window event I found (INL MARVEL DSA 10-06, Oklo Groves-2 10-13, Radiant DSA full power 10-29, Centrus centrifuge 10-30, Antares Mark-1 NSDA 10-23, NANO-Hyundai 10-27, Standard Nuclear ARPA-E 10-29, Natura/Texas A&M grant 10-29, Terra Innovatum PSAR 11-04, Oklo Groves-1 11-12, Dow/X-energy permit 11-10, Veena/Orion MOU 11-16, NYSERDA plan 11-18, NANO FY2026 11-30, Radiant Oak Ridge FONSI 11-23) is already in skip/news.json.",
+      "INL MARVEL dry criticality: the October 2026 INL release says criticality is anticipated in December 2026. No dated criticality found, so no record. Re-check after 2026-12-18.",
+      "NuCube Energy / Launch Two (LPBB) SPAC closing: the S-4/A and June 25, 2026 agreement are found, but no closing release. Expected second half of 2026. Not filed. The S-4 filing of 2026-09-11 is already shipped.",
+      "Hadron Energy (Nasdaq HDRN, Halo 10 MWe): no news row exists in skip/news.json. The May 2026 listing, the 2026-04-30 ConverDyn UF6 deal, the June patent publication and an August engineering hire are all outside the 60-day window, so not filed. Flag for a later pass.",
+      "Last Energy PWR-5 at Texas A&M RELLIS: no criticality report found after the shipped May 2026 PDSA and October 2026 Texas DSA items.",
+      "Terrestrial Energy Project TETRA: no criticality report found against the July 4, 2026 goal.",
+      "Natura MSR-1: no criticality or grid-operation date found. Fortune (July 2026) says full online operation by 2028.",
+      "Radiant Kaleidos fueled start at DOME: the DOE startup authorization dated 2026-12-04 is the main-session item and is not filed here.",
+      "Personnel: no key hire or departure dated inside 2026-10-05 to 2026-12-03 was found. Antares CNO hire (2026-07-28) is shipped and out of window.",
+      "eVinci NCERC criticality (Sept 3, 2026) and BWXT Project Pele core status are vendor-lane items and were not filed here."
+    ]
+  },
+  "items": []
+}

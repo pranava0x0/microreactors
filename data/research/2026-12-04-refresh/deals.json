@@ -1,0 +1,48 @@
+{
+ "_meta": {
+  "captured": "2026-12-04",
+  "agent": "deals",
+  "scope": "Deals tab: Type G checks on shipped opportunities rows (target = record id), and Type N items for buyer deals dated after 2026-12-03 that skip/news.json lacks.",
+  "angles_run": [
+   "ANPI Buckley, Malmstrom, JBSA: DAF next-steps release and vendor pairing (af.mil release returned HTTP 403; not fetched)",
+   "Eielson NOITA status: searched for a final award after the notice (none found)",
+   "Oklo-Switch master power agreement: searched for any 2026 binding PPA (none found)",
+   "Last Energy and DP World London Gateway: searched for MoU or binding status; fetched gov.uk release (dated 2025-09-15, a plan, not an MoU)",
+   "Equinix-Radiant site assignment: searched for a named Equinix Kaleidos site (none found)",
+   "NANO Nuclear and Supermicro MOU: fetched the company release (May 6, 2026)",
+   "Texas Backup Power Package: searched for application window and rule status (rule adopted per May 7, 2026 report; no application schedule found)",
+   "IANC consortium: searched for current membership (Worley joined, Aug 2026; no complete roster)",
+   "New buyer deals dated after 2026-12-03: three sweeps (generic microreactor PPA, LOI and data-center site, and December 2026 agreement wording); nothing dated after 2026-12-03 surfaced",
+   "NANO Nuclear and Ameresco MOU: dated 2026-01-12, before the window, so not an item"
+  ],
+  "absences": [
+   "No buyer deal dated after 2026-12-03 was found in three sweeps. The search index may not yet carry December 2026 items; no item was invented.",
+   "ANPI next-steps release (af.mil, article 4465439) returned HTTP 403 on fetch, so its date and contract content are unverified. No ANPI status check was written.",
+   "Oklo-Switch: no individual binding PPA under the 12 GW master agreement was found in 2026 sources. Shipped binding false left as is.",
+   "Equinix-Radiant: no named Kaleidos deployment site found. Shipped text is consistent with that.",
+   "Last Energy and DP World: the gov.uk release (2025-09-15) describes plans, not an MoU. Trade press says MoU, but no fetched primary page confirmed an MoU, so no correction was written.",
+   "Texas Backup Power Package: no application window or deadline found for 2026; the PUCT rule is 16 TAC 25.513 per a May 7, 2026 report, which is not a fetched primary page. No check written.",
+   "IANC: full 2026 member roster not found; the Open Group membership page was not fetched. Shipped text does not list members, so no check written.",
+   "Eielson NOITA date conflict (Air Force newsletter, Air and Space Forces, Aug 31 claim) is not re-flagged: settled reading and the shipped date 2025-06-11 stand."
+  ]
+ },
+ "checks": [
+  {
+   "id": "check-nano-supermicro-1",
+   "target": "nano-supermicro",
+   "file": "opportunities",
+   "claim": "MOU signed May 2026",
+   "verdict": "confirmed",
+   "evidence": "NANO Nuclear's own press release is dated May 6, 2026 and describes the Supermicro agreement as a strategic MOU that is non-binding and sets a foundation for future definitive agreements. The shipped row's only source is an aggregator (smrintel); this primary release now supports the date and the MOU status.",
+   "sources": [
+    {
+     "label": "NANO Nuclear Energy — NANO Nuclear Signs Strategic MOU with Supermicro to Power the Next Generation of AI Data Centers with Advanced Nuclear Energy (2026-05-06)",
+     "url": "https://nanonuclearenergy.com/nano-nuclear-signs-strategic-mou-with-supermicro-to-power-the-next-generation-of-ai-data-centers-with-advanced-nuclear-energy/",
+     "quote": "While the MOU is non-binding, it establishes a foundation for future definitive agreements",
+     "status": "fetched"
+    }
+   ]
+  }
+ ],
+ "items": []
+}

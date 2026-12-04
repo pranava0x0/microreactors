@@ -1,7 +1,7 @@
 {
  "_meta": {
   "captured": "2026-09-28",
-  "what_this_is": "16 utility plans, dockets and state laws that name advanced reactors. 1 of them names a reactor of 1-20 MW; 11 model small modular reactors of 100-600 MW, and the rest name nuclear without a size. None of the nine Janus or ANPI host bases has a utility commission filing yet.",
+  "what_this_is": "22 utility plans, dockets and state laws that name advanced reactors. 4 of them name a reactor of 1-20 MW; 13 model small modular reactors, and the rest name nuclear without a size. None of the nine Janus or ANPI host bases has a utility commission filing yet.",
   "method": "The 2026-09-26 filings pass plus the 2026-09-28 contract-approval follow-up, searched against commissions' own dockets, minutes and testimony; integrated by data/research/2026-09-26-refresh/integrate_dockets.py."
  },
  "dockets": [
@@ -474,6 +474,61 @@
      "label": "Cardinal News — Appalachian Power SMR site cost recovery request (2026-11-05)",
      "url": "https://cardinalnews.org/2026/11/05/appalachian-power-asks-to-charge-customers-for-nuclear-reactor-site-development/",
      "quote": "caps the amount that the utility could recover from customers at $125 million total",
+     "status": "fetched"
+    }
+   ]
+  },
+  {
+   "id": "dominion-va-2026-irp-update-smr",
+   "forum": "Virginia State Corporation Commission",
+   "url": "https://www.selc.org/?p=44854",
+   "utility": "Dominion Energy",
+   "state": "VA",
+   "type": "IRP",
+   "date": "2026-10-15",
+   "size_class": "small",
+   "status": "pending",
+   "what_it_says": "Dominion Energy filed its 2026 Integrated Resource Plan update with the Virginia SCC on 2026-10-15. The planning case includes 2 GW of small modular reactors alongside 9 GW of new gas and 3.3 GW of wind. The SCC will review the filing and accept the plan if it is deemed sufficient.",
+   "microreactor_read": "SMRs appear as a planning assumption in a utility roadmap, not as a procurement, so a 1-20 MW unit would have to compete in a later solicitation.",
+   "sources": [
+    {
+     "label": "News From the States (Virginia Mercury) — Dominion Energy roadmap keeps fossil fuels in the mix, expands solar (2026-10-19)",
+     "url": "https://www.newsfromthestates.com/article/dominions-energy-road-map-keeps-fossil-fuels-mix-expands-solar",
+     "quote": "9 gigawatts of natural gas, 3.3 gigawatts of wind, and 2 gigawatts of small modular reactors.",
+     "status": "fetched"
+    },
+    {
+     "label": "Southern Environmental Law Center — press release (2026-10-16)",
+     "url": "https://www.selc.org/?p=44854",
+     "quote": "Yesterday, Dominion Energy filed its 2026 Integrated Resource Plan (IRP) update with the State Corporation Commission (SCC).",
+     "status": "fetched"
+    }
+   ]
+  },
+  {
+   "id": "nj-s4878-micro-reactor-bpu-2026",
+   "forum": "New Jersey Senate",
+   "docket": "S4878",
+   "url": "https://pub.njleg.gov/Bills/2026/S5000/4878_I1.HTM",
+   "utility": "None (state bill; would direct the New Jersey Board of Public Utilities)",
+   "state": "NJ",
+   "type": "legislation",
+   "date": "2026-11-23",
+   "size_class": "micro",
+   "status": "filed",
+   "what_it_says": "S4878 amends the Power NJ Act (P.L.2026, c.42) so that the Board of Public Utilities' implementing rules authorize the construction and operation of micro-reactors, defined as advanced nuclear reactors with a power production capacity of 20 megawatts or less, provided the design has NRC approval. Introduced 2026-11-23 by Sen. Carmen F. Amato, Jr. It is separate from S4849, the Micro-Reactor Incentive Act; this bill carries no incentive, cost recovery or siting terms.",
+   "microreactor_read": "It would make New Jersey's advanced-nuclear rules name 20 MW-class reactors explicitly; it creates no funding or buyer by itself.",
+   "sources": [
+    {
+     "label": "New Jersey Legislature — S4878, introduced text (23 Nov 2026)",
+     "url": "https://pub.njleg.gov/Bills/2026/S5000/4878_I1.HTM",
+     "quote": "The rules and regulations shall authorize the construction and operation of micro-reactors",
+     "status": "fetched"
+    },
+    {
+     "label": "Quorum Policy Pulse — New Jersey Senate files micro-reactor, data center and outage bills (Nov 30, 2026)",
+     "url": "https://www.quorum.us/policy-pulse/new-jersey-senate-files-micro-reactor-data-center-and-outage-bills/",
+     "quote": "These are advanced nuclear reactors that produce 20 megawatts or less",
      "status": "fetched"
     }
    ]
