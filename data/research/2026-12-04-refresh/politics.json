@@ -1,0 +1,69 @@
+{
+ "_meta": {
+  "captured": "2026-12-04",
+  "agent": "politics",
+  "scope": "Rules and deal design tab: politics and regulation. Type G checks on shipped policy rows; Type F dockets and Type N items after 2026-12-03 (none qualifying found).",
+  "angles_run": [
+   "NRC Part 57 status (final vs proposed; due date)",
+   "California SB 978 backup-generator bill status",
+   "Texas Backup Power Package Program technology eligibility (16 TAC 25.513)",
+   "State microreactor and SMR laws 2026 (Pennsylvania Act 37, Illinois, Alaska, New Jersey)",
+   "State PUC / IRP / RFP dockets naming SMRs or microreactors, last 90 days",
+   "Louisiana PSC 20-cent nuclear tariff (feasibility fee for SMRs and microreactors)",
+   "FERC EL25-49 co-location status after June 2026",
+   "NDAA FY2027 microreactor provisions",
+   "Energy and Water FY2027 appropriations, Office of Nuclear Energy",
+   "NRC Commission votes on microreactor items, Dec 2026",
+   "Policy news dated 2026-12-01 to 2026-12-04",
+   "Georgia, Indiana, Virginia SMR cost-recovery petitions"
+  ],
+  "absences": [
+   "Part 57 final rule due 2026-11-23 (task brief): no source found saying it is final or due that date. NRC Part 57 page (last updated 2026-09-14) still shows a proposed rule with no target date; no final rule found in searches.",
+   "California SB 978 current status: leginfo.legislature.ca.gov and legiscan.com both returned HTTP 403. A tracker last verified 2026-05-18 shows 'Held in committee and under submission' after the 2026-05-14 hearing. No later status found, so the shipped 'held since May 14' line is neither confirmed nor corrected.",
+   "Texas Backup Power Package adopted rule text (16 TAC 25.513): Texas SOS pages returned 404 or redirect. The nuclear-exclusion sentence is checked against a trade-press summary of the rule only, not the rule text.",
+   "New 90-day dockets not in skip/dockets.json: none found. Louisiana PSC nuclear tariff (20-cent monthly fee on Entergy Louisiana, Cleco and SWEPCO bills to fund SMR and microreactor feasibility work) was postponed from about 2026-08-12 with a vote set for 2026-09-16. No docket number, vote outcome or fetched primary filing found; the Louisiana Illuminator article (2026-08-13) returned HTTP 403. Next run should pull the LPSC 2026-09-16 minutes.",
+   "Pennsylvania HB 2017 (Act 37 of 2026): adds SMR and micro-reactor definitions and a separate fee structure for these reactors. Signed about 2026-07-20 (House release dated 2026-07-21, signing date not stated on the page). Outside the 90-day window and not filed. Effective date conflicts between sources (2026-09-18 vs 60 days after enactment).",
+   "Items after 2026-12-03: none verified. Searched NDAA FY27 (House Armed Services Committee passed a microreactor amendment for INDOPACOM in June 2026; no conference result found), FY27 Energy and Water (House committee approved 2026-05-20; no microreactor line item found), NRC Commission votes (none found for December 2026) and policy news for 2026-12-01 to 2026-12-04 (none).",
+   "FERC EL25-49: June 18, 2026 rehearing order (EL25-49-002) confirmed by search; no later order, rehearing request or compliance deadline found, so the shipped row is not re-checked.",
+   "Searches and fetches stopped at roughly 23 web searches and 9 fetches, under the budget, because most primary dockets were behind HTTP 403 or had no dated post-2026-09 filing that qualified."
+  ]
+ },
+ "checks": [
+  {
+   "id": "check-licensing-1",
+   "target": "licensing",
+   "file": "policy",
+   "claim": "NRC's proposed microreactor framework (May 2026, for reactors of 100 MWe or less) would approve fleets of identical units, allow limited construction ahead of full permitting, and streamline environmental review; NRC's own estimate is $3.76–11.84B in combined savings and licensing-to-deployment in 6–12 months for qualifying designs.",
+   "verdict": "confirmed",
+   "evidence": "NRC's Part 57 rulemaking page, last updated 2026-09-14, describes Part 57 as a proposed rule (91 FR 23628) and shows no final rule, comment-period close or final-rule due date. No later final rule was found in searches. The proposed-rule status in the shipped row still holds.",
+   "sources": [
+    {
+     "label": "NRC — Proposed Part 57 licensing requirements for microreactors and other reactors with comparable risk profiles",
+     "url": "https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/modernizing-how-we-regulate/rulemaking/proposed-part-57-licensing-requirements-for-microreactors-and-other-reactors-with-comparable-risk-profiles",
+     "quote": "Proposed Title 10 of the Code of Federal Regulations (10 CFR) Part 57 would establish a risk-informed and performance-based regulatory framework.",
+     "status": "fetched"
+    }
+   ]
+  },
+  {
+   "id": "check-diesel-1",
+   "target": "diesel",
+   "file": "policy",
+   "claim": "The $1.8B program (16 TAC §25.513, adopted May 2026) funds critical facilities under 2.5 MW to install a hybrid backup package, but fixes the technology mix to natural gas or propane generation, battery storage and solar. Nuclear is not an eligible source.",
+   "verdict": "confirmed",
+   "evidence": "The Public Utility Commission of Texas adopted the Texas Backup Power Package rule on 2026-05-07. A fetched trade-press summary says the systems 'must include a combination of natural gas or propane generation, battery storage, and solar generation.' It does not say nuclear is excluded, and the adopted rule text could not be retrieved, so 'Nuclear is not an eligible source' is not supported by the fetched material.",
+   "sources": [
+    {
+     "label": "SCTTX — PUC of Texas Adopts Rule for Texas Backup Power Package Program",
+     "url": "https://scttx.com/node/50226",
+     "quote": "The systems must include a combination of natural gas or propane generation, battery storage, and solar generation",
+     "status": "fetched"
+    }
+   ],
+   "agent_verdict": "unsupported",
+   "review": "Overruled by main session 2026-12-04: the row's cached source (energychoicematters 2026-05-08) and the agent's SCTTX page both say the systems 'must include a combination of natural gas or propane generation, battery storage, and solar generation'. A fixed technology mix with no nuclear option supports 'not an eligible source'. The adopted rule text (16 TAC 25.513) is still unread; flagged for a human in the PR body."
+  }
+ ],
+ "dockets": [],
+ "items": []
+}

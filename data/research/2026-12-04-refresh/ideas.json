@@ -1,0 +1,45 @@
+{
+  "_meta": {
+    "captured": "2026-12-04",
+    "agent": "ideas",
+    "scope": "Why microreactors tab (arguments, studies). Type G checks on time-sensitive argument numbers; Type N-style study items dated after 2026-12-03 only.",
+    "angles_run": [
+      "studies: microreactor cost study Dec 2026",
+      "studies: DOE Liftoff update 2026 (found Oct 2024 WNN item, out of window)",
+      "studies: NEI/EPRI/INL 1-20 MW analysis Dec 2026",
+      "liability: Price-Anderson inflation adjustment 2026 (none found; 2023 rule fetched)",
+      "thresholds: ERCOT small generation 10 MW timeline 2026 (threshold confirmed, months not found)",
+      "thresholds: ERCOT large load / 10 MW protocol 2026 (PUCT Batch Zero June 2026, not argument-relevant)",
+      "inherit: MISO surplus interconnection time to COD (no surplus-specific figure found)",
+      "studies: microreactor LCOE new 2026 national lab study (INL March 2026 review only, not dated after 2026-12-03)"
+    ],
+    "absences": [
+      "No study, report or analysis dated after 2026-12-03 found on microreactor economics, deployment or policy from DOE, INL, NEI, EPRI, IEA, CBO/GAO, or academic cost work. Searches returned 2024-2026 documents only.",
+      "DOE Liftoff microreactor update: only the Pathways to Commercial Liftoff - Advanced Nuclear update (Oct 2024) surfaced. Not in window.",
+      "INL MOUSE / MARVEL LCOE table (March 2026 MRP review, gain.inl.gov) cited in a search snippet only; the full PDF was not fetched and scenario definitions are unknown, so no record.",
+      "ERCOT Small Generation (<10 MW) study timelines (the 8-12 month and 18-30 month figures in thresholds) could not be verified: no fetched ERCOT page stated them. Threshold of 10 MW confirmed in ERCOT Planning Guide Section 5 text. Not checked as a Type G verdict.",
+      "MISO surplus interconnection service average time to commercial operation (claimed in inherit as about one year since 2024) not found. LBL Queued Up 2026 PDF exceeded the fetch size limit; general-queue median 61 months (2025 builds) is for all projects, not surplus, so it does not contradict the record.",
+      "Price-Anderson 10 CFR 140.11 and 140.12 pages (eCFR) redirected to an unrelated host and were not followed. The $4,500,000 floor and $74,000,000 cap in the liability argument are unverified; only the $158,026,000 figure was checked.",
+      "No 2026 Price-Anderson inflation-adjustment rule found; the 2023 rule (effective 2023-10-05) is the latest seen. Next statutory adjustment is expected in roughly 2028 (inference, not stated in a source)."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-liability-1",
+      "target": "liability",
+      "file": "arguments",
+      "claim": "accepts a contingent retrospective assessment of $158,026,000",
+      "verdict": "confirmed",
+      "evidence": "NRC final rule, Inflation Adjustments to the Price-Anderson Act Financial Protection Regulations, effective October 5, 2023, states the adjusted amounts result in 'a maximum total premium of $158,026,000 and an annual standard deferred premium of $24,714,000'. The rule uses the term 'maximum total premium' for the retrospective amount; the shipped wording is consistent with it. No later adjustment found in search.",
+      "sources": [
+        {
+          "label": "NRC — Inflation Adjustments to the Price-Anderson Act Financial Protection Regulations (Federal Register, 2023-09-05)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2023-09-05/html/2023-19009.htm",
+          "quote": "results in a maximum total premium of $158,026,000 and an annual standard deferred premium of $24,714,000",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "items": []
+}

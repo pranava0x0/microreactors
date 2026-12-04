@@ -331,3 +331,9 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   Quorum digest only. The shipped S4849 row's URL pattern (`pub.njleg.gov/Bills/2026/S5000/<n>_I1.HTM`) fetched S4878's introduced
   text by curl on the first try, and its wording (amends the Power NJ Act, P.L.2026, c.42) was sharper than the digest's. For any
   state bill a digest names, try the pattern a shipped row already uses before accepting a secondary source.
+
+- **2026-12-04: a hand-typed count in a `_meta.what_this_is` intro rots while every gate stays green.** The Dockets intro still said
+  "16 ... 1 of them names a reactor of 1-20 MW" two months and six added rows later (22 rows, 4 micro); the merge-gate review
+  caught it, no test did. After integrate adds a docket, segment or region, re-count the intro's numbers by `size_class`/`type`.
+  Same day: the even-day Friday run cost ~1.01M agent tokens for one correction (applications again, per the 11-26 note), and
+  the day's only news was a same-day Business Wire release that the main session read by curl from financialcontent.com.

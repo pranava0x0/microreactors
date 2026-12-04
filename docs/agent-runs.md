@@ -772,3 +772,19 @@ Deploy check first: live site matched 4ebd434 (exit 0). Watcher: 7 candidates, o
 | vendors | 149K | 0 records (its one item duplicated news) | no |
 
 ~629K agent tokens for 2 news items and 1 utility filing. Open leads for a human: Eielson 2030 slip (needs the AF page); CA SB 978 status (governor's 9-22 signing list omits it; leginfo 403).
+
+## 2026-12-04 daily refresh (even day: all seven lanes)
+
+Deploy check first: live site matched 4ebd434 (exit 0). Watcher: 5 candidates, all out of band (Doosan, X-energy/Centrica, Ontario, GE Vernova); SEC EDGAR still unreachable. Three main-session searches found Radiant's DOE startup authorization (Business Wire, 12-04); the main session read it by curl from the financialcontent.com copy, wrote the item itself (`main.json`), and updated the shipped Radiant vendor row ("Readiness Review next" -> startup authorized, fuel load next). Seven Haiku agents, 2 at a time. 1 news, 1 correction (NASA LR-1 is 20 kWe, not "at least 100 kWe"; power_class and microreactor_read edited to match), 1 overrule (politics called TBPP's "nuclear is not eligible" unsupported; the row's cached source gives the fixed gas/propane, battery and solar mix). Also fixed the Dockets intro, which still said "16 ... 1 of them names a reactor of 1-20 MW" against 22 rows and 4 micro. Gates: verify_pass_quotes 8 verified / 1 unreachable (NRC 403 on a confirm), check_pass_numbers 2/2, verify_quotes MISMATCH 0 (1142 cache-verified), 158 tests OK, uat_paths mean 1.69.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 152K | 0 records (Radiant left to the main session) | no |
+| deals | 137K | 1 confirm (NANO-Supermicro, primary release found) | marginal |
+| vendors | 132K | 1 unsupported (Antares JBSA 2028 vs KSAT "2029"; primary BW release 403) | lead only |
+| politics | 166K | 2 checks (Part 57 still proposed; TBPP overruled) | marginal |
+| applications | 165K | 1 correction (NASA LR-1 20 kWe); Aberdeen 390 MWe held, out of band | yes |
+| costs | 132K | 0 records | no |
+| ideas | 130K | 1 confirm (Price-Anderson $158,026,000) | marginal |
+
+~1.01M agent tokens for 1 correction and 2 confirmations; the day's one news item came from the main session. Open leads for a human: Antares JBSA first-power year (2028 shipped, KSAT quotes Antares saying 2029); TBPP rule text (16 TAC 25.513) still unread.

@@ -1,0 +1,84 @@
+{
+  "_meta": {
+    "captured": "2026-12-04",
+    "agent": "applications",
+    "scope": "Applications tab: shipped-record checks (segments, deployment_sites, regions) and new buyer applications the tab lacks or covers thinly. Searches run inline; no sub-agents; no tools/ scripts run except the validator.",
+    "angles_run": [
+      "Type G: nasa-doe-fsp-lunar (lunar fission surface power) - corrected",
+      "Type G: penn-state-evinci / uiuc-kronos-mmr / tamu-rellis-aalo (university reactors) - no change",
+      "Type G: steady-energy-ldr50 (district heat, Helsinki pilot) - no change",
+      "Type G: last-energy-london-gateway (ports) - no 2026 milestone found, no change",
+      "Type G: arctic-microreactor-canada (Canadian north) - no change found",
+      "Type G: cvea-valdez (Alaska) - no 2026 update found",
+      "Type G: uvation-data-center-pilot and aalo-crusoe-inl-data-center (data centers) - no contradiction, no change",
+      "Type S: hospitals - no 2026 microreactor-hospital agreement found, 2 searches",
+      "Type S: disaster recovery and emergency power - INL and Janus descriptions only, no kW or MW figure found",
+      "Type S: hydrogen and ammonia - studies and MOUs only, no dated 2026 plant with a power figure",
+      "Type S: mines - Prodigy/Des Nedhe MOU (undated 2026, Business Wire URL 2024), Red Dog case study; no signed 2026 deal with MW",
+      "Type S: military installation civilian loads - Army September 2026 conditional lease awards; Aberdeen Proving Ground filed, Picatinny and Tobyhanna lack a power figure",
+      "Type S: Deep Fission Kansas (Great Plains Industrial Park) - already shipped in news as deep-fission-gpda-master-energy-purchase-2026-10-20; not refiled",
+      "Type E: regions - all candidate regions already in skip/regions.json; none filed"
+    ],
+    "absences": [
+      "Hospital microreactor agreement with a stated MW figure, 2026: searched, nothing found (2 searches).",
+      "Disaster-recovery or emergency microreactor with a kW or MW figure: INL describes mobile microreactors for disaster response but gives no size; Janus award descriptions give no size.",
+      "Hydrogen or ammonia plant with a dated 2026 milestone and a power figure: Ukraine pilot, Terrestrial-KBR study and NewHydrogen-NuCube MOU are undated or studies; not filed.",
+      "Mine-site microreactor signed in 2026 with an MW figure: not found. Red Dog is an INL case study, not a contract. Prodigy/Des Nedhe MOU has no 2026 date.",
+      "Picatinny Arsenal (Ameresco, Army lease, Sept 2026): microreactor and SMR technology and size not yet named; not filed.",
+      "Tobyhanna Army Depot (Frontier Power USA, Army lease, Sept 2026): no nuclear technology or MW figure found; not filed.",
+      "Fort Detrick, Letterkenny, West Point (Indelible-Bloom, Army lease, Sept 2026): reported as fuel-cell generation, not a reactor, and no MW figure; not filed.",
+      "NASA LR-1 solicitation text (SPARC RFP) was not fetched; the 20 kWe figure and the 21 December 2026 due date rest on the nasa.gov release page and the ANS article. Award status not found.",
+      "Uvation / Terra Innovatum 1 MWe pilot: no 2026 signed deployment, site or construction update found. Shipped LOI status stands.",
+      "Last Energy / DP World London Gateway: no 2026 milestone found; ONR licensing target of end-2027 reported but not verified against the ONR page. Shipped text not changed.",
+      "CVEA Valdez microreactor: no 2026 update found; sources are 2022-2023 coverage. Shipped tabled status not changed.",
+      "Penn State 2026 MOU with Westinghouse (news.engr.psu.edu) noted in search; the shipped row is a 2025 LOI and is not contradicted; not checked against the primary page."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-nasa-doe-fsp-lunar-1",
+      "target": "nasa-doe-fsp-lunar",
+      "file": "segments",
+      "claim": "NASA says it will put a nuclear reactor on the Moon by the first quarter of fiscal year 2030, and has asked industry for a design of at least 100 kilowatts electric with a closed Brayton power cycle.",
+      "verdict": "outdated",
+      "evidence": "NASA's release (byline 23 November 2026) says Lunar Reactor-1 (LR-1) will be a small fission power system generating 20 kilowatts of electricity, issued under a request for proposals with proposals due 21 December 2026. The 100 kWe figure is from NASA's earlier 2025 request for information, which is superseded for the current solicitation. ANS (24 November 2026) reports the same RFP.",
+      "correction": "NASA says it will put a nuclear reactor on the Moon by the first quarter of fiscal year 2030, and its Lunar Reactor-1 request for proposals seeks a system generating 20 kilowatts electric.",
+      "sources": [
+        {
+          "label": "NASA - NASA Seeks Partners to Design First Nuclear Reactor for the Moon (2026)",
+          "url": "https://www.nasa.gov/technology/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
+          "quote": "Lunar Reactor-1 (LR-1) will be a small fission power system that will generate 20 kilowatts of electricity",
+          "status": "fetched"
+        },
+        {
+          "label": "American Nuclear Society - NASA solicits lunar reactor proposals (2026)",
+          "url": "https://www.ans.org/news/article-8617/nasa-solicits-lunar-reactor-proposals/",
+          "quote": "NASA has launched a request for proposals seeking industry partners to develop Lunar Reactor-1 (LR-1)",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "id": "army-aberdeen-ameresco-imsr",
+      "segment": "military installation power (commercial lease)",
+      "name": "Ameresco and Terrestrial Energy at Aberdeen Proving Ground (Army conditional lease)",
+      "status": "proposed",
+      "power_class": "390 MWe IMSR (Phase 2, after natural gas)",
+      "timeline": "Army announcement reported 21 September 2026; no construction or operating date announced",
+      "sponsor": "U.S. Army",
+      "vendor": "Ameresco; Terrestrial Energy",
+      "what_it_says": "The Army's September 2026 announcement pairs Ameresco, collaborating with Terrestrial Energy, with Aberdeen Proving Ground in Maryland as a commercial power project. The ANS article describes Terrestrial's reactor as a 390-MWe, LEU-fueled design, already involved with another federal deployment program.",
+      "microreactor_read": "At 390 MWe the reactor is far above the 1-20 MW band, and the load is installation power with gas first, so it is not a microreactor buyer. Only the lease selection is public; no price or power purchase is named.",
+      "sources": [
+        {
+          "label": "American Nuclear Society - Army announces new power projects for installations (2026)",
+          "url": "https://www.ans.org/news/2026-09-21/article-8416/army-announces-new-power-projects-for-installations/",
+          "quote": "390-MWe, LEU-fueled reactor design",
+          "status": "fetched"
+        }
+      ]
+    }
+  ]
+}
