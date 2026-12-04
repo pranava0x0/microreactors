@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "captured": "2026-12-03",
+    "agent": "deals",
+    "scope": "Deals tab: Type G checks on shipped opportunities rows (not on recently-checked.md), and Type N-style buyer deals dated after 2026-11-30 that skip/news.json lacks. Checks run: anpi-buckley, anpi-malmstrom, eielson, oklo-switch, uk-lastenergy, equinix-radiant. Zero checks and zero items met the contract's bar.",
+    "angles_run": [
+      "Type G: anpi-buckley (Radiant ANPI selection, 2026-04-22): search only; consistent with shipped row, no check written",
+      "Type G: anpi-malmstrom (Westinghouse ANPI selection, 2026-04-23): search only; consistent with shipped row, no check written",
+      "Type G: eielson (Oklo NOITA): search only; the June 2026 AF CAMP newsletter (eielson.af.mil) and af.mil milestone article returned HTTP 403 to WebFetch; the 2030 completion slip is search-snippet only and is not filed",
+      "Type G: oklo-switch (12 GW non-binding Master Power Agreement): search only; no 2026 update found, so no check written",
+      "Type G: uk-lastenergy (DP World Thames Freeport / London Gateway): search plus fetch of POWER article on Last Energy 2023 PPAs; the 2023 UK PPAs name no buyer, none identified as DP World, so the shipped 'no disclosed executed PPA' reading is not contradicted; no check written",
+      "Type G: equinix-radiant: search only; the deposits/pre-orders reading is settled and not re-flagged; no 2026 site assignment found",
+      "Items: sweep of microreactor PPA, LOI, MOU and site-selection news dated 2026-12-01 to 2026-12-03 (general, Oklo, NANO, Valar/Aalo/Deployable, Radiant/Antares, Army Janus OTA execution); no microreactor buyer deal dated after 2026-11-30 found",
+      "Out-of-band or non-deal items seen and not filed: OPG 14 BWRX-300 UK / 24 Poland SMRs (2026-12-03; SMR scale, already out of band in web-leads); Sargent & Lundy / ENTRA1 NuScale alliance (2026-12-01; alliance, not a buyer deal); ConverDyn-Antares fuel agreement (web-leads, fuel supply, not a site deal)",
+      "Skipped per recently-checked.md: janus, anpi-jbsa, doe-pilot, canada-src, nano-supermicro"
+    ],
+    "absences": [
+      "Type G eielson: could not fetch the Air Force primary pages (eielson.af.mil June 2026 newsletter; af.mil article 4213048) to confirm the 2030 completion slip or the NOITA date; a search snippet gives NOITA as 2025-06-11 in one source and Aug. 31 in an Air Force release, so the shipped date stays unverified",
+      "Type G oklo-switch: no 2026 status update found in search; a check needs a fetched Oklo investor or SEC page, and none was reached",
+      "Type G equinix-radiant: no 2026 site assignment or delivery-schedule update found; Equinix's own release was not fetched",
+      "Items: no buyer deal (PPA, MOU, LOI, contract, site selection) naming a microreactor, a site and a vendor was found dated 2026-12-01 to 2026-12-03; searches for Valar, Aalo, Deployable Energy and NANO returned no December 2026 agreements",
+      "Oklo-Meta (January 2026) and Kairos-TVA-Google (2025, 50 MW) surfaced in searches but are outside the 2026-11-30 window or already shipped as older deals; not re-filed",
+      "Search index coverage for 2026-12-01 to 2026-12-03 appears thin; no date-filtered result was confirmed as a primary-source event in that window"
+    ]
+  },
+  "checks": [],
+  "items": []
+}

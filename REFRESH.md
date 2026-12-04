@@ -314,3 +314,26 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   run failed in `deploy-pages`; the routine checked CI before the merge but never the deploy after it, so the site
   served pre-11-20 data until #41 merged on 11-26. `tools/check_deploy.py` now closes the loop (step 9), and the
   merge age moved from 2 days to 3.
+
+- **2026-12-01: an odd-day Monday after a heavy 11-30 run had nothing left to find.** The watcher's two candidates were
+  out of band and three main-session searches found no event after 11-30; four lanes cost ~608K tokens for two
+  confirmations. When the watcher and the main-session searches both come back empty, run news and politics only
+  (deals and vendors re-confirm rows on a 4-day rotation that one skipped day does not hurt). Also: a search result's
+  "NRC proposes microreactor framework" URL was the April Part 57 release; open the page date before treating any
+  regulator headline as new.
+
+- **2026-12-02: an agent will re-file a shipped docket under its own id.** The politics agent filed NJ S4849 with the
+  exact id already in `data/dockets.json`; `check_pass_numbers.py` flagged its companion-bill number, and integrate would
+  have skipped the id anyway. Grep each new record's id in `data/` before reviewing its prose. Also, a news item that says
+  its own subject "cannot yet be read against the 1-20 MW band" (Bluecore BC-15, 45 MWt) is out of band: drop it.
+
+- **2026-12-03: a policy newsletter names a bill; the legislature's own text URL is guessable.** The politics agent cited NJ S4878 to a
+  Quorum digest only. The shipped S4849 row's URL pattern (`pub.njleg.gov/Bills/2026/S5000/<n>_I1.HTM`) fetched S4878's introduced
+  text by curl on the first try, and its wording (amends the Power NJ Act, P.L.2026, c.42) was sharper than the digest's. For any
+  state bill a digest names, try the pattern a shipped row already uses before accepting a secondary source.
+
+- **2026-12-04: a hand-typed count in a `_meta.what_this_is` intro rots while every gate stays green.** The Dockets intro still said
+  "16 ... 1 of them names a reactor of 1-20 MW" two months and six added rows later (22 rows, 4 micro); the merge-gate review
+  caught it, no test did. After integrate adds a docket, segment or region, re-count the intro's numbers by `size_class`/`type`.
+  Same day: the even-day Friday run cost ~1.01M agent tokens for one correction (applications again, per the 11-26 note), and
+  the day's only news was a same-day Business Wire release that the main session read by curl from financialcontent.com.

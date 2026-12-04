@@ -1,19 +1,19 @@
 {
   "_meta": {
-    "captured": "2026-11-30",
+    "captured": "2026-12-04",
     "what_this_is": "Dated events in the microreactor market, newest first. Each row says which instrument the event rests on.",
-    "binding_note": "64 of 119 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 55 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
-    "window": "2026-01-05 to 2026-11-30",
+    "binding_note": "65 of 123 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 58 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
+    "window": "2026-01-05 to 2026-12-04",
     "refresh": "New items come from watching six trade and government news feeds and SEC filings. Each one is read against its source document before it goes up, because a headline alone cannot tell a selection from a signed contract."
   },
   "categories": [
     {
       "id": "regulatory",
-      "count": 25
+      "count": 26
     },
     {
       "id": "fuel",
-      "count": 21
+      "count": 24
     },
     {
       "id": "contract",
@@ -49,6 +49,94 @@
     }
   ],
   "items": [
+    {
+      "id": "radiant-kaleidos-doe-startup-authorization-2026-12-04",
+      "date": "2026-12-04",
+      "headline": "DOE clears Radiant to start up Kaleidos at INL's DOME",
+      "companies": [
+        "Radiant"
+      ],
+      "category": "regulatory",
+      "what_happened": "DOE granted Radiant startup authorization for its Kaleidos microreactor at the DOME facility at Idaho National Laboratory, after a three-week readiness review of the reactor's construction, systems, staff and procedures. Radiant will next load fuel and run a five-phase campaign from zero-power criticality to 1 MW thermal, then full power and full temperature, ending with a continuous run of at least 150 hours at full power without operator intervention.",
+      "why_it_matters": "The readiness review was the last DOE step named before fueling, so the next milestone is fuel load and first criticality. The release gives no date for either.",
+      "binding": true,
+      "binding_note": "A regulatory authorization granted, not a sale. No fuel-load or criticality date is given.",
+      "sources": [
+        {
+          "label": "Radiant via Business Wire (FinancialContent copy), Radiant Receives DOE Authorization for Startup, Advancing Kaleidos to Become the Only Microreactor Cleared for a Historic Full-Power Test (Dec. 4, 2026)",
+          "url": "https://www.financialcontent.com/article/bizwire-2026-12-4-radiant-receives-doe-authorization-for-startup-advancing-kaleidos-to-become-the-only-microreactor-cleared-for-a-historic-full-power-test",
+          "quote": "Completion of DOE readiness review and receiving startup authorization is a key prerequisite to fueling Kaleidos.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "antares-converdyn-uranium-conversion-2026-12-03",
+      "date": "2026-12-03",
+      "headline": "Antares signs uranium and conversion deal with ConverDyn",
+      "companies": [
+        "Antares",
+        "ConverDyn",
+        "Solstice Advanced Materials",
+        "General Atomics"
+      ],
+      "category": "fuel",
+      "what_happened": "Antares agreed a uranium procurement and conversion deal with ConverDyn, a partnership of Solstice Advanced Materials and General Atomics. World Nuclear News says it covers enough natural uranium to fuel more than 20 reactors, plus UF6 conversion services. The article gives no signing date and no price.",
+      "why_it_matters": "Antares is securing the front end of its fuel chain, not only fabrication. The volume is for its whole program, so it does not tell a buyer how much fuel a single 1-20 MW unit needs or when it arrives.",
+      "binding": false,
+      "binding_note": "Reported as an agreement, but the article gives no signing date and no terms, and no primary release was found. Treat as announced, not verified as executed. Item date is the article date (3 December 2026), not a confirmed signing date.",
+      "sources": [
+        {
+          "label": "World Nuclear News — ConverDyn agreement sees Antares secure its fuel supply (2026-12-03)",
+          "url": "https://www.world-nuclear-news.org/articles/converdyn-agreement-sees-antares-secure-its-fuel-supply",
+          "quote": "enough natural uranium to fuel more than 20 reactors and uranium hexafluoride (UF6) conversion services",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "srs-h-canyon-haleu-head-end-2026-11-30",
+      "date": "2026-11-30",
+      "headline": "SRS H Canyon is ready to start the first HALEU processing steps",
+      "companies": [
+        "DOE Savannah River Site"
+      ],
+      "category": "fuel",
+      "what_happened": "The Savannah River Site says its H Canyon facility is ready to start the first stages of processing stored used fuel for the FUEL mission, which aims to produce 22.8 metric tons of HALEU. Dissolution and head end are the stages cleared to begin; first-cycle work is expected this fiscal year after maintenance, and DOE-EM estimates downblending will start in 2027.",
+      "why_it_matters": "HALEU supply is one of the bottlenecks for advanced reactors, microreactors included. This adds a DOE-run source, but the first downblended HALEU is estimated for 2027 and the 22.8 metric ton goal is a site target, not a contract.",
+      "binding": false,
+      "binding_note": "A readiness statement and a DOE-EM schedule estimate. Head end and first-cycle processing have not been reported as complete, and no HALEU has been produced.",
+      "sources": [
+        {
+          "label": "American Nuclear Society, Nuclear Newswire — SRS to begin head end processes for HALEU production at H Canyon (2026-11-30)",
+          "url": "https://www.ans.org/news/2026-11-30/article-8623/srs-to-begin-head-end-processes-for-haleu-production-at-h-canyon/",
+          "quote": "is ready to begin the first stage in a series of processes",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "nano-nrg-pallas-kronos-fuel-irradiation-2026-11-30",
+      "date": "2026-11-30",
+      "headline": "NANO Nuclear reserves NRG PALLAS reactor time for KRONOS fuel tests",
+      "companies": [
+        "NANO Nuclear Energy",
+        "NRG PALLAS"
+      ],
+      "category": "fuel",
+      "what_happened": "NANO Nuclear paid a reservation fee to secure capacity at the NRG PALLAS High Flux Reactor in Petten, the Netherlands, for irradiation testing of TRISO fuel for its KRONOS MMR. Fuel qualification activities are expected to begin in the second half of 2027. NANO Nuclear is responsible for arranging transport of the fuel specimens. The fee amount is not disclosed.",
+      "why_it_matters": "It sets a second-half 2027 date for the fuel qualification step on the KRONOS design. For a buyer, this is schedule evidence only; no fuel is delivered and the reactor is not yet licensed.",
+      "binding": false,
+      "binding_note": "A reservation fee was paid, but the release gives no fee amount and no contract terms, so it is not treated as an executed irradiation agreement.",
+      "sources": [
+        {
+          "label": "GlobeNewswire (via Finviz) — NANO Nuclear Advances KRONOS MMR Fuel Qualification Program with NRG PALLAS Irradiation Campaign (2026-11-30)",
+          "url": "https://finviz.com/news/428117/nano-nuclear-advances-kronos-mmr-fuel-qualification-program-with-nrg-pallas-irradiation-campaign",
+          "quote": "Fuel qualification activities are expected to begin during the second half of 2027.",
+          "status": "fetched"
+        }
+      ]
+    },
     {
       "id": "nano-fy2026-results-kronos-targets-2026-11-30",
       "date": "2026-11-30",

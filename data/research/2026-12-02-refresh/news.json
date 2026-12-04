@@ -1,0 +1,53 @@
+{
+ "_meta": {
+  "captured": "2026-12-02",
+  "agent": "news",
+  "scope": "News tab: 1-20 MW microreactor events dated after 2026-11-30, plus any unshipped in-band gap in the prior 60 days. Started from skip/candidates.json (three WNN watcher items, all out of band), then searched the angle list and the company sweep. Quiet window: the index and the ANS and WNN listing pages show no in-band microreactor event after 2026-11-30 beyond the two items filed.",
+  "angles_run": [
+   "watcher candidates (KHNP composite SMR, Lodz SMR, Temelin fuel): Lodz fetched (300 MWe BWRX-300, out of band); KHNP and Temelin out of band by title",
+   "carry-over leads: MARVEL dry criticality (INL), NRC Radiant R-50 Part 70 review, Nuclea Moltex completion",
+   "listing pages: WNN and ANS New Reactors index for 2026-11-30 to 2026-12-02",
+   "criticality and testing: Antares, Aalo, Valar, Last Energy PWR-5, Natura, Westinghouse eVinci, General Atomics GA-TES, Deployable Energy (DOME)",
+   "financing and SPAC/IPO: NuCube Launch Two (S-4/A only), Centrus, Oklo, Deep Fission, Kairos, Blue Energy, Holtec, Terrestrial Energy",
+   "maritime: Bluecore Energy, Tesser Atomics, Ocean Atomics, IAEA ATLAS (ANS 2026-12-02)",
+   "fuel: HALEU and TRISO (SRS H Canyon FUEL mission, Centrus, Standard Nuclear)"
+  ],
+  "absences": [
+   "INL MARVEL dry criticality: the 2026-10-06 INL release says criticality is anticipated in December 2026. No post-October primary or trade report confirming a dated criticality was found, so not filed.",
+   "NRC Radiant R-50 Part 70 review: a secondary summary says the review is expected to finish by 2026-12-18. No dated NRC action after 2026-11-30 was found (NRC pages blocked to non-browser fetches). A future target is not an event, so not filed.",
+   "Nuclea Energy Moltex acquisition: WNN (2026-11-20) says the deal closed 17 November 2026. The closing is before the window, not on a primary Nuclea page, and the assets are a 300-500 MWe SSR-W and a fuel-recycling process, so not filed.",
+   "Ocean Atomics (emerged 2026-12-02, OAR-1 50 MWe floating PWR, CRADA with Naval Reactors): out of the 1-20 MW band, not filed.",
+   "Tesser Atomics (emerged 2026-11-19, Triton TRISO molten-salt design for LNG carriers, Samsung Heavy MOU 2026-11-19): size not announced, so no number for a record. Not filed.",
+   "Bluecore BC-15: the source gives a proposed 45 MWt reactor and no electric rating or site. Filed with that limit stated.",
+   "Watcher candidates not filed: KHNP SMR composite structure (2026-12-02) and Temelin Westinghouse fuel (2026-11-30) are large-reactor items by title and were not fetched. Lodz SMR (2026-11-30) fetched: 300 MWe BWRX-300.",
+   "No in-band event after 2026-11-30 found for: Antares, Aalo (criticality 2026-07-04 is shipped), Valar, Last Energy PWR-5 (criticality not confirmed in any source found), Natura MSR-1, Westinghouse eVinci, BWXT, General Atomics GA-TES (last item August 2026), Deployable Energy DOME, Centrus, Oklo, Deep Fission, Kairos, Blue Energy, Holtec, Terrestrial Energy. Search results ended in mid-to-late November for most of these.",
+   "NuCube Launch Two SPAC: the S-4/A amendment is the latest filing found. No meeting date, vote result or closing 8-K was found, so not filed.",
+   "Primary pages for both filed items were not reachable: the Bluecore announcement and the DOE-EM or SRS release were not found in search. Both records rest on ANS Nuclear Newswire, which was fetched as raw HTML.",
+   "Out of lane, not filed: NRC licensing of GLE Paducah laser enrichment (ANS 2026-12-01); NLIC state finalists roundup (ANS 2026-11-30); Lance ISR (uranium mining).",
+   "Main-session review 2026-12-02: dropped bluecore-launch-pad-not-selected-2026-12-01. BC-15 is a proposed 45 MWt design with no electric rating, so it cannot be placed in the 1-20 MW band; the binding_note's 'NRC engagement plan' attribution also did not match the cited article."
+  ]
+ },
+ "items": [
+  {
+   "id": "srs-h-canyon-haleu-head-end-2026-11-30",
+   "date": "2026-11-30",
+   "headline": "SRS H Canyon is ready to start the first HALEU processing steps",
+   "companies": [
+    "DOE Savannah River Site"
+   ],
+   "category": "fuel",
+   "what_happened": "The Savannah River Site says its H Canyon facility is ready to start the first stages of processing stored used fuel for the FUEL mission, which aims to produce 22.8 metric tons of HALEU. Dissolution and head end are the stages cleared to begin; first-cycle work is expected this fiscal year after maintenance, and DOE-EM estimates downblending will start in 2027.",
+   "why_it_matters": "HALEU supply is one of the bottlenecks for advanced reactors, microreactors included. This adds a DOE-run source, but the first downblended HALEU is estimated for 2027 and the 22.8 metric ton goal is a site target, not a contract.",
+   "binding": false,
+   "binding_note": "A readiness statement and a DOE-EM schedule estimate. Head end and first-cycle processing have not been reported as complete, and no HALEU has been produced.",
+   "sources": [
+    {
+     "label": "American Nuclear Society, Nuclear Newswire — SRS to begin head end processes for HALEU production at H Canyon (2026-11-30)",
+     "url": "https://www.ans.org/news/2026-11-30/article-8623/srs-to-begin-head-end-processes-for-haleu-production-at-h-canyon/",
+     "quote": "is ready to begin the first stage in a series of processes",
+     "status": "fetched"
+    }
+   ]
+  }
+ ]
+}
