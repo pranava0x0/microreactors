@@ -1,0 +1,25 @@
+{
+ "_meta": {
+  "captured": "2026-12-04",
+  "agent": "costs",
+  "scope": "Costs tab: Type G checks on shipped cost claims (costs.json skip list) and Type N items for dated fuel-supply or financing events after 2026-12-03 not in skip/news.json. No new records written; see absences.",
+  "angles_run": [
+   "Alaska PCE base amount FY2026/FY2027 (docket U-23-010, U-26-010): notice fetched",
+   "Nuclear Business Platform ASEAN microreactor market review (costs.json microreactor_lcoe[4]): fetched twice",
+   "Morgan Lewis OBBBA nuclear tax credit summary (incentives.points): fetched, consistent with shipped text",
+   "Diesel breakeven $1.50/litre paper (displaced_alternatives[2]): source returned HTTP 403, not verified",
+   "HALEU enrichment task orders and DOE awards (Jan 2026 $2.7B, Centrus Jul 2026, General Matter, Orano): searched for events after 2026-12-03, none found",
+   "Centrus HALEU and Antares/Radiant/X-energy/Kairos fuel contracts: searched for events dated 2026-12-03 or 2026-12-04, none found"
+  ],
+  "absences": [
+   "No dated fuel-supply or financing event after 2026-12-03 found for HALEU deliveries, enrichment contracts, DOE fuel awards or loans in 8 searches; latest dated items found were Centrus centrifuge shipment (2026-11-02 per search summary) and the already-shipped Antares-ConverDyn (2026-12-03).",
+   "Diesel breakeven threshold ($1.50/litre, ScienceDirect S2210670723002317): the publisher returned HTTP 403 to WebFetch; claim left unverified and no check written.",
+   "Alaska PCE: docket U-26-010 proposes FY2027 base 22.11 cents/kWh (notice dated 2026-05-01, comments due 2026-06-01). No final order found in search, so no outdated verdict is possible; the shipped FY2024 order (U-23-010) citation stands.",
+   "Nuclear Business Platform market review: the fetched page shows only 'Oct 10' with no year, so its publication date cannot be confirmed; its LCOE of USD 0.20-0.33/kWh matches the shipped row, and the shipped 'currency: not stated' is incomplete rather than wrong. No check written.",
+   "HALEU or TRISO per-kg price and DOE allocation figures: not present in the costs skip list and not searched, as they are not shipped in costs.json.",
+   "General Matter HALEU production timing and the Project Ike RAI-extension item: sources conflict on dates and one came from a tag page; not filed as items."
+  ]
+ },
+ "checks": [],
+ "items": []
+}

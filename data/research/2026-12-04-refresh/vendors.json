@@ -1,0 +1,52 @@
+{
+  "_meta": {
+    "captured": "2026-12-04",
+    "agent": "vendors",
+    "scope": "Vendors tab: Type G checks on shipped vendor rows (skip/vendors.json, excluding recently-checked evinci and valar-ward250); Type N items for vendor milestones dated after 2026-12-03 not in skip/news.json, and dated events for 1-20 MWe vendors not in the table. Shipped rows checked: antares, radiant, bwxt-banr, general-atomics-ga-tes, aalo-x, oklo-aurora.",
+    "angles_run": [
+      "BWXT Project Pele core fabrication (lead from web-leads.md)",
+      "Antares R1 / JBSA delivery year (shipped milestone 2028)",
+      "Radiant Kaleidos Janus schedule and unit count",
+      "Terra Innovatum SOLO NRC status",
+      "Steady Energy LDR-50 (checked, out of 1-20 MWe range)",
+      "Deployable Energy Unity DOME 2027 test",
+      "Last Energy PWR-20 Haskell status",
+      "Natura MSR-1 Abilene fuel and operating licence",
+      "NANO Nuclear ZEUS hardware",
+      "Oklo Aurora-INL NRC/DOE status"
+    ],
+    "absences": [
+      "No vendor milestone dated 2026-12-04 or later found for any shipped or untabled 1-20 MWe vendor, so items is empty.",
+      "BWXT Project Pele core fabrication: only trade press (Axios, 2026-09-30, search summary) and a BWXT February 2026 release found; no primary BWXT or DoD page dated after 2026-10-05. Not filed.",
+      "Radiant Fort Belvoir Janus deployment: no source found. Radiant Janus value: search summaries disagree ($750M vs $650M); shipped $750M matches most sources; not resolved from a fetched page.",
+      "Antares JBSA 2028 date: BusinessWire release (2026-04-22) returned HTTP 403, so the company's own wording was not read.",
+      "Terra Innovatum SOLO: NRC project page last updated 2026-04-01; no later dated milestone found.",
+      "Deployable Energy Unity 2027 DOME full-power test: no start month found; timing stated only as 2027.",
+      "Last Energy Haskell: a fuel load was scheduled for September 2026 per a search summary; no later report confirmed it. Last Energy is not a shipped vendor row.",
+      "Natura MSR-1: no confirmed operating licence application filing; the 2026-07-04 Fortune summary gives 2028 for first operation; the shipped data has no Natura vendor row.",
+      "NANO Nuclear ZEUS: first non-nuclear core hardware assembled, date not found in search results.",
+      "Oklo Aurora-INL: whether the NRC combined licence application was submitted in 2026 could not be confirmed; DOE pilot authorization path reported.",
+      "Steady Energy LDR-50 is a 50 MW district-heating SMR, outside the 1-20 MWe scope; not filed.",
+      "Budget: 10 web searches and 2 fetches (1 returned 403) used; GA-TES, BWXT BANR, Aalo-X and Radiant first-delivery year were not re-searched beyond the first pass."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-antares-1",
+      "target": "antares",
+      "file": "vendors",
+      "claim": "R1 delivery to JBSA",
+      "verdict": "unsupported",
+      "evidence": "KSAT, 2026-04-22 (article updated the same evening): Antares' head of federal strategy Tom Mancinelli is quoted as saying the goal is 'powering assets on the base in 2029'. Search summaries of other April 2026 coverage give 2028 for Joint Base San Antonio and Fort Bragg deployments, so the shipped 2028 date has conflicting support. The company's own release could not be read (403).",
+      "sources": [
+        {
+          "label": "KSAT — Air Force selects JBSA as potential site for nuclear microreactor (2026-04-23)",
+          "url": "https://www.ksat.com/news/local/2026/04/23/air-force-selects-jbsa-as-potential-site-for-nuclear-microreactor/",
+          "quote": "to get something that's powering assets on the base in 2029,",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "items": []
+}

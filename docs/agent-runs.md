@@ -734,3 +734,57 @@ Seven Haiku agents, 2 at a time, after 3 main-session web searches (one `extende
 | ideas | 150K | 0 records | no |
 
 ~1.10M agent tokens for 3 news items (1 sourced by the main session) and 2 applications.
+
+## 2026-12-01 daily refresh (odd day: news, deals, vendors, politics)
+
+Deploy check first: live site matched 4ebd434 (exit 0). Four Haiku agents, 2 at a time, after 3 main-session web searches (one `extended`); the main session read the NRC Part 57 release in headless Playwright and found it dated 2026-04-24 (already shipped), so it went into `web-leads.md` as do-not-file. Watcher: 2 out-of-band candidates; SEC EDGAR still unreachable. 0 news, 0 corrections, 2 checks confirmed. Gates: verify_quotes MISMATCH 0 (1131 cache-verified), 158 tests OK. No data changed; only the pass dir is committed.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 150K | 0 items | no |
+| deals | 146K | 1 check confirmed (doe-pilot, five critical) | no |
+| vendors | 149K | 0 records; leads: Last Energy Texas site naming (Caldwell vs Haskell), Terra Innovatum NRC SE target (Oct 2026) passed | no |
+| politics | 163K | 1 check confirmed (Part 57 still proposed) | no |
+
+~608K agent tokens for 2 confirmations. Open leads for a human: LANL ZiaCore zero-power criticality (2026-07-30) is unshipped (band unclear); Louisiana PSC 20-cent nuclear tariff vote (2026-09-16) outcome unfound.
+
+## 2026-12-02 daily refresh (even day, slimmed: news, politics, applications)
+
+Deploy check first: live site matched 4ebd434 (exit 0). Watcher: 3 out-of-band candidates; SEC EDGAR still unreachable. Three main-session searches found no event after 11-30, so per the 12-01 note deals, vendors, costs and ideas were skipped; applications ran as the lane that checks stale milestones. Main session dropped two agent records: Bluecore BC-15 (45 MWt, no electric rating, cannot be placed in band) and NJ S4849 (already shipped). 1 news, 1 utility filing, 0 corrections. Gates: verify_quotes MISMATCH 0 (1134 cache-verified), 158 tests OK, uat_paths mean 1.69.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 180K | 2 items, 1 shipped (SRS H Canyon HALEU head end) | yes |
+| applications | 162K | 0 records, 7 Type G rows left unverdicted (snippet-only) | no |
+| politics | 179K | 2 dockets, 1 shipped (Dominion 2026 IRP update, 2 GW SMRs) | yes |
+
+~521K agent tokens for 1 news item and 1 utility filing.
+
+## 2026-12-03 daily refresh (odd day: news, deals, vendors, politics)
+
+Deploy check first: live site matched 4ebd434 (exit 0). Watcher: 7 candidates, one in band (WNN, Antares-ConverDyn); SEC EDGAR still unreachable. Three main-session searches found nothing else after 11-30. Four Haiku agents, 2 at a time. The main session re-read every record against its page: it widened the Antares quote to carry the "more than 20 reactors" figure, and re-cited NJ S4878 to the bill text on pub.njleg.gov (the agent had only a Quorum summary). 2 news, 1 utility filing, 0 corrections. Gates: verify_pass_quotes 4/4 verified, verify_quotes MISMATCH 0 (1138 cache-verified), 158 tests OK, uat_paths mean 1.68. check_pass_numbers flags "42" and "4849" on S4878: 42 is P.L.2026, c.42 in the bill text; 4849 is the cross-reference to the shipped bill.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 160K | 2 items (Antares-ConverDyn, NANO NRG PALLAS) | yes |
+| politics | 169K | 1 docket (NJ S4878, 20 MW micro-reactor authorization) | yes |
+| deals | 151K | 0 records; lead: Eielson completion slipped to 2030 (AF newsletter snippet, 403) | no |
+| vendors | 149K | 0 records (its one item duplicated news) | no |
+
+~629K agent tokens for 2 news items and 1 utility filing. Open leads for a human: Eielson 2030 slip (needs the AF page); CA SB 978 status (governor's 9-22 signing list omits it; leginfo 403).
+
+## 2026-12-04 daily refresh (even day: all seven lanes)
+
+Deploy check first: live site matched 4ebd434 (exit 0). Watcher: 5 candidates, all out of band (Doosan, X-energy/Centrica, Ontario, GE Vernova); SEC EDGAR still unreachable. Three main-session searches found Radiant's DOE startup authorization (Business Wire, 12-04); the main session read it by curl from the financialcontent.com copy, wrote the item itself (`main.json`), and updated the shipped Radiant vendor row ("Readiness Review next" -> startup authorized, fuel load next). Seven Haiku agents, 2 at a time. 1 news, 1 correction (NASA LR-1 is 20 kWe, not "at least 100 kWe"; power_class and microreactor_read edited to match), 1 overrule (politics called TBPP's "nuclear is not eligible" unsupported; the row's cached source gives the fixed gas/propane, battery and solar mix). Also fixed the Dockets intro, which still said "16 ... 1 of them names a reactor of 1-20 MW" against 22 rows and 4 micro. Gates: verify_pass_quotes 8 verified / 1 unreachable (NRC 403 on a confirm), check_pass_numbers 2/2, verify_quotes MISMATCH 0 (1142 cache-verified), 158 tests OK, uat_paths mean 1.69.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 152K | 0 records (Radiant left to the main session) | no |
+| deals | 137K | 1 confirm (NANO-Supermicro, primary release found) | marginal |
+| vendors | 132K | 1 unsupported (Antares JBSA 2028 vs KSAT "2029"; primary BW release 403) | lead only |
+| politics | 166K | 2 checks (Part 57 still proposed; TBPP overruled) | marginal |
+| applications | 165K | 1 correction (NASA LR-1 20 kWe); Aberdeen 390 MWe held, out of band | yes |
+| costs | 132K | 0 records | no |
+| ideas | 130K | 1 confirm (Price-Anderson $158,026,000) | marginal |
+
+~1.01M agent tokens for 1 correction and 2 confirmations; the day's one news item came from the main session. Open leads for a human: Antares JBSA first-power year (2028 shipped, KSAT quotes Antares saying 2029); TBPP rule text (16 TAC 25.513) still unread.

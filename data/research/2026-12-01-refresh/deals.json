@@ -1,0 +1,53 @@
+{
+  "_meta": {
+    "captured": "2026-12-01",
+    "agent": "deals",
+    "scope": "Deals tab: Type G checks on shipped opportunities rows outside the skip list (DOE Reactor Pilot Program, Eielson, Malmstrom, Oklo-Switch, Last Energy UK); Type N items for buyer deals dated after 2026-11-30 not in skip/news.json.",
+    "angles_run": [
+      "doe-pilot: criticality count, sixth reactor search",
+      "anpi-malmstrom: vendor and site status search",
+      "eielson: NOITA, environmental assessment and record of decision search",
+      "eielson: estimated completion date search (2030 in June 2026 newsletter summary; newsletter fetch returned 403)",
+      "anpi: DAF next-steps article (fetch returned 403)",
+      "oklo-switch: binding PPA or named site search",
+      "uk-lastenergy: DP World Thames Freeport / London Gateway search",
+      "new deals: microreactor power agreement December 2026 search",
+      "new deals: offtake and LOI with data centers, December 2026 search",
+      "candidate deals not on skip list: Oklo 750 MW LOIs (dated 2024-11-13, out of window), Deep Fission 18.5 GW LOIs (dated 2026-06-24, out of window), TerraPower-SDC MOU (fetch returned 403, date unverified)",
+      "valar and aalo: customer agreement search",
+      "antares mark-1: customer agreement search",
+      "doe-pilot: DOE fifth criticality release fetched (2026-08-06)"
+    ],
+    "absences": [
+      "No buyer deal dated after 2026-11-30 was found. Eleven searches across microreactor power agreements, offtake and LOI deals, Valar, Aalo and Antares returned nothing dated 2026-12-01 or later. The search index may not yet hold 2026-12-01 items.",
+      "Eielson (eielson): a June 2026 Eielson AF CAMP newsletter, seen only in a search summary, says the estimated completion date moved to 2030. The newsletter (403) and the DAF fact sheet (403) could not be fetched, so no check was filed. The shipped row has no completion date, so the claim may be an omission rather than an error.",
+      "Malmstrom (anpi-malmstrom): searches show the site is still at the siting and construction assessment stage, with no change to the shipped row. The AF next-steps article (403) could not be read.",
+      "Oklo-Switch (oklo-switch): no 2026 binding PPA or named site found. The framework remains non-binding, so no check was filed.",
+      "Last Energy UK (uk-lastenergy): London Gateway MOU with DP World and a 2030 target appear in search summaries. No 2026 update was found and no primary page was fetched, so no check was filed. A dated primary page would be needed to correct the 'Announced plan' status.",
+      "TerraPower and SDC MOU to deploy microreactors across SDC data centers: the page returned 403, so the date and scope are unverified. Not filed.",
+      "Deep Fission 18.5 GW non-binding LOIs: dated 2026-06-24 (BusinessWire), so outside the window. Not filed.",
+      "Oklo 750 MW data center LOIs: dated 2024-11-13 (Power Engineering), so outside the window. Not filed.",
+      "Idaho Falls Power and Aalo PPA: described as under negotiation in a search summary with no date. Not filed.",
+      "Not re-checked this run: anpi-buckley, equinix-radiant (settled reading in recently-checked.md), dome, ianc, texas-backup, romania-nuscale, jp-kr-moc. The search budget went to the rows above."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-doe-pilot-1",
+      "target": "doe-pilot",
+      "file": "opportunities",
+      "claim": "Five critical, others in safety review",
+      "verdict": "confirmed",
+      "evidence": "DOE Office of Nuclear Energy release dated 2026-08-06 names Oklo's Groves as the fifth DOE-authorized advanced reactor to achieve criticality this summer, at Lockhart, Texas. That supports the five-critical count. The release does not address the safety-review status of the remaining reactors.",
+      "sources": [
+        {
+          "label": "U.S. Department of Energy, Office of Nuclear Energy: Office of Nuclear Energy Celebrates Fifth Advanced Reactor Criticality (2026-08-06)",
+          "url": "https://www.energy.gov/ne/articles/office-nuclear-energy-celebrates-fifth-advanced-reactor-criticality",
+          "quote": "Groves is the fifth DOE-authorized advanced reactor to achieve criticality this summer",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "items": []
+}
