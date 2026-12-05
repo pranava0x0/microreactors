@@ -337,3 +337,8 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   caught it, no test did. After integrate adds a docket, segment or region, re-count the intro's numbers by `size_class`/`type`.
   Same day: the even-day Friday run cost ~1.01M agent tokens for one correction (applications again, per the 11-26 note), and
   the day's only news was a same-day Business Wire release that the main session read by curl from financialcontent.com.
+
+- **2026-12-05: two bills in one digest read as one bill with two dates.** The politics agent reported S4849's introduction date as
+  conflicting (10-19 tracker vs 11-23 Quorum); the Quorum digest covers S4878, a separate NJ micro-reactor bill introduced 11-23
+  and already shipped. Before acting on a date conflict, check that both sources name the same bill number. Also: a quiet
+  Saturday with news and politics only cost ~301K tokens for 0 records, half the 12-01 four-lane cost.
