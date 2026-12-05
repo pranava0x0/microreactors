@@ -788,3 +788,14 @@ Deploy check first: live site matched 4ebd434 (exit 0). Watcher: 5 candidates, a
 | ideas | 130K | 1 confirm (Price-Anderson $158,026,000) | marginal |
 
 ~1.01M agent tokens for 1 correction and 2 confirmations; the day's one news item came from the main session. Open leads for a human: Antares JBSA first-power year (2028 shipped, KSAT quotes Antares saying 2029); TBPP rule text (16 TAC 25.513) still unread.
+
+## 2026-12-05 daily refresh (odd-day Saturday: news and politics only)
+
+Deploy check first: live site matched 80d279c (exit 0). No open refresh PR, so this run opened `refresh/2026-12-05`. Watcher: 1 candidate (Doosan SMR plant funding, out of band); SEC EDGAR still unreachable. Three main-session searches found no event after 12-04, so per the 12-01 note only news and politics ran (deals, vendors, applications, costs, ideas skipped). Both filed 0 records. Politics flagged a "date conflict" on NJ S4849 (10-19 vs 11-23); the 11-23 date belongs to S4878, the separate bill the Quorum digest covers, so the shipped row stands. Gates on shipped data: validate 0 errors, verify_quotes MISMATCH 0 (1142 cache-verified), 158 tests OK. Only the pass dir is committed.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 156K | 0 records (25 searches, nothing in band after 12-04) | no |
+| politics | 145K | 0 records; one false date conflict (S4849 vs S4878) | no |
+
+~301K agent tokens for 0 records, half the cost of the 12-01 four-lane quiet day.
