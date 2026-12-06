@@ -799,3 +799,15 @@ Deploy check first: live site matched 80d279c (exit 0). No open refresh PR, so t
 | politics | 145K | 0 records; one false date conflict (S4849 vs S4878) | no |
 
 ~301K agent tokens for 0 records, half the cost of the 12-01 four-lane quiet day.
+
+## 2026-12-06 daily refresh (even-day Sunday: news, applications, politics)
+
+Deploy check first: live site matched 80d279c (exit 0). Committed onto the open `refresh/2026-12-05` (PR #44, 1 day old, so no merge gate). Watcher: 1 candidate (Doosan SMR plant funding, out of band again); SEC EDGAR still unreachable. Three main-session searches found no event after 12-04, so per the 12-01 and 11-14 notes deals, vendors, costs and ideas were skipped; applications ran because it is the even-day lane that has paid (11-26, 12-04). News filed one item (Tesser Atomics / Samsung Heavy nuclear LNG carrier MOU, 11-19), dropped in review: a marine reactor with no power rating, which the item itself said could not be read against the 1-20 MW band (12-02 rule). Applications and politics filed 0 records. Absences read: the eVinci "09-03 vs 08-24" date difference is already in the shipped row (zero-power criticality 08-24, hot test 09-03); Valar Beehive's 25 MWe units are out of band. Gates on shipped data: verify_quotes MISMATCH 0 (1142 cache-verified), 158 tests OK. Only the pass dir is committed.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 148K | 1 item, dropped in review (out of band) | no |
+| applications | 171K | 0 records; 16 absences, no stale row found | no |
+| politics | 132K | 0 records | no |
+
+~451K agent tokens for 0 shipped records. Second consecutive empty weekend day.

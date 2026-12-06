@@ -342,3 +342,9 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   conflicting (10-19 tracker vs 11-23 Quorum); the Quorum digest covers S4878, a separate NJ micro-reactor bill introduced 11-23
   and already shipped. Before acting on a date conflict, check that both sources name the same bill number. Also: a quiet
   Saturday with news and politics only cost ~301K tokens for 0 records, half the 12-01 four-lane cost.
+
+- **2026-12-06: the even-day applications lane does not pay when its rows were just swept.** It paid on 11-26 and 12-04 by finding
+  segment rows the news tab had overtaken; two days after the 12-04 sweep, with no news shipped since, there was nothing for it to
+  overtake (171K tokens, 0 records). Run applications on an even day only if news shipped since the last applications run.
+  Also: a news agent will still file an out-of-band item if its own prose concedes the band question ("no published power rating
+  to check against the 1-20 MW range"); grep each new item's why_it_matters for that concession and drop it.
