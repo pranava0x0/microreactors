@@ -811,3 +811,16 @@ Deploy check first: live site matched 80d279c (exit 0). Committed onto the open 
 | politics | 132K | 0 records | no |
 
 ~451K agent tokens for 0 shipped records. Second consecutive empty weekend day.
+
+## 2026-12-07 daily refresh (odd-day Monday: news, politics, vendors, deals)
+
+Deploy check first: live site matched 80d279c (exit 0). Committed onto the open `refresh/2026-12-05` (PR #44, 2 days old, so no merge gate). Watcher: 4 candidates, one in band (WNN 12-07: Radiant's CNO said Kaleidos fuel loading at DOME is halfway done, criticality "in the coming days"); SEC EDGAR still unreachable. The main session read and cached the WNN page and put it in `skip/web-leads.md`. News filed it; vendors filed the same event as a duplicate item (dropped) plus two `radiant` status corrections. The vendors agent dated the start of fuel loading 2026-12-03 from "as of last Thursday", but the page never dates the Investor Day and that date would precede the 12-04 startup authorization that cleared fueling; both corrections were rewritten without a start date. Deals confirmed Oklo-Switch non-binding; politics filed 0. Gates: pass quotes 4 verified / 0 fabricated, verify_quotes MISMATCH 0 (1144 cache-verified), 158 tests OK, uat_paths mean 1.68.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 140K | 1 item shipped (Kaleidos fuel loading) | yes |
+| vendors | 133K | 2 corrections shipped (radiant status, milestone); 1 duplicate item dropped | yes |
+| deals | 140K | 1 confirmation | no |
+| politics | 142K | 0 records | no |
+
+~555K agent tokens for 1 news item and 2 corrections.

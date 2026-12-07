@@ -348,3 +348,10 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   overtake (171K tokens, 0 records). Run applications on an even day only if news shipped since the last applications run.
   Also: a news agent will still file an out-of-band item if its own prose concedes the band question ("no published power rating
   to check against the 1-20 MW range"); grep each new item's why_it_matters for that concession and drop it.
+
+- **2026-12-07: an agent will turn a relative date into an absolute one that contradicts the row it corrects.** WNN quoted Radiant's
+  CNO saying fuel loading began "as of last Thursday"; the vendors agent wrote 2026-12-03, though the page never dates the Investor
+  Day and 12-03 would precede the 12-04 startup authorization that cleared fueling. Drop any date an agent derived from "last
+  week"/"last Thursday" unless the page dates the anchor, and check a new date against the row's own sequence of steps. The news
+  and vendors lanes also filed the same event twice; when `web-leads.md` hands one lead to news, tell vendors to correct rows only.
+
