@@ -1,0 +1,42 @@
+{
+  "_meta": {
+    "captured": "2026-12-06",
+    "agent": "applications",
+    "scope": "Applications tab: Type G checks on segments and deployment_sites, Type S new applications, Type E regions. No records written: no shipped claim was outdated or wrong in fetched sources, and no new named project met the power-number rule.",
+    "angles_run": [
+      "Type G: steady-energy-ldr50 (Helen pilot, 2026-02-12 first concrete)",
+      "Type G: last-energy-london-gateway (MOU, 20 MWe, 2030 target)",
+      "Type G: arctic-microreactor-canada (CSMC $4.5M, ownership claim in The Logic)",
+      "Type G: aalo-crusoe-inl-data-center (2027 Spark PoC, 50 MWe Pod)",
+      "Type G: oklo-wyoming-hyperscale-aspen-mountain (2026 status)",
+      "Type G: penn-state-evinci (NRC LOI, 2026 action)",
+      "Type G: inl-marvel-desalination (DOE approval, 2026)",
+      "Type G: westinghouse-evinci-lunar (LunaGrid 2026 milestones)",
+      "Type G: radiant-idaho-strategic-mine-pilot (MOU date, primary release fetched; matches shipped text)",
+      "Type S: Valar Utah data center (Project Beehive, Nvidia pilot)",
+      "Type S: Army 2026-09-21 installation power projects",
+      "Type S: desalination, hydrogen/ammonia, hospitals, mines, Ontario and Alaska remote communities, behind-the-meter AI campuses"
+    ],
+    "absences": [
+      "Type S hospitals: no microreactor hospital agreement found in two searches.",
+      "Type S hydrogen/ammonia: only SK ecoplant and Bloom Energy MoU (2025-12-04), no capacity figure.",
+      "Type S Valar Nvidia 30 MW Utah pilot: power figure appears only in search summaries; the fetched ANS page gives no figure and no location. Not written.",
+      "Type S Valar Project Beehive (456 reactors, 9.6 GW, NPR 2026-09-30, fetched): already shipped in news.json and vendors.json, not added as a segment record to avoid duplication.",
+      "Type S Army 2026-09-21 installation projects (Ameresco Picatinny and Aberdeen, Indelible-Bloom Fort Detrick, Frontier Tobyhanna): no MW figure on the fetched page. Terrestrial IMSR 390 MWe is out of band.",
+      "Type S Ontario First Nations microreactor: only the Darlington large-SMR stake found, out of band.",
+      "Type S Alaska village microreactor study with a MW figure: none found beyond shipped CVEA row.",
+      "Type S mine diesel-replacement agreement dated 2026: none found; Prodigy/Des Nedhe already shipped.",
+      "Type G steady-energy-ldr50: Helsinki pilot status matches shipped text; fetched source is WNN 2026-02, older than 60 days, so no confirmed check written.",
+      "Type G last-energy-london-gateway: search finds no 2026 change at London Gateway; ONR PDR for PWR-20 in July is not a London Gateway event. Not written.",
+      "Type G arctic-microreactor-canada: The Logic (2026-06-12) sale claim concerns Global First Power / Chalk River, not CSMC; no correction.",
+      "Type G oklo-wyoming-hyperscale-aspen-mountain: no 2026 status found; sources conflict on PPA term (10 vs 20 years). Not written.",
+      "Type G penn-state-evinci: no 2026 NRC action or new LOI found; Feb 2025 LOI date stands.",
+      "Type G inl-marvel-desalination: no DOE approval found; 2026 final agreements still expected per Dec 2025 selection coverage.",
+      "Type G westinghouse-evinci-lunar: no 2026 LunaGrid milestone found; sources are 2023 announcements.",
+      "Type E regions: not searched beyond the skip list; budget spent on Type G and S. No new region written."
+    ]
+  },
+  "checks": [],
+  "applications": [],
+  "regions": []
+}

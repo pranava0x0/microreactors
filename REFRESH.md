@@ -337,3 +337,26 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   caught it, no test did. After integrate adds a docket, segment or region, re-count the intro's numbers by `size_class`/`type`.
   Same day: the even-day Friday run cost ~1.01M agent tokens for one correction (applications again, per the 11-26 note), and
   the day's only news was a same-day Business Wire release that the main session read by curl from financialcontent.com.
+
+- **2026-12-05: two bills in one digest read as one bill with two dates.** The politics agent reported S4849's introduction date as
+  conflicting (10-19 tracker vs 11-23 Quorum); the Quorum digest covers S4878, a separate NJ micro-reactor bill introduced 11-23
+  and already shipped. Before acting on a date conflict, check that both sources name the same bill number. Also: a quiet
+  Saturday with news and politics only cost ~301K tokens for 0 records, half the 12-01 four-lane cost.
+
+- **2026-12-06: the even-day applications lane does not pay when its rows were just swept.** It paid on 11-26 and 12-04 by finding
+  segment rows the news tab had overtaken; two days after the 12-04 sweep, with no news shipped since, there was nothing for it to
+  overtake (171K tokens, 0 records). Run applications on an even day only if news shipped since the last applications run.
+  Also: a news agent will still file an out-of-band item if its own prose concedes the band question ("no published power rating
+  to check against the 1-20 MW range"); grep each new item's why_it_matters for that concession and drop it.
+
+- **2026-12-07: an agent will turn a relative date into an absolute one that contradicts the row it corrects.** WNN quoted Radiant's
+  CNO saying fuel loading began "as of last Thursday"; the vendors agent wrote 2026-12-03, though the page never dates the Investor
+  Day and 12-03 would precede the 12-04 startup authorization that cleared fueling. Drop any date an agent derived from "last
+  week"/"last Thursday" unless the page dates the anchor, and check a new date against the row's own sequence of steps. The news
+  and vendors lanes also filed the same event twice; when `web-leads.md` hands one lead to news, tell vendors to correct rows only.
+
+- **2026-12-08: one event goes stale in every file that mentions it, and a correction lands in only one.** The 12-07 run corrected
+  Radiant's vendor row for fuel loading, but the DOME row in `data/opportunities.json` still said "not yet fueled" until the deals
+  lane caught it a day later. After applying any status correction, grep all of `data/*.json` for the old phrase ("not yet fueled",
+  "fuel load next") and fix every copy in the same run. Also, the Applications intro had said "19 named projects" since 10-18 while
+  the file grew to 34 (the 12-04 rot again): re-count `segments._meta.what_this_is` whenever integrate adds an application.

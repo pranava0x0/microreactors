@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "captured": "2026-12-04",
+    "captured": "2026-12-08",
     "what_this_is": "Dated events in the microreactor market, newest first. Each row says which instrument the event rests on.",
-    "binding_note": "65 of 123 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 58 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
-    "window": "2026-01-05 to 2026-12-04",
+    "binding_note": "65 of 125 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 60 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
+    "window": "2026-01-05 to 2026-12-07",
     "refresh": "New items come from watching six trade and government news feeds and SEC filings. Each one is read against its source document before it goes up, because a headline alone cannot tell a selection from a signed contract."
   },
   "categories": [
@@ -17,7 +17,7 @@
     },
     {
       "id": "contract",
-      "count": 17
+      "count": 18
     },
     {
       "id": "award",
@@ -37,7 +37,7 @@
     },
     {
       "id": "criticality",
-      "count": 6
+      "count": 7
     },
     {
       "id": "setback",
@@ -49,6 +49,27 @@
     }
   ],
   "items": [
+    {
+      "id": "radiant-kaleidos-fuel-loading-halfway-2026-12-07",
+      "date": "2026-12-07",
+      "headline": "Radiant says Kaleidos fuel loading at INL's DOME is halfway done",
+      "companies": [
+        "Radiant"
+      ],
+      "category": "criticality",
+      "what_happened": "Radiant's Chief Nuclear Officer, Rita Baranwal, said at Centrus Energy's Investor Day that Kaleidos fuel loading had begun 'as of last Thursday' and had reached the halfway point. She said criticality is expected 'in the coming days' and that power is expected to reach 1 MW (thermal) by the end of the year.",
+      "why_it_matters": "The reactor at INL's DOME test bed is moving from fuel delivery toward its first criticality, which is the first test step for a 1 MWe-class microreactor. Buyers should treat the schedule as company statements until DOE or INL confirms each step.",
+      "binding": false,
+      "binding_note": "Executive remarks at an investor event, reported by WNN. Criticality had not been reached as of 2026-12-07, so no executed milestone is claimed.",
+      "sources": [
+        {
+          "label": "World Nuclear News — Kaleidos microreactor to start up at test bed 'in days' (2026-12-07)",
+          "url": "https://www.world-nuclear-news.org/articles/kaleidos-microreactor-to-start-up-at-test-bed-in-days",
+          "quote": "has now reached the halfway point",
+          "status": "fetched"
+        }
+      ]
+    },
     {
       "id": "radiant-kaleidos-doe-startup-authorization-2026-12-04",
       "date": "2026-12-04",
@@ -66,6 +87,34 @@
           "label": "Radiant via Business Wire (FinancialContent copy), Radiant Receives DOE Authorization for Startup, Advancing Kaleidos to Become the Only Microreactor Cleared for a Historic Full-Power Test (Dec. 4, 2026)",
           "url": "https://www.financialcontent.com/article/bizwire-2026-12-4-radiant-receives-doe-authorization-for-startup-advancing-kaleidos-to-become-the-only-microreactor-cleared-for-a-historic-full-power-test",
           "quote": "Completion of DOE readiness review and receiving startup authorization is a key prerequisite to fueling Kaleidos.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "missouri-st-nuscale-mou-2026-12-04",
+      "date": "2026-12-04",
+      "headline": "Missouri S&T and NuScale sign MOU to study a 2 MWt demonstration microreactor",
+      "companies": [
+        "NuScale Power",
+        "Missouri S&T"
+      ],
+      "category": "contract",
+      "what_happened": "On December 4, 2026 Missouri S&T and NuScale Power announced a memorandum of understanding to assess the feasibility of a 2-MWt demonstration microreactor and fuel-handling facility within the Missouri S&T Reactor (MSTR) Reimagined program in Rolla, Missouri. The parties will assess technical requirements, infrastructure, performance goals, capital and life-cycle costs, and funding options. MSTR Reimagined has about $12.5 million in support; the release names no funding for the microreactor itself.",
+      "why_it_matters": "This is a campus test-bed concept, not a purchase. A 2 MWt research unit would show whether a small reactor can be sited, fuelled and run at a university, which is a prerequisite for the 1-20 MW market but says nothing yet about a commercial price or schedule.",
+      "binding": false,
+      "binding_note": "A memorandum of understanding to assess feasibility. The page states it is a framework and that funding options will be assessed; no decision to build has been taken.",
+      "sources": [
+        {
+          "label": "American Nuclear Society, Nuclear Newswire — Missouri S&T, NuScale explore microreactor development partnership (2026-12-08)",
+          "url": "https://www.ans.org/news/2026-12-08/article-8645/missouri-st-nuscale-explore-microreactor-development-partnership/",
+          "quote": "a 2-MWt demonstration microreactor and fuel handling facility",
+          "status": "fetched"
+        },
+        {
+          "label": "Missouri S&T and NuScale Power, Business Wire release, syndicated on Finviz (2026-12-04)",
+          "url": "https://finviz.com/news/430133/missouri-st-and-nuscale-power-to-collaborate-in-the-pursuit-of-advancing-nuclear-research-and-workforce-training",
+          "quote": "a framework to assess the feasibility of a 2-megawatt-thermal demonstration microreactor and fuel-handling facility",
           "status": "fetched"
         }
       ]

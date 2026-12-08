@@ -1,0 +1,51 @@
+{
+  "_meta": {
+    "captured": "2026-12-07",
+    "agent": "news",
+    "scope": "News tab: 1-20 MW microreactor events dated after 2026-12-04, plus gap check on the prior 60 days. Candidates from skip/candidates.json first, then targeted searches on the named companies and angles.",
+    "angles_run": [
+      "candidates.json: WNN Kaleidos fuel loading (filed); WNN Dutch fuel test (checked, duplicate of shipped nano-nrg-pallas-kronos-fuel-irradiation-2026-11-30); DCD Core AI/Radiant Space JV (orbital, out of band); WNN Doosan SMR funding (12-04, out of band)",
+      "reactor criticality and testing: MARVEL (INL DOME/criticality), Deployable Unity, Valar Ward 250, Aalo-X, eVinci NCERC",
+      "fuel: Centrus Investor Day (12-07), Antares-BWXT, HALEU supply",
+      "financing and SPAC/IPO: December 2026 microreactor SPAC or round, NuCube-Launch Two",
+      "personnel: microreactor CEO and executive appointments, Nov-Dec 2026",
+      "setbacks and cancellations: Holtec, Terrestrial Energy, Blue Energy, Oklo, NANO Nuclear December 2026 coverage"
+    ],
+    "absences": [
+      "MARVEL initial criticality: INL's 2026-10-06 release says criticality expected in December; no report of it happening by 2026-12-07, and a later INL page says dry criticality in 2027. Not filed.",
+      "Radiant Kaleidos criticality: company said on 12-07 it is expected in the coming days; no primary report of it having occurred. Not filed.",
+      "Radiant R-50 Part 70 NRC review target 2026-12-18: a future target, not an event. Not filed.",
+      "Oklo NRC public meetings on Aurora safety analysis (2026-12-08) and safety classification (2026-12-10): scheduled meetings, not outcomes. Not filed.",
+      "Centrus Investor Day (2026-12-07, Piketon): event occurred today but no coverage or presentation content was retrievable; the only microreactor content found is the Radiant CNO remark reported by WNN.",
+      "Microreactor CEO or executive hire, Nov-Dec 2026: none found with a dated primary source in the window. NANO Nuclear VP Fuel Technology hire (Oct 6) appears only in a search summary; not filed.",
+      "Microreactor SPAC, IPO or funding round announced Nov 13-Dec 7 2026: none found. NuCube/Launch Two closing still pending per search summary; no new dated event.",
+      "Westinghouse eVinci DOME slot: sources conflict on whether Westinghouse is scheduled for DOME in 2027-2028. Not filed; needs a primary NRIC or DOE page.",
+      "Holtec, Terrestrial Energy, Blue Energy, Natura, Deep Fission, Standard Nuclear, BWXT, General Atomics: no dated November-December 2026 news found in searches.",
+      "ANS Nuclear Newswire RSS (404), NRC press releases and Radiant newsroom (403 to non-browser clients): not checkable here, per candidates.json _meta.blocked.",
+      "Search budget used: about 17 web searches and 2 WebFetch calls on this pass. Window coverage is thin because the watcher and shipped data already cover most of the window's events."
+    ]
+  },
+  "items": [
+    {
+      "id": "radiant-kaleidos-fuel-loading-halfway-2026-12-07",
+      "date": "2026-12-07",
+      "headline": "Radiant says Kaleidos fuel loading at INL's DOME is halfway done",
+      "companies": [
+        "Radiant"
+      ],
+      "category": "criticality",
+      "what_happened": "Radiant's Chief Nuclear Officer, Rita Baranwal, said at Centrus Energy's Investor Day that Kaleidos fuel loading had begun 'as of last Thursday' and had reached the halfway point. She said criticality is expected 'in the coming days' and that power is expected to reach 1 MW (thermal) by the end of the year.",
+      "why_it_matters": "The reactor at INL's DOME test bed is moving from fuel delivery toward its first criticality, which is the first test step for a 1 MWe-class microreactor. Buyers should treat the schedule as company statements until DOE or INL confirms each step.",
+      "binding": false,
+      "binding_note": "Executive remarks at an investor event, reported by WNN. Criticality had not been reached as of 2026-12-07, so no executed milestone is claimed.",
+      "sources": [
+        {
+          "label": "World Nuclear News — Kaleidos microreactor to start up at test bed 'in days' (2026-12-07)",
+          "url": "https://www.world-nuclear-news.org/articles/kaleidos-microreactor-to-start-up-at-test-bed-in-days",
+          "quote": "has now reached the halfway point",
+          "status": "fetched"
+        }
+      ]
+    }
+  ]
+}
