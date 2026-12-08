@@ -1,0 +1,51 @@
+{
+ "_meta": {
+  "captured": "2026-12-08",
+  "agent": "deals",
+  "scope": "Deals tab: Type G checks on shipped opportunities (Army Janus, ANPI, DOE pilot, Equinix-Radiant, Oklo-Switch, NANO, Last Energy, Canada, DOME, Texas backup, Romania, IANC, JP-KR MOC); new buyer deals dated after 2026-12-07 not on skip/news.json",
+  "angles_run": [
+   "ANPI Eielson (Oklo NOITA status)",
+   "ANPI JBSA (Antares selection status)",
+   "Equinix-Radiant purchase agreement 2026 update",
+   "Last Energy PWR-20 Thames Freeport / London Gateway 2026 status",
+   "microreactor PPA signed December 2026",
+   "microreactor offtake with data center December 2026",
+   "GridMarket / Deployable Energy commercial agreement (out of window, dated 2026-07-07)",
+   "Texas Backup Power Package application window and rule status",
+   "Radiant Kaleidos customer agreement December 2026",
+   "Valar / Aalo / Deployable customer power agreement 2026",
+   "DOME Kaleidos fuel loading status (WNN 2026-12-07, fetched)"
+  ],
+  "absences": [
+   "No buyer deal (PPA, MOU, LOI, contract, site selection) dated after 2026-12-07 was found in any search; no item filed.",
+   "Equinix-Radiant (equinix-radiant): no 2026 update on the 20-unit preorder found; the fetched WNN page is dated 2025-08-15 and matches the shipped row. No check written.",
+   "Eielson (anpi-eielson / eielson): no signed contract or NRC licence decision found; the shipped NOITA reading stands. No check written.",
+   "anpi-jbsa and anpi-buckley and anpi-malmstrom: no 2026-12 action found in searches; no check written.",
+   "uk-lastenergy: searches returned 2025 MoU coverage and no 2026 construction, licensing or PPA update; no check written.",
+   "texas-backup: a law-firm alert dated 2026-05-07 reports PUCT adoption of the TBPP rule; trade press says applications may open late 2026 or early 2027. No primary page giving an application date was reached, so the shipped 'rule adopted 2026, no application schedule as of May 2026' text was not changed.",
+   "GridMarket and Deployable Energy commercial partnership (press release 2026-07-07, about 3 GW pipeline, $22.5B headline): dated before the 2026-12-07 window, not a buyer contract, and not filed.",
+   "Radiant-Centrus HALEU contract (2026-09-08) and Antares-Centrus HALEU contract (2026-09-17) are already in skip/news.json; not re-filed.",
+   "Searches not reached: Janus, DOE pilot, NANO, Oklo-Switch, Canada-SRC, and the Deal-tab rows listed in recently-checked.md were skipped by instruction.",
+   "Budget used: 13 web searches and 2 fetches, well under the ~25/20 quota, because later searches returned no in-window deal."
+  ]
+ },
+ "checks": [
+  {
+   "id": "check-dome-1",
+   "target": "dome",
+   "file": "opportunities",
+   "claim": "First fuelled experiment from spring 2026; Radiant fuel received 2026-07-01; Radiant DSA approved 2026-10-29; not yet fueled",
+   "verdict": "outdated",
+   "evidence": "World Nuclear News, dated Monday 7 December 2026: Radiant's Chief Nuclear Officer said fuel loading for Kaleidos at INL's DOME had begun 'as of last Thursday' and had 'now reached the halfway point'. Criticality was expected 'in the coming days'. The page does not date the Investor Day or the Thursday, so no absolute fuel-loading date is given here.",
+   "correction": "First fuelled experiment from spring 2026; Radiant fuel received 2026-07-01; DSA approved 2026-10-29; fuel loading half done by 2026-12-07",
+   "sources": [
+    {
+     "label": "World Nuclear News — Kaleidos microreactor to start up at test bed 'in days' (2026-12-07)",
+     "url": "https://www.world-nuclear-news.org/articles/kaleidos-microreactor-to-start-up-at-test-bed-in-days",
+     "quote": "has now reached the halfway point",
+     "status": "fetched"
+    }
+   ]
+  }
+ ]
+}

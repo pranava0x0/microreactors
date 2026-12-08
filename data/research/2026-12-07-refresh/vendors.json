@@ -1,0 +1,76 @@
+{
+ "_meta": {
+  "captured": "2026-12-07",
+  "agent": "vendors",
+  "scope": "Vendors tab: Type G checks on shipped vendor rows (radiant, bwxt-banr, general-atomics-ga-tes, aalo-x, oklo-aurora) and Type N vendor milestones dated after 2026-12-04 that skip/news.json lacks. Excluded by recently-checked.md: evinci, valar-ward250, antares.",
+  "angles_run": [
+   "Radiant Kaleidos fuel loading and criticality (WNN 2026-12-07 fetched)",
+   "Radiant Kaleidos DOME criticality after startup authorization",
+   "BWXT BANR Fort Campbell (Janus) December 2026",
+   "General Atomics GA-TES Fort Hood (Janus) news",
+   "Aalo Atomics Aalo-X December 2026",
+   "Oklo Aurora-INL December 2026",
+   "Deployable Energy Unity / DOME 2026",
+   "Last Energy PWR-5 December 2026",
+   "Terra Innovatum SOLO NRC review",
+   "Natura MSR-1 / Blue Energy / Steady Energy",
+   "NANO Nuclear KRONOS / ZEUS December 2026"
+  ],
+  "absences": [
+   "BWXT BANR: no dated event after 2026-12-04 found; latest coverage Oct 2026 (Prodigy TNPP pairing, Canada). Janus site not finalised.",
+   "GA-TES Fort Hood: no construction start, delivery date or contract value found; GA-EMS milestones beyond the 2026-08-26 selection not published.",
+   "Aalo-X: no December 2026 news found; latest Aalo coverage is March 2026 (full Aalo-X completion end of 2026). Not re-flagged: settled reading.",
+   "Oklo Aurora-INL: no December 2026 item found; latest is 2026-11-16 concrete pour (ANS). No fetched primary page for that item, so not filed.",
+   "Deployable Energy: DOME selection (INL, 2026-09-30) and Unity criticality 2026-06-30 (company PR Newswire, not fetched) are both before 2026-12-04; not filed.",
+   "Last Energy PWR-5: no criticality or operations news found after the DOE PDSA approval (about May 2026). Searches returned nothing dated December 2026.",
+   "Terra Innovatum SOLO: only NRC staff documents found (latest letter 2026-08-20, hazards white paper feedback). No licence or permit event. Not a dated milestone after 12-04.",
+   "Natura MSR-1: only company and trade coverage found (2028 online target in Abilene). No December 2026 event.",
+   "Blue Energy and Steady Energy: search returned nothing about either company; no milestone verified.",
+   "NANO KRONOS / ZEUS: 2026-12-01 KRONOS PALLAS fuel-irradiation release is before the window and already in news.json (2026-11-30). No ZEUS event dated after 12-04 found.",
+   "Radiant Kaleidos criticality: no report found yet; the 2026-12-07 WNN article says criticality is expected in the coming days, so it is not an event as of this pass.",
+   "Radiant R-50 NRC review target 2026-12-18 not filed: a future target, no dated action found."
+  ],
+  "review_notes": [
+   "Dropped item radiant-fuel-loading-2026-12-03: duplicate of the news lane's radiant-kaleidos-fuel-loading-halfway-2026-12-07."
+  ]
+ },
+ "checks": [
+  {
+   "id": "check-radiant-1",
+   "target": "radiant",
+   "file": "vendors",
+   "claim": "DOE approved full-power safety analysis 2026-10-29 and granted startup authorization after its readiness review 2026-12-04; fuel load next.",
+   "verdict": "outdated",
+   "evidence": "World Nuclear News, 2026-12-07: speaking at Centrus Energy's Investor Day, Radiant's Chief Nuclear Officer Rita Baranwal said fuel loading had already begun 'as of last Thursday' (2026-12-03) and has now reached the halfway point. Criticality is projected 'in the coming days'.",
+   "correction": "DOE approved full-power safety analysis 2026-10-29 and granted startup authorization after its readiness review 2026-12-04; fuel loading was halfway done by 2026-12-07, with criticality expected within days.",
+   "sources": [
+    {
+     "label": "World Nuclear News — Kaleidos microreactor to start up at test bed 'in days' (2026-12-07)",
+     "url": "https://www.world-nuclear-news.org/articles/kaleidos-microreactor-to-start-up-at-test-bed-in-days",
+     "quote": "has now reached the halfway point",
+     "status": "fetched"
+    }
+   ],
+   "review": "Main session: dropped the agent's inferred 2026-12-03 start date; 'last Thursday' is relative to an Investor Day the page does not date."
+  },
+  {
+   "id": "check-radiant-2",
+   "target": "radiant",
+   "file": "vendors",
+   "claim": "DOME campaign: criticality through 150 h unattended run; the Q3 target passed. DOE granted startup authorization on 2026-12-04; fuel load and criticality have no published date",
+   "verdict": "outdated",
+   "evidence": "World Nuclear News, 2026-12-07: fuel loading had already begun 'as of last Thursday' and had reached the halfway point; criticality was expected 'in the coming days'. So fuel load now has a dated start, and criticality has a stated near-term expectation.",
+   "correction": "DOME campaign: criticality through 150 h unattended run; the Q3 target passed. DOE granted startup authorization on 2026-12-04; fuel loading was halfway done by 2026-12-07, with criticality expected within days",
+   "sources": [
+    {
+     "label": "World Nuclear News — Kaleidos microreactor to start up at test bed 'in days' (2026-12-07)",
+     "url": "https://www.world-nuclear-news.org/articles/kaleidos-microreactor-to-start-up-at-test-bed-in-days",
+     "quote": "fuel loading had already begun",
+     "status": "fetched"
+    }
+   ],
+   "review": "Main session: dropped the agent's inferred 2026-12-03 start date; 'last Thursday' is relative to an Investor Day the page does not date."
+  }
+ ],
+ "items": []
+}

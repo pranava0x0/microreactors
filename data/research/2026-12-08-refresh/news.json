@@ -1,0 +1,63 @@
+{
+ "_meta": {
+  "captured": "2026-12-08",
+  "agent": "news",
+  "scope": "News tab: 1-20 MW microreactor events dated after 2026-12-07, plus any gap in the prior 60 days (2026-10-09 to 2026-12-07) not already shipped. Started from skip/candidates.json (one WNN candidate) and skip/web-leads.md (one filed lead).",
+  "angles_run": [
+   "candidates.json: WNN 2026-12-07 Dutch HFR fuel and materials test (checked; not filed, see absences)",
+   "web-leads.md: Missouri S&T / NuScale 2 MWt MOU (filed)",
+   "DOE Reactor Pilot Program criticality (search: no December 2026 coverage found)",
+   "Radiant Kaleidos DOME criticality (search; fuel loading already shipped 2026-12-07)",
+   "Westinghouse eVinci (search; criticality dated 2026-09-03, outside window)",
+   "Financing rounds, December 2026 (search; only 2025 rounds returned)",
+   "Valar Ward 250 / Aalo-X / Last Energy PWR-20 / Deep Fission (search; older or already shipped)",
+   "Terrestrial TETRA, General Atomics EM2, Holtec SMR-300 Palisades, Kairos Hermes (search; no dated item in window)",
+   "INL MARVEL criticality (search; criticality anticipated December, not confirmed)",
+   "NANO Nuclear KRONOS, Oklo Aurora, BWXT BANR Janus (search; nothing new dated in window)",
+   "Leadership and key hires (search; no microreactor CEO appointment in window)"
+  ],
+  "absences": [
+   "No criticality, first-of-a-kind, or test-start event dated after 2026-12-07 could be verified for any listed company. Radiant Kaleidos criticality was described as expected 'in the coming days' in WNN 2026-12-07, but no primary page confirms it; not filed.",
+   "INL MARVEL initial criticality: an INL release says it is anticipated in December 2026. No confirmation of criticality found; not filed.",
+   "Financing rounds or SPAC/IPO events dated 2026-10-09 to 2026-12-08: none found. Search returned only 2025 rounds.",
+   "Westinghouse eVinci criticality test (DOE, dated 2026-09-03) is outside the 60-day gap and is not shipped; not filed because it predates the window.",
+   "Deep Fission canister lowering test (company release, 2026-09-03 to 2026-09-10) is outside the window; not filed.",
+   "Terrestrial Energy TETRA: a 2026-01-06 DOE agreement and a Q3 2026 results release exist, but no dated milestone inside the window was found. Criticality status unverified.",
+   "Holtec SMR-300 Pioneer LWA application: the Holtec request asks for approval by 2026-12-31; no order dated in window found. Not a 1-20 MW unit in any case.",
+   "Kairos Hermes: NRC extended Hermes 1 construction deadline (order dated 2026-05-13), outside the window; not filed.",
+   "WNN 2026-12-07 Dutch HFR test: the NANO KRONOS fuel-irradiation reservation is already shipped as nano-nrg-pallas-kronos-fuel-irradiation-2026-11-30, so it is not filed again. The Kairos KP-FHR graphite campaign is outside the 1-20 MW band.",
+   "Last Energy Haskell County 30-reactor plan: announced 2025, outside the window; not filed.",
+   "Search index returned little content dated after 2026-10 for most companies in the sweep. Company newsrooms (Radiant, Oklo, NANO, Westinghouse) were not fetched as primary pages in this pass (skip/candidates.json records 403s to non-browser clients for Radiant, Oklo and NRC press pages), so absences here mean 'not found by search', not 'did not happen'."
+  ]
+ },
+ "items": [
+  {
+   "id": "missouri-st-nuscale-mou-2026-12-04",
+   "date": "2026-12-04",
+   "headline": "Missouri S&T and NuScale sign MOU to study a 2 MWt demonstration microreactor",
+   "companies": [
+    "NuScale Power",
+    "Missouri S&T"
+   ],
+   "category": "contract",
+   "what_happened": "On December 4, 2026 Missouri S&T and NuScale Power announced a memorandum of understanding to assess the feasibility of a 2-MWt demonstration microreactor and fuel-handling facility within the Missouri S&T Reactor (MSTR) Reimagined program in Rolla, Missouri. The parties will assess technical requirements, infrastructure, performance goals, capital and life-cycle costs, and funding options. MSTR Reimagined has about $12.5 million in support; the release names no funding for the microreactor itself.",
+   "why_it_matters": "This is a campus test-bed concept, not a purchase. A 2 MWt research unit would show whether a small reactor can be sited, fuelled and run at a university, which is a prerequisite for the 1-20 MW market but says nothing yet about a commercial price or schedule.",
+   "binding": false,
+   "binding_note": "A memorandum of understanding to assess feasibility. The page states it is a framework and that funding options will be assessed; no decision to build has been taken.",
+   "sources": [
+    {
+     "label": "American Nuclear Society, Nuclear Newswire — Missouri S&T, NuScale explore microreactor development partnership (2026-12-08)",
+     "url": "https://www.ans.org/news/2026-12-08/article-8645/missouri-st-nuscale-explore-microreactor-development-partnership/",
+     "quote": "a 2-MWt demonstration microreactor and fuel handling facility",
+     "status": "fetched"
+    },
+    {
+     "label": "Missouri S&T and NuScale Power, Business Wire release, syndicated on Finviz (2026-12-04)",
+     "url": "https://finviz.com/news/430133/missouri-st-and-nuscale-power-to-collaborate-in-the-pursuit-of-advancing-nuclear-research-and-workforce-training",
+     "quote": "a framework to assess the feasibility of a 2-megawatt-thermal demonstration microreactor and fuel-handling facility",
+     "status": "fetched"
+    }
+   ]
+  }
+ ]
+}

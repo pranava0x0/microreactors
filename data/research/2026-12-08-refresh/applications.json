@@ -1,0 +1,66 @@
+{
+ "_meta": {
+  "captured": "2026-12-08",
+  "agent": "applications",
+  "scope": "Applications tab (segments, deployment sites, regions). Type G checks on shipped lunar, university, district-heat, port, Arctic and data-center rows; new Type S named projects in thin segments; Type E regions only if absent from skip/regions.json (none qualified).",
+  "angles_run": [
+   "Type G: NASA Lunar Reactor-1 status (2 searches)",
+   "Type G: Last Energy London Gateway 2026 update (1 search)",
+   "Type G: Uvation / Terra Innovatum 1 MWe pilot (1 search)",
+   "Type G: Deep Fission Endeavour and Kansas deal (2 searches, 1 fetch)",
+   "Type G: CSMC Arctic microreactor and FedDev funding (1 search, 1 fetch)",
+   "Type G: Texas A&M RELLIS announcement date (1 fetch)",
+   "Type G: Astrobotic LunaGrid 2026 status (1 search)",
+   "Type S: hospitals (1 search, nothing citable)",
+   "Type S: mines and remote power (1 search, nothing citable)",
+   "Type S: hydrogen and ammonia (1 search, nothing citable)",
+   "Type S: desalination (1 search; NGL/Natura already shipped)",
+   "Type S: behind-the-meter data centers (1 search)",
+   "Type S: maritime and ports (1 search, 1 fetch skipped: BlueCore lead conflicts with web-leads.md)",
+   "Type S: Army installation power projects (2 searches, 1 fetch)",
+   "Type S: disaster recovery and utility backup (1 search, nothing citable)",
+   "Type S: Alaska (1 search, nothing new)",
+   "Type E: Yukon, Northwest Territories, Nunavut 2026 agreements (1 search; regions already shipped, no MW)"
+  ],
+  "absences": [
+   "No Type G check reached a verdict of outdated, wrong or confirmed with a dated primary page. Lunar LR-1 (NASA RFP Nov 2026) is already described in the shipped row. Last Energy London Gateway has no 2026 update found. Uvation pilot is consistent with the shipped 1 MWe LOI; a June 2026 release reportedly says ~1.25 MWe per SOLO unit, not fetched, so not filed. Astrobotic LunaGrid 2028 target: only 2023-era sources found, no 2026 status. Steady Energy Helsinki was not re-fetched.",
+   "Texas A&M RELLIS announcement date: segments row says 2025-02-05, deployment_sites row says 2025-02-04. The WNN article dated 5 February 2025 gives no announcement date, so neither is confirmed or refuted. Not filed.",
+   "CSMC Arctic: POLAR-1 is described as 'megawatt-scale' (release dated 10 Sept 2026) with no MW figure, so the shipped 'No reactor size is published' remains accurate. Not filed.",
+   "Army installation leases (Ameresco at Aberdeen Proving Ground and Picatinny Arsenal, selected 18 Sept 2026): no site-specific MW figure found. The only 390 MWe figure is the Terrestrial IMSR design size, not a site load, so it was not filed. Picatinny has no MW figure.",
+   "Army Janus five-installation selection (26 Aug 2026): already in deployment_sites; no per-base MW beyond GA-TES 5 to 20 MWe.",
+   "Port of Long Beach and BlueCore Energy lease (July 2026, reported 10 MWe barge): web-leads.md lists BlueCore (45 MWt) as do-not-file. Its 10 MWe figure was not reconciled with that note, so not filed. Core Power and Hornbeck MOUs: no MW figure.",
+   "Hospitals, hydrogen or ammonia with a microreactor, disaster-recovery utility contracts, Alaska village or utility agreements, and desalination beyond the shipped NGL/Natura row: nothing citable with a power number found.",
+   "Valar and Nvidia Utah data-center exploration (July 2026): no power figure, not filed. Meitner Argentina 300 MW: not a 1-20 MW block, out of band.",
+   "Yukon-Ontario (22 Apr 2026, non-binding) and Saskatchewan-Alberta-NWT MOU (14 Sept 2026): regions already in skip/regions.json and no MW figure, so no Type E record."
+  ]
+ },
+ "applications": [
+  {
+   "id": "deep-fission-gpda-parsons-kansas",
+   "segment": "behind-the-meter industrial power",
+   "name": "Deep Fission and Great Plains Development Authority, Great Plains Industrial Park, Parsons, Kansas",
+   "status": "contracted",
+   "power_class": "150 MWe initial phase; up to 2,000 MWe by 2031 if demand allows",
+   "timeline": "Master Energy Purchase Agreement announced 2026-10-20; initial phase target commercial operation 2028-09-30",
+   "sponsor": "Great Plains Development Authority, which buys for park tenants with no minimum purchase obligation",
+   "vendor": "Deep Fission (borehole pressurised water reactor)",
+   "what_it_says": "Deep Fission announced on 2026-10-20 a Master Energy Purchase Agreement with the Great Plains Development Authority for power from the Great Plains Industrial Park in Parsons, Kansas, on a former Army ammunition plant site. The initial phase is anticipated to be 150 MW with a target commercial operation date of 30 September 2028. The agreement converts a December 2025 letter of intent into a definitive contract, but the authority has no minimum purchase obligation and may assign its purchase obligations to qualifying tenants.",
+   "microreactor_read": "Deep Fission is targeting up to about 8 MWe for its first reactor and up to 15 MWe for follow-on units (ANS), so a 150 MW first phase means ten or more units; the release gives no unit count. NRC licensing, Kansas approvals and power-delivery arrangements remain open, and no power price is published.",
+   "sources": [
+    {
+     "label": "Deep Fission — Deep Fission Signs Binding 25-Year Master Energy Purchase Agreement for Planned Commercial Project (2026, Business Wire copy on Finviz)",
+     "url": "https://finviz.com/news/404438/deep-fission-signs-binding-25-year-master-energy-purchase-agreement-for-planned-commercial-project",
+     "quote": "The initial phase is anticipated to be 150 MW with a target date of commercial operation on September 30, 2028,",
+     "status": "fetched"
+    },
+    {
+     "label": "American Nuclear Society — Deep Fission signs Kansas power agreement following market woes (2026-10-28)",
+     "url": "https://ans.org/news/2026-10-28/article-8524/deep-fission-signs-kansas-power-agreement-following-market-woes",
+     "quote": "After the project reaches an initial 150-MW target in 2028",
+     "status": "fetched"
+    }
+   ],
+   "group": "compute-industry"
+  }
+ ]
+}
