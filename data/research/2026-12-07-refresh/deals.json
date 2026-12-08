@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "captured": "2026-12-07",
+    "agent": "deals",
+    "scope": "Deals tab: Type G checks on shipped opportunities (Air Force ANPI, Eielson, Equinix-Radiant, Oklo-Switch, Last Energy UK) and new buyer deals dated after 2026-12-04. Janus, DOE pilot, NANO, Canada skipped per recently-checked.md.",
+    "angles_run": [
+      "Equinix-Radiant preorder status (settled reading, no check written)",
+      "Oklo-Switch master agreement status and date (fetched Switch primary release)",
+      "Eielson NOITA status and NRC/NEPA timeline (DAF and eielson.af.mil pages returned 403; trade press only)",
+      "Air Force ANPI vendor-site pairings and any December 2026 award (DAF release 403; ANS 2026-04-23 fetched, consistent with shipped rows)",
+      "Last Energy UK / DP World London Gateway status 2026 (no 2026 update found)",
+      "New buyer deals dated after 2026-12-04: generic microreactor agreement, Radiant, Oklo, Last Energy, Valar/Aalo/Deep Fission, SMR MOU with data-center buyer, Westinghouse/NANO/Antares LOIs, GridMarket-Deployable (July 2026, out of window)"
+    ],
+    "absences": [
+      "No new signed or announced buyer deal dated after 2026-12-04 found in any angle; no items written.",
+      "ANPI (anpi-jbsa, anpi-buckley, anpi-malmstrom): DAF primary release (af.mil 4465439) returned HTTP 403; ANS 2026-04-23 article matches the shipped vendor-site pairings and the 2030 program demo target, but is trade press dated April 2026, so no check written. Needs a primary DAF or DIU page to confirm or correct the timeline.",
+      "Eielson (eielson): eielson.af.mil microreactor page returned HTTP 403; June 2026 AF CAMP newsletter (per search summary only) reports completion estimate 2030 versus earlier late-2028 targets. Shipped row has no completion date, so no outdated verdict. Not fetched; no check written.",
+      "Equinix-Radiant: deposits and preorder reading is settled in recently-checked.md; no check written.",
+      "Last Energy UK (uk-lastenergy): no 2026 site application, licence or contract found for the London Gateway / Thames Freeport PWR-20; the shipped row already says the site licence is planned for Llynfi, Wales. No check written.",
+      "Oklo-Meta (1.2 GW Pike County, Ohio, January 2026) and Centrus-Oklo HALEU are outside the 2026-12-04 window and are not in the scope of this run."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-oklo-switch-1",
+      "target": "oklo-switch",
+      "file": "opportunities",
+      "claim": "Master agreement (non-binding)",
+      "verdict": "confirmed",
+      "evidence": "Switch's announcement, dated December 18, 2024, states the parties have signed a non-binding Master Power Agreement, with individual binding agreements to be finalized as project milestones are reached. No 2026 amendment or binding PPA found in search.",
+      "sources": [
+        {
+          "label": "Switch — Oklo and Switch form landmark strategic relationship (2024-12-18)",
+          "url": "https://www.switch.com/oklo-and-switch-form-landmark-strategic-relationship/",
+          "quote": "have signed a non-binding Master Power Agreement",
+          "status": "fetched"
+        }
+      ]
+    }
+  ]
+}

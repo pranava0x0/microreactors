@@ -788,3 +788,55 @@ Deploy check first: live site matched 4ebd434 (exit 0). Watcher: 5 candidates, a
 | ideas | 130K | 1 confirm (Price-Anderson $158,026,000) | marginal |
 
 ~1.01M agent tokens for 1 correction and 2 confirmations; the day's one news item came from the main session. Open leads for a human: Antares JBSA first-power year (2028 shipped, KSAT quotes Antares saying 2029); TBPP rule text (16 TAC 25.513) still unread.
+
+## 2026-12-05 daily refresh (odd-day Saturday: news and politics only)
+
+Deploy check first: live site matched 80d279c (exit 0). No open refresh PR, so this run opened `refresh/2026-12-05`. Watcher: 1 candidate (Doosan SMR plant funding, out of band); SEC EDGAR still unreachable. Three main-session searches found no event after 12-04, so per the 12-01 note only news and politics ran (deals, vendors, applications, costs, ideas skipped). Both filed 0 records. Politics flagged a "date conflict" on NJ S4849 (10-19 vs 11-23); the 11-23 date belongs to S4878, the separate bill the Quorum digest covers, so the shipped row stands. Gates on shipped data: validate 0 errors, verify_quotes MISMATCH 0 (1142 cache-verified), 158 tests OK. Only the pass dir is committed.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 156K | 0 records (25 searches, nothing in band after 12-04) | no |
+| politics | 145K | 0 records; one false date conflict (S4849 vs S4878) | no |
+
+~301K agent tokens for 0 records, half the cost of the 12-01 four-lane quiet day.
+
+## 2026-12-06 daily refresh (even-day Sunday: news, applications, politics)
+
+Deploy check first: live site matched 80d279c (exit 0). Committed onto the open `refresh/2026-12-05` (PR #44, 1 day old, so no merge gate). Watcher: 1 candidate (Doosan SMR plant funding, out of band again); SEC EDGAR still unreachable. Three main-session searches found no event after 12-04, so per the 12-01 and 11-14 notes deals, vendors, costs and ideas were skipped; applications ran because it is the even-day lane that has paid (11-26, 12-04). News filed one item (Tesser Atomics / Samsung Heavy nuclear LNG carrier MOU, 11-19), dropped in review: a marine reactor with no power rating, which the item itself said could not be read against the 1-20 MW band (12-02 rule). Applications and politics filed 0 records. Absences read: the eVinci "09-03 vs 08-24" date difference is already in the shipped row (zero-power criticality 08-24, hot test 09-03); Valar Beehive's 25 MWe units are out of band. Gates on shipped data: verify_quotes MISMATCH 0 (1142 cache-verified), 158 tests OK. Only the pass dir is committed.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 148K | 1 item, dropped in review (out of band) | no |
+| applications | 171K | 0 records; 16 absences, no stale row found | no |
+| politics | 132K | 0 records | no |
+
+~451K agent tokens for 0 shipped records. Second consecutive empty weekend day.
+
+## 2026-12-07 daily refresh (odd-day Monday: news, politics, vendors, deals)
+
+Deploy check first: live site matched 80d279c (exit 0). Committed onto the open `refresh/2026-12-05` (PR #44, 2 days old, so no merge gate). Watcher: 4 candidates, one in band (WNN 12-07: Radiant's CNO said Kaleidos fuel loading at DOME is halfway done, criticality "in the coming days"); SEC EDGAR still unreachable. The main session read and cached the WNN page and put it in `skip/web-leads.md`. News filed it; vendors filed the same event as a duplicate item (dropped) plus two `radiant` status corrections. The vendors agent dated the start of fuel loading 2026-12-03 from "as of last Thursday", but the page never dates the Investor Day and that date would precede the 12-04 startup authorization that cleared fueling; both corrections were rewritten without a start date. Deals confirmed Oklo-Switch non-binding; politics filed 0. Gates: pass quotes 4 verified / 0 fabricated, verify_quotes MISMATCH 0 (1144 cache-verified), 158 tests OK, uat_paths mean 1.68.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 140K | 1 item shipped (Kaleidos fuel loading) | yes |
+| vendors | 133K | 2 corrections shipped (radiant status, milestone); 1 duplicate item dropped | yes |
+| deals | 140K | 1 confirmation | no |
+| politics | 142K | 0 records | no |
+
+~555K agent tokens for 1 news item and 2 corrections.
+
+## 2026-12-08 daily refresh (even-day Tuesday: all seven lanes)
+
+Deploy check first: live site matched 80d279c (exit 0). Committed onto the open `refresh/2026-12-05` (PR #44). Watcher: 1 candidate (WNN 12-07 Dutch HFR irradiation, already shipped as the NANO KRONOS item 11-30); SEC EDGAR still unreachable. Main-session search found the Missouri S&T / NuScale 2 MWt demonstration-microreactor MOU (Business Wire 12-04, read on Finviz, and ANS 12-08) and put it in `skip/web-leads.md`; news filed it (prose tightened to the release's "MSTR Reimagined" footprint and its $12.5M program funding). Applications filed the Deep Fission / Great Plains Development Authority Kansas MEPA as a segment row (in news since 10-20, absent from segments); its "unit size unknown" read was replaced with the 8 / 15 MWe unit targets from the row's ANS source. Deals corrected the DOME row's "not yet fueled" timeline, which the 12-07 Radiant corrections had left behind. Politics, vendors, costs and ideas filed 0. The Applications intro said "19 named projects" against 34 rows; re-counted. Gates: pass quotes 5 verified / 0 fabricated, verify_quotes MISMATCH 0 (1149 cache-verified), 158 tests OK, uat_paths mean 1.68.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 149K | 1 item shipped (Missouri S&T / NuScale MOU) | yes |
+| applications | 163K | 1 segment row shipped (Deep Fission Kansas) | yes |
+| deals | 160K | 1 correction shipped (DOME timeline) | yes |
+| politics | 139K | 0 records | no |
+| vendors | 156K | 0 records | no |
+| costs | 135K | 0 records | no |
+| ideas | 125K | 0 records | no |
+
+~1.03M agent tokens for 1 news item, 1 application and 1 correction.

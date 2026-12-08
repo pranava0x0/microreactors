@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "captured": "2026-12-08",
+    "agent": "costs",
+    "scope": "Costs tab: Type G checks on skip/costs.json claims (LCOE, capex, displaced-diesel and PCE bands, OBBBA tax-credit points, learning curve); Type N items for dated fuel-supply or financing events after 2026-12-07 not already in skip/news.json.",
+    "angles_run": [
+      "Alaska PCE base amount and U-26-010 docket (checked the May 2026 proposal notice; no final order found)",
+      "DOE HALEU deliveries and enrichment or fuel awards dated after 2026-12-07",
+      "Microreactor loans and financing dated 2026-12-08",
+      "OBBBA section 45Y/48E nuclear begin-construction deadline (secondary summaries only)",
+      "DOE HALEU allocation rounds 2026",
+      "Centrus HALEU news after 2026-12-07",
+      "Standard Nuclear TRISO news after 2026-12-07"
+    ],
+    "absences": [
+      "No dated fuel-supply or financing event after 2026-12-07 found in any of the angles above; the newest fuel or financing items found were from 2026-11 and earlier, and all are already on skip/news.json or out of band.",
+      "Final Alaska RCA order for docket U-26-010 (proposed base 20.38 to 22.11 c/kWh, notice dated 2026-05-01) not found; the notice itself says the Commission may adopt the proposal without further notice. Not filed as a check because the shipped band is the FY2024 per-utility order and the proposal does not change it.",
+      "Primary statute text for IRC 45Y(d)/48E(e) nuclear begin-construction and phase-down not fetched; the only support is law-firm and policy summaries. The shipped incentives text was not checked to the statute.",
+      "Primary-source HALEU and TRISO price figures were not found; the skip file carries no HALEU or TRISO price rows to check.",
+      "DOE HALEU delivery volume against the NDAA 21 MT target by June 2026 not verified; no source found confirming whether the target was met.",
+      "The Pre-2026-12-07 Last Energy EXIM letter of interest ($103.7M, South Wales) has no date on the source found; not filed."
+    ]
+  },
+  "checks": [],
+  "items": []
+}
