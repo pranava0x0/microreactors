@@ -824,3 +824,19 @@ Deploy check first: live site matched 80d279c (exit 0). Committed onto the open 
 | politics | 142K | 0 records | no |
 
 ~555K agent tokens for 1 news item and 2 corrections.
+
+## 2026-12-08 daily refresh (even-day Tuesday: all seven lanes)
+
+Deploy check first: live site matched 80d279c (exit 0). Committed onto the open `refresh/2026-12-05` (PR #44). Watcher: 1 candidate (WNN 12-07 Dutch HFR irradiation, already shipped as the NANO KRONOS item 11-30); SEC EDGAR still unreachable. Main-session search found the Missouri S&T / NuScale 2 MWt demonstration-microreactor MOU (Business Wire 12-04, read on Finviz, and ANS 12-08) and put it in `skip/web-leads.md`; news filed it (prose tightened to the release's "MSTR Reimagined" footprint and its $12.5M program funding). Applications filed the Deep Fission / Great Plains Development Authority Kansas MEPA as a segment row (in news since 10-20, absent from segments); its "unit size unknown" read was replaced with the 8 / 15 MWe unit targets from the row's ANS source. Deals corrected the DOME row's "not yet fueled" timeline, which the 12-07 Radiant corrections had left behind. Politics, vendors, costs and ideas filed 0. The Applications intro said "19 named projects" against 34 rows; re-counted. Gates: pass quotes 5 verified / 0 fabricated, verify_quotes MISMATCH 0 (1149 cache-verified), 158 tests OK, uat_paths mean 1.68.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 149K | 1 item shipped (Missouri S&T / NuScale MOU) | yes |
+| applications | 163K | 1 segment row shipped (Deep Fission Kansas) | yes |
+| deals | 160K | 1 correction shipped (DOME timeline) | yes |
+| politics | 139K | 0 records | no |
+| vendors | 156K | 0 records | no |
+| costs | 135K | 0 records | no |
+| ideas | 125K | 0 records | no |
+
+~1.03M agent tokens for 1 news item, 1 application and 1 correction.

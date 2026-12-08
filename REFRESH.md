@@ -355,3 +355,8 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   week"/"last Thursday" unless the page dates the anchor, and check a new date against the row's own sequence of steps. The news
   and vendors lanes also filed the same event twice; when `web-leads.md` hands one lead to news, tell vendors to correct rows only.
 
+- **2026-12-08: one event goes stale in every file that mentions it, and a correction lands in only one.** The 12-07 run corrected
+  Radiant's vendor row for fuel loading, but the DOME row in `data/opportunities.json` still said "not yet fueled" until the deals
+  lane caught it a day later. After applying any status correction, grep all of `data/*.json` for the old phrase ("not yet fueled",
+  "fuel load next") and fix every copy in the same run. Also, the Applications intro had said "19 named projects" since 10-18 while
+  the file grew to 34 (the 12-04 rot again): re-count `segments._meta.what_this_is` whenever integrate adds an application.
