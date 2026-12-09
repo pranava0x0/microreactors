@@ -360,3 +360,12 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   lane caught it a day later. After applying any status correction, grep all of `data/*.json` for the old phrase ("not yet fueled",
   "fuel load next") and fix every copy in the same run. Also, the Applications intro had said "19 named projects" since 10-18 while
   the file grew to 34 (the 12-04 rot again): re-count `segments._meta.what_this_is` whenever integrate adds an application.
+
+- **2026-12-09: a terse agent correction should not be spliced; hand-apply it across the row.** The deals lane's
+  romania-nuscale checks were right (WNN 12-09: Nuclearelectrica dropped NuScale) but carried corrections like
+  "None; search restarting" and "Restarting; NuScale dropped". Integrate spliced the second into `status` and sent the
+  first to "needs a human"; the row's name, vendor, timeline, instrument, gaps and `binding` were all stale too. When a
+  check reverses a row's premise, rewrite every field from the page and note it in each check's `review`. Also: the
+  news lane wrote "no construction contract cited" for Centrus while the WNN page names Geiger Brothers as contractor;
+  a negative claim ("no X cited") needs the same page check as a positive one.
+

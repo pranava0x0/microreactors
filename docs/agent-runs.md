@@ -840,3 +840,23 @@ Deploy check first: live site matched 80d279c (exit 0). Committed onto the open 
 | ideas | 125K | 0 records | no |
 
 ~1.03M agent tokens for 1 news item, 1 application and 1 correction.
+
+## 2026-12-09 daily refresh (odd-day Wednesday: news, deals, vendors, politics)
+
+Deploy check exit 0 (live site matched 8919cd9). No refresh PR open, so `refresh/2026-12-09` started from main. The watcher's
+WNN lead "Romania set to restart technology search for SMR project" (12-09) went to the deals lane via `skip/web-leads.md`:
+Nuclearelectrica dropped NuScale from Doicești after the conditional-FID terms went unmet. The `romania-nuscale` row was
+rewritten by hand (name, vendor, timeline, instrument, status "Technology search restarting", gaps, binding false). News filed
+Centrus's 96-cascade Piketon target (Investor Day 12-07); its "no construction contract cited" was wrong (WNN names Geiger
+Brothers) and was rewritten from the page. Politics confirmed Part 57 is still a proposed rule (final-action target 2027-01-26 per
+NSPE). Vendors filed 0. Gates: pass quotes 6 verified / 0 fabricated, verify_quotes MISMATCH 0 (1152 cache-verified), 158 tests OK,
+uat_paths mean 1.68.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 139K | 1 item shipped (Centrus Piketon) | yes |
+| deals | 129K | 1 correction shipped (romania-nuscale) | yes |
+| politics | 144K | 1 confirmation | no |
+| vendors | 148K | 0 records | no |
+
+~560K agent tokens for 1 news item and 1 correction.
