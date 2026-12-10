@@ -369,3 +369,10 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   news lane wrote "no construction contract cited" for Centrus while the WNN page names Geiger Brothers as contractor;
   a negative claim ("no X cited") needs the same page check as a positive one.
 
+
+- **2026-12-10: a bare "$" on a foreign government's award is a currency error that every gate passes.** FedDev Ontario's grant
+  to CSMC shipped as "$4.5 million" in three files (segments, regions, news) for months; the SpaceQ source writes it that way,
+  so the quote gate was satisfied. NEI writes "CAD4.5m ($3.2m)". When a row cites a non-US government or utility, check the
+  currency on a page that states it and write `C$`/`€`/`£`; then grep every `data/*.json` for the same figure (12-08 note).
+  Also, the politics lane re-checked `licensing` despite the recently-checked list again (the 11-22 failure): four of five
+  lanes cost ~590K tokens for zero records on a day the watcher and main-session searches were both empty.

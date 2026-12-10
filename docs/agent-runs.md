@@ -860,3 +860,22 @@ uat_paths mean 1.68.
 | vendors | 148K | 0 records | no |
 
 ~560K agent tokens for 1 news item and 1 correction.
+
+## 2026-12-10 daily refresh (even-day Thursday: news, deals, vendors, politics, applications)
+
+Deploy check exit 0 (live site matched 8919cd9). PR #46 (opened 12-09) carried today's work; not yet 3 days old, so no merge.
+The watcher's 6 candidates were all out of band or already handled; three main-session searches found no in-band event after
+12-07. Costs and ideas skipped (quiet day, per the 12-01 note). Applications ran because news shipped 12-09. Applications found
+the one real fix: the CSMC Arctic award is C$4.5M (NEI, read in the browser pane), fixed in segments, regions and news. The main
+session added NuScale's 12-10 rebuttal to the Romania row. Gates: verify_quotes MISMATCH 0 (1154 cache-verified), 158 tests OK,
+uat_paths mean 1.68.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 157K | 0 records | no |
+| deals | 147K | 0 records | no |
+| politics | 148K | 1 confirmation (re-check of a listed id) | no |
+| vendors | 135K | 0 records | no |
+| applications | 158K | 1 correction (CSMC currency); 1 out-of-band application dropped | yes |
+
+~745K agent tokens for 1 correction.
