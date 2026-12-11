@@ -376,3 +376,8 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   currency on a page that states it and write `C$`/`€`/`£`; then grep every `data/*.json` for the same figure (12-08 note).
   Also, the politics lane re-checked `licensing` despite the recently-checked list again (the 11-22 failure): four of five
   lanes cost ~590K tokens for zero records on a day the watcher and main-session searches were both empty.
+
+- **2026-12-11: naming the skipped ids inside the check step stopped the `licensing` re-check.** The politics prompt's check step
+  lists Part 57 by name, so the lane kept re-checking `licensing` (12-09, 12-10) despite the recently-checked list. Adding
+  "Do NOT check `licensing`, `diesel` or `liability`" to step (1) itself sent it to an unchecked row instead. Until
+  `refresh_init.py` does it, edit the check step of each prompt that names a listed row (the 11-22 note, now confirmed).

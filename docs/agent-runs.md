@@ -879,3 +879,19 @@ uat_paths mean 1.68.
 | applications | 158K | 1 correction (CSMC currency); 1 out-of-band application dropped | yes |
 
 ~745K agent tokens for 1 correction.
+
+## 2026-12-11 daily refresh (odd-day Friday: news and politics only)
+
+Deploy check exit 0 (live site matches 8919cd9). PR #46 is 2 days old, no merge. The watcher's 8 candidates were all
+handled or out of band (Romania/NuScale follow-ups, AP1000 Kozloduy and Saudi, Applied Atomics, Dutch fuel tests), and
+three main-session searches found nothing after 12-07, so per the 12-01 and 12-10 notes only news and politics ran.
+The politics prompt's check step now names `licensing`, `diesel` and `liability` as skipped, and for the first time in
+three runs the lane did not re-check `licensing`. Gates: verify_quotes MISMATCH 0 (1154 cache-verified), 158 tests OK.
+No shipped data changed; only the pass dir is committed.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 142K | 0 records | no |
+| politics | 159K | 1 confirmation (DOE four-criticality row, not a listed id) | marginal |
+
+~301K agent tokens for 1 confirmation (half the 12-10 cost).
