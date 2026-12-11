@@ -1,0 +1,59 @@
+{
+ "_meta": {
+  "captured": "2026-12-10",
+  "agent": "applications",
+  "scope": "Applications tab: segments, deployment sites, regions. Type G checks on likely-changed shipped segments; new Type S applications in uncovered or thin segments; Type E regions only if not shipped and with a price and load number.",
+  "angles_run": [
+   "Type G: NASA/DOE lunar fission surface power (Oct 2026 MOU fetched)",
+   "Type G: Penn State eVinci, UIUC Kronos NRC docket status",
+   "Type G: Steady Energy LDR-50 Helen pilot status",
+   "Type G: Last Energy PWR-20 DP World London Gateway status",
+   "Type G: CSMC Arctic microreactor funding (currency check, fetched)",
+   "Type G: Westinghouse eVinci / Astrobotic LunaGrid status",
+   "Type G: INL MARVEL criticality timing",
+   "Type S: hospitals and health systems (2 searches, nothing citable)",
+   "Type S: mines (2 searches; Seligdar Kyuchus found, fetched)",
+   "Type S: disaster recovery and emergency response (2 searches; DHS solicitation cancelled)",
+   "Type S: oil and gas field microreactors (1 search)",
+   "Type S: greenhouse and agriculture (1 search, nothing citable)",
+   "Type S: Alaska community microreactors (1 search, Eielson already shipped as intent-to-award)",
+   "Type E: remote regions (no new region with price and load number; the skip list covers the Arctic, Pacific and island jurisdictions searched)"
+  ],
+  "absences": [
+   "Hospitals and health systems: two searches returned no microreactor power agreement or plan with a stated size.",
+   "Disaster recovery: the DHS/FEMA mobile microreactor solicitation (70RSAT26R00000003, $722 million estimated) shows as cancelled on SamSearch; no FEMA microreactor award found. Army Janus awards are base-focused and already shipped.",
+   "Oil and gas: no 2026 nuclear power agreement with a stated MW figure found. Oklo-Diamondback is already a settled concept row; PROPWR and Coterra are gas-fired and out of scope.",
+   "Greenhouse and agriculture: one search, no microreactor project found.",
+   "Mines: no signed 2026 microreactor mine power agreement with a stated MW found. New Mining/Nuclea is already shipped as a non-binding data-center MOU.",
+   "Seligdar supply contract: a formal supply contract was planned before 30 September 2025; no source found confirming it was signed.",
+   "CSMC POLAR-1: a trade press item calls POLAR-1 'megawatt-scale' with no MW figure; the Arctic row's 'no reactor size is published' still holds.",
+   "Penn State eVinci and Last Energy London Gateway: no 2026 status change found in search; shipped rows left as is.",
+   "Lunar: the October 2026 NASA-DOE MOU (fetched, dated 2026-10-13) names a December 2028 SR-1 Freedom launch; the shipped row does not mention it. Not an error in the shipped text, so no check was filed."
+  ],
+  "review_notes": [
+   "Dropped seligdar-kyuchus-ritm-200n: 35 MW RITM-200N SMR, out of the 1-20 MW band, and the only source is a 2022 article."
+  ]
+ },
+ "checks": [
+  {
+   "id": "check-arctic-microreactor-canada-1",
+   "target": "arctic-microreactor-canada",
+   "file": "segments",
+   "claim": "FedDev Ontario awarded Canadian Strategic Missions Corporation $4.5 million to fund detailed design and a fuelled demonstration",
+   "verdict": "confirmed",
+   "evidence": "NEI Magazine (article dated 2026-07-28) reports that CSMC 'has been awarded investment of CAD4.5m ($3.2m) by the Federal Economic Development Agency' (FedDev Ontario). The award is in Canadian dollars. A SpaceQ article dated 2026-07-23 gives the same award as '$4.5 million' with no currency label.",
+   "correction": "FedDev Ontario awarded Canadian Strategic Missions Corporation CAD4.5m to fund detailed design and a fuelled demonstration",
+   "sources": [
+    {
+     "label": "NEI Magazine — Canadian microreactor targets Arctic (2026-07-28)",
+     "url": "https://www.neimagazine.com/news/canadian-microreactor-targets-arctic/",
+     "quote": "has been awarded investment of CAD4.5m ($3.2m) by the Federal Economic Development Agency",
+     "status": "fetched"
+    }
+   ],
+   "agent_verdict": "wrong",
+   "review": "Main session: NEI page read in the browser pane confirms CAD4.5m and the CAD40.5m package. Applied by hand as C$ (site convention) to segments arctic-microreactor-canada (what_it_says, timeline, NEI source added), regions.json and the 2026-07-23 news item; verdict set to confirmed so integrate does not splice a second copy."
+  }
+ ],
+ "applications": []
+}

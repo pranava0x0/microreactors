@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "captured": "2026-12-10",
+    "agent": "news",
+    "scope": "News tab, 1-20 MW microreactor market: events dated after 2026-12-07, then any gap in the prior 60 days (2026-10-11 to 2026-12-07). Candidates from skip/candidates.json checked first.",
+    "angles_run": [
+      "candidates.json triage (NuScale Romania x2, Westinghouse Saudi, Applied Atomics HQ, Dutch reactor fuel tests): all out of band or already settled in skip/web-leads.md, no records",
+      "reactor criticality and testing (Reactor Pilot Program, MARVEL, Radiant Kaleidos, eVinci, Last Energy PWR-5)",
+      "financing rounds and IPO events (microreactor rounds, Standard Nuclear, Kairos, Deep Fission)",
+      "fuel (HALEU, TRISO, SRS H Canyon, Natura, Centrus)",
+      "first-of-a-kind deployments and military (Army Janus, Crusoe-Aalo, Valar Utah)",
+      "regulatory (NRC Radiant R-50 Part 70, NRC construction permits)",
+      "gap sweep Oct 11 to Dec 7 against shipped ids (Oklo Zeno americium 12-07 out of band; NANO-IMPSA, Antares-BWXT, Kairos Samsung, Deep Fission power deal already shipped)"
+    ],
+    "absences": [
+      "No in-band (1-20 MW) microreactor event found dated after 2026-12-07. The search index returned almost nothing dated after 2026-12-08 for any company in the sweep list.",
+      "MARVEL (INL) dry criticality: Oct 2026 INL release says criticality anticipated in December 2026. No primary page reports a dated criticality action on or after 2026-12-07. Not filed.",
+      "Radiant Kaleidos criticality at DOME: no source found. Radiant's 12-07 fuel-loading halfway statement is already shipped. Not filed.",
+      "Radiant R-50 Part 70 (Oak Ridge fuel facility) NRC review: target date 2026-12-18 is a future target, not an event. No decision found. Not filed.",
+      "Last Energy PWR-5 (Texas A&M RELLIS) criticality: last report found is 2026-09-10 (KBTX), saying criticality was expected within months. Summer 2026 target slipped; no later primary source found. Not filed.",
+      "Terrestrial Energy TETRA criticality: none found. Q3 release dated 2026-11-10 mentions fuel and component supply for TETRA and TEFLA only; no criticality or site selection. Not filed as a record.",
+      "Deep Fission Kansas: KCUR/HPPR feature dated 2026-12-08 reports the prototype canister still sits in Parsons and that the July 4 criticality goal was missed. Already-known facts and a status feature, not a new dated event. Not filed.",
+      "Blykalla-Urenco SEALER enrichment contract (2026-11-12): 55 MWe reactor, out of band. Not filed.",
+      "Oklo-Zeno americium-241 supply (2026-12-07): isotope supply for space nuclear batteries, not a 1-20 MW reactor buyer event. Not filed.",
+      "Funding rounds: no microreactor financing round dated Oct 11 to Dec 10, 2026 found in search. Searches returned Dec 2025 rounds only.",
+      "ANS Nuclear Newswire and NRC press releases: not reachable as a feed or fetch target in this pass (see candidates.json blocked list). Coverage of these two sources is missing for this window."
+    ]
+  },
+  "items": []
+}

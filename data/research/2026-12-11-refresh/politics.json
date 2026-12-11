@@ -1,0 +1,56 @@
+{
+ "_meta": {
+  "captured": "2026-12-11",
+  "agent": "politics",
+  "scope": "Rules and deal design tab: policy checks (file policy) on shipped rules outside the licensing, diesel and liability groups, dockets naming microreactors or SMRs filed or decided in the last 90 days, and dated political or regulatory events after 2026-12-07.",
+  "angles_run": [
+    "NRC Part 53 effective date",
+    "FERC EL25-49 co-located load orders",
+    "FY2027 NDAA microreactor provisions",
+    "DOE Reactor Pilot Program criticality count by July 4 2026",
+    "Texas HB 14 / TANEO grant status",
+    "Congress microreactor bills, December 2026",
+    "utility IRP microreactor filings, late 2026",
+    "state microreactor laws signed, late 2026",
+    "SMR cost-recovery orders, 2026",
+    "NRC Commission votes, December 2026",
+    "FY2027 Energy and Water appropriations, advanced reactor funding",
+    "Army Janus program announcements, December 2026",
+    "microreactor RFPs in PSC dockets, Oct 2026",
+    "Dominion, Entergy, Duke SMR filings, Sept 2026",
+    "Texas PUCT SB 6 dockets and nuclear",
+    "NJ BPU advanced nuclear expression of interest docket",
+    "SMR state commission dockets, GA/UT/WY/MI",
+    "microreactor regulation news, week of Dec 11 2026"
+  ],
+  "absences": [
+    "Licensing, diesel and liability groups were not checked at group level (as instructed). Pathway-level checks in licensing were not written: Part 53 effective date (Federal Register: effective 2026-04-29) and the ADVANCE Act fee rule were not needed to correct any shipped text. Part 57 is still proposed (settled). Price-Anderson and 45Y/48E credits were not searched.",
+    "Pathways in skip/policy.json carry no ids; the check target is the pathway name, since the file has no id for it.",
+    "No Congress action on a microreactor bill dated after 2026-12-07 was found. Search returned December 2025 and 2026 introductions only (H.R. 6805 Dec 17 2025; NEIDA Apr 14 2026; ARC Act 2.0 Feb 10 2026; FORGE Act May 4 2026). Not filed as items.",
+    "FY2027 NDAA: House Armed Services passed H.R. 8800 on 2026-06-05 with the Harrigan amendment (transportable microreactor program for Indo-Pacific Command, 50 MW cap). Final status and conference text not found; a December 2 2026 CRS update refers to the House-passed version. Not filed (date before 2026-12-07; no later action found).",
+    "FY2027 Energy and Water (H.R. 9022): House committee approved 34-25 on 2026-05-20; no floor or enactment date found; no microreactor-specific line item found.",
+    "No NRC Commission vote on a microreactor found after 2026-12-07. Radiant R-50 Part 70 review target 2026-12-18 is a staff target, not an event.",
+    "No DoD or Army policy announcement dated after 2026-12-07 found for Janus. Most recent Janus items are late 2025 and the Army agreement (army.mil 294891) without a verified date.",
+    "Dockets: no new filing in the last 90 days (since 2026-09-12) naming microreactors or SMRs was verified in a fetched primary page. NJ BPU docket QO26100661 (draft advanced nuclear expression of interest, released 2026-11-09, comments closed 2026-12-04) was found, but the fetched BPU page and notice did not name SMRs, microreactors or a MW size, so it is not filed. Texas PUCT SB 6 dockets (58317, 58479-58482, order 59220 of 2026-07-24) name no nuclear. Kentucky PSC case 2025-00186 white paper is dated March 2026, outside the window. Virginia SCC Appalachian Power SMR cost-recovery filing (Joshua Falls) is already shipped.",
+    "Search index is thin after 2026-12-07 for policy events; the absence of items reflects the index as searched, not a confirmed empty calendar. Searches used: 18. Fetches used: 3."
+  ]
+ },
+ "checks": [
+  {
+   "id": "check-policy-doe-track-four-criticality-1",
+   "target": "The DOE track produced four critical reactors by July 4",
+   "file": "policy",
+   "claim": "The executive order's goal of three test reactors critical by July 4, 2026 was met and passed: Antares' Mark-0 (June 4, at INL), Valar Atomics' Ward 250 (June 18, Utah), Deployable Energy's 1 MWe Unity (June 30, at INL, under DOE's Nuclear Energy Launch Pad initiative) and Aalo Atomics' Aalo-X (July 4, at INL).",
+   "verdict": "confirmed",
+   "evidence": "DOE's 2026-07-06 release on Aalo-X states that Aalo-X is the fourth DOE-authorized advanced reactor to achieve the criticality milestone, so four reached criticality by the July 4 goal. The shipped four-reactor count and the three-reactor goal are both consistent with this release. Unity and Ward 250 dates differ across sources (DOE gives June 18 for Ward 250; ANS gives June 22); the shipped row uses DOE's date.",
+   "sources": [
+    {
+     "label": "U.S. Department of Energy — Department of Energy Celebrates Fourth Criticality Ahead of July 4th Goal (2026-07-06)",
+     "url": "https://www.energy.gov/articles/department-energy-celebrates-fourth-criticality-ahead-july-4th-goal",
+     "quote": "is the fourth DOE-authorized advanced reactor to achieve the criticality milestone",
+     "status": "fetched"
+    }
+   ]
+  }
+ ]
+}
