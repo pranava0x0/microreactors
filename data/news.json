@@ -1,19 +1,19 @@
 {
   "_meta": {
-    "captured": "2026-12-08",
+    "captured": "2026-12-12",
     "what_this_is": "Dated events in the microreactor market, newest first. Each row says which instrument the event rests on.",
-    "binding_note": "65 of 125 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 60 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
+    "binding_note": "65 of 127 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 62 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
     "window": "2026-01-05 to 2026-12-07",
     "refresh": "New items come from watching six trade and government news feeds and SEC filings. Each one is read against its source document before it goes up, because a headline alone cannot tell a selection from a signed contract."
   },
   "categories": [
     {
       "id": "regulatory",
-      "count": 26
+      "count": 27
     },
     {
       "id": "fuel",
-      "count": 24
+      "count": 25
     },
     {
       "id": "contract",
@@ -71,6 +71,33 @@
       ]
     },
     {
+      "id": "centrus-piketon-96-cascades-2033-2026-12-07",
+      "date": "2026-12-07",
+      "headline": "Centrus targets 96 Piketon enrichment cascades by 2033",
+      "companies": [
+        "Centrus"
+      ],
+      "category": "fuel",
+      "what_happened": "At its December 7 Investor Day at Piketon, Ohio, Centrus said it is targeting 96 new enrichment cascades there by 2033, which it says is 13 years ahead of prior estimates. It expects its construction contractor, Geiger Brothers, to begin modular construction at a new facility in Jackson, Ohio in the first quarter of 2027, toward commercial production in 2029.",
+      "why_it_matters": "A 1-20 MW reactor buyer depends on HALEU or LEU supply for fuel. This is a longer-run capacity plan, not delivered HALEU, and it does not give dates for fuel to reach reactor sites.",
+      "binding": false,
+      "binding_note": "A company deployment target announced at Investor Day, not a new contract, order or approved construction plan.",
+      "sources": [
+        {
+          "label": "World Nuclear News — Centrus accelerates enrichment expansion plans (8 December 2026)",
+          "url": "https://world-nuclear-news.org/articles/centrus-accelerates-enrichment-expansion-plans",
+          "quote": "Centrus says it is targeting an accelerated deployment of 96 new cascades at Piketon by 2033.",
+          "status": "fetched"
+        },
+        {
+          "label": "Construction Review Online — Centrus Accelerates $650 Million Uranium Enrichment Expansion in Ohio, Targets 96 Cascades by 2033",
+          "url": "https://constructionreviewonline.com/centrus-accelerates-650-million-uranium-enrichment-expansion-in-ohio-targets-96-cascades-by-2033/",
+          "quote": "targeting the deployment of up to 96 enrichment cascades by 2033, 13 years ahead of its previous conceptual timeline.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
       "id": "radiant-kaleidos-doe-startup-authorization-2026-12-04",
       "date": "2026-12-04",
       "headline": "DOE clears Radiant to start up Kaleidos at INL's DOME",
@@ -115,6 +142,34 @@
           "label": "Missouri S&T and NuScale Power, Business Wire release, syndicated on Finviz (2026-12-04)",
           "url": "https://finviz.com/news/430133/missouri-st-and-nuscale-power-to-collaborate-in-the-pursuit-of-advancing-nuclear-research-and-workforce-training",
           "quote": "a framework to assess the feasibility of a 2-megawatt-thermal demonstration microreactor and fuel-handling facility",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "deep-fission-nrc-settlement-2026-12-03",
+      "date": "2026-12-03",
+      "headline": "Deep Fission settles NRC lawsuit with a 60-day docketing commitment",
+      "companies": [
+        "Deep Fission",
+        "NRC"
+      ],
+      "category": "regulatory",
+      "what_happened": "Deep Fission announced a settlement agreement with the NRC on 2026-12-03, dismissing with prejudice its claims in State of Texas, et al. v. U.S. Nuclear Regulatory Commission. The NRC agreed to issue an individual commitment letter that provides for a docketing decision within 60 days of a complete license application, dedicated technical review staff and progress meetings at least quarterly, and to use applicable results from DOE's Reactor Pilot Program. The commitments depend on Deep Fission supplying its technical information on time.",
+      "why_it_matters": "A buyer of Deep Fission's borehole reactor gets a stated NRC review clock for a future license application. The clock starts only after a complete application, and the release says the NRC has agreed to issue the letter, not that it has been issued.",
+      "binding": false,
+      "binding_note": "The settlement ends a lawsuit; the NRC review commitments are in a letter the agency has agreed to issue, and no license application has been filed.",
+      "sources": [
+        {
+          "label": "Deep Fission — Deep Fission Settles NRC Lawsuit; Agency Commits to 60-Day Docketing Decision and Use of DOE Pilot Results (2026-12-03)",
+          "url": "https://finviz.com/news/430004/deep-fission-settles-nrc-lawsuit-agency-commits-to-60-day-docketing-decision-and-use-of-doe-pilot-results",
+          "quote": "the NRC commits to a docketing determination within 60 days of receiving a complete license application",
+          "status": "fetched"
+        },
+        {
+          "label": "Deep Fission — newsroom announcements listing (2026-12-03 post)",
+          "url": "https://deepfission.com/category/announcement/",
+          "quote": "Deep Fission Settles NRC Lawsuit; Agency Commits to 60-Day Docketing Decision and Use of DOE Pilot Results",
           "status": "fetched"
         }
       ]
@@ -2331,7 +2386,7 @@
         "Canadian Strategic Missions Corporation"
       ],
       "category": "financing",
-      "what_happened": "The Federal Economic Development Agency for Southern Ontario awarded Canadian Strategic Missions Corporation $4.5 million on July 23, 2026 to fund detailed design and a fuelled demonstration of its micro-nuclear reactor system for deployment in Canada's Arctic.",
+      "what_happened": "The Federal Economic Development Agency for Southern Ontario awarded Canadian Strategic Missions Corporation C$4.5 million on July 23, 2026 to fund detailed design and a fuelled demonstration of its micro-nuclear reactor system for deployment in Canada's Arctic.",
       "why_it_matters": "A second, separate Canadian federal funding stream — regional economic-development money, not defence procurement — now backs a microreactor developer directly, a route smaller vendors without a defence contract can pursue alongside DND's own program.",
       "binding": true,
       "sources": [

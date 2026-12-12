@@ -1,0 +1,64 @@
+{
+  "_meta": {
+    "captured": "2026-12-09",
+    "agent": "deals",
+    "scope": "Deals tab: Type G checks on shipped opportunities (rows not on recently-checked.md) and Type N new buyer deals dated after 2026-12-07 absent from skip/news.json",
+    "angles_run": [
+      "romania-nuscale correction (WNN 2026-12-09 fetched)",
+      "Last Energy UK / DP World London Gateway 2026 status",
+      "Equinix-Radiant 2026 status",
+      "ANPI Eielson / Oklo negotiation status",
+      "ANPI Buckley (Radiant) status",
+      "ANPI Malmstrom (Westinghouse eVinci) status",
+      "new microreactor PPAs dated after 2026-12-07",
+      "new microreactor MOUs and site deals dated after 2026-12-07"
+    ],
+    "absences": [
+      "Last Energy DP World London Gateway (uk-lastenergy): searched for a 2026 site application, licence or PPA; found only the September 2025 MoU and the June 2025 PDR. No 2026 status found, so no check written. The shipped row stays as is.",
+      "Equinix-Radiant (equinix-radiant): searched for a 2026 delivery, site or deposit update; every result dates from August 2025 or earlier. No check written.",
+      "ANPI Eielson / Oklo (eielson): no December 2026 negotiation or NOITA update found; latest items are a June 2026 Eielson newsletter (completion estimate 2030) and a March 2026 FAQ. No check written.",
+      "ANPI Buckley (anpi-buckley) and Malmstrom (anpi-malmstrom): no construction start, final award or new contract found after the April 2026 selections. Shipped rows consistent with what was found. No check written.",
+      "New deals after 2026-12-07: no signed PPA, MOU, LOI or site selection dated 2026-12-08 or later was found. The closest items are already shipped (NuScale-Missouri S&T MOU 2026-12-04; Deep Fission Kansas master PPA 2026-10-20; Last Energy Poland PPAs, March 2026). items is empty.",
+      "Not searched (on recently-checked.md or the main session's lanes): janus, doe-pilot, dome, nano-supermicro, oklo-switch, canada-src, ianc (no angle run), texas-backup (no angle run), jp-kr-moc (no angle run). Budget was not exhausted; these were left for the next run or out of lane."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-romania-nuscale-1",
+      "target": "romania-nuscale",
+      "file": "opportunities",
+      "claim": "NuScale",
+      "verdict": "wrong",
+      "evidence": "World Nuclear News, dated Wednesday 9 December 2026: Nuclearelectrica will restart its technology search and proceed with American technology without NuScale. NuScale failed to meet the agreed implementation conditions, asked for a six-month extension, and was refused.",
+      "correction": "None; search restarting",
+      "sources": [
+        {
+          "label": "World Nuclear News — Romania set to restart technology search for SMR project (2026-12-09)",
+          "url": "https://www.world-nuclear-news.org/articles/romania-set-to-restart-technology-search-for-smr-project",
+          "quote": "failed to meet the essential conditions agreed upon for the project's implementation",
+          "status": "fetched"
+        }
+      ],
+      "review": "Applied by hand 2026-12-09 across name, vendor, timeline, instrument, status, gaps and binding (now false: the conditional FID no longer holds for NuScale), all from the WNN page; the agent's terse correction text was not spliced."
+    },
+    {
+      "id": "check-romania-nuscale-2",
+      "target": "romania-nuscale",
+      "file": "opportunities",
+      "claim": "FID approved",
+      "verdict": "outdated",
+      "evidence": "World Nuclear News, 9 December 2026: the Doicesti project is restarting its technology search after NuScale was dropped. The February 2026 FID is no longer the current status, and the binding flag on the shipped row rested on the NuScale relationship.",
+      "correction": "Restarting; NuScale dropped",
+      "sources": [
+        {
+          "label": "World Nuclear News — Romania set to restart technology search for SMR project (2026-12-09)",
+          "url": "https://www.world-nuclear-news.org/articles/romania-set-to-restart-technology-search-for-smr-project",
+          "quote": "failed to meet the essential conditions agreed upon for the project's implementation",
+          "status": "fetched"
+        }
+      ],
+      "review": "Applied by hand 2026-12-09 across name, vendor, timeline, instrument, status, gaps and binding (now false: the conditional FID no longer holds for NuScale), all from the WNN page; the agent's terse correction text was not spliced."
+    }
+  ],
+  "items": []
+}
