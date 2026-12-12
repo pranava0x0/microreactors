@@ -895,3 +895,19 @@ No shipped data changed; only the pass dir is committed.
 | politics | 159K | 1 confirmation (DOE four-criticality row, not a listed id) | marginal |
 
 ~301K agent tokens for 1 confirmation (half the 12-10 cost).
+
+## 2026-12-12 daily refresh (even-day Saturday: news and politics only)
+
+Deploy check exit 0 (live site matches 8919cd9). The watcher's 9 candidates were all handled or out of band and three
+main-session searches (one extended) found nothing after 12-07, so per the 11-14, 12-01 and 12-06 notes only news and
+politics ran (no news had shipped since the 12-10 applications run). News filed Deep Fission's 12-03 NRC settlement
+(gap-fill, verified against the Business Wire text). Politics filed nothing, but its absences named an NCUC order on
+Duke's resource plan that left a shipped docket row stale; corrected by hand from Duke's own statement. Gates:
+verify_quotes MISMATCH 0 (1157 cache-verified), 158 tests OK, uat_paths mean 1.68.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 148K | 1 news item (Deep Fission NRC settlement) | yes |
+| politics | 149K | 0 records; absence -> 1 docket correction | yes, via absences |
+
+~297K agent tokens for 1 news item and 1 correction.

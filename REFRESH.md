@@ -381,3 +381,10 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   lists Part 57 by name, so the lane kept re-checking `licensing` (12-09, 12-10) despite the recently-checked list. Adding
   "Do NOT check `licensing`, `diesel` or `liability`" to step (1) itself sent it to an unchecked row instead. Until
   `refresh_init.py` does it, edit the check step of each prompt that names a listed row (the 11-22 note, now confirmed).
+
+- **2026-12-12: a docket row's `status` only moves when someone looks for the commission's decision.** Duke's Carolinas
+  Resource Plan row said `filed` almost four weeks after the NCUC's 2026-11-16 order; no gate can see that, because
+  nothing about the row's sources changed. The politics lane filed no records but mentioned the order in its summary and absences, and
+  Duke's own statement (curl-readable on Finviz) settled it. Read absences for decisions on shipped dockets, and drop any
+  figure an agent cites ("$440M") that the primary page does not carry.
+
