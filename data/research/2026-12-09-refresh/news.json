@@ -1,0 +1,54 @@
+{
+ "_meta": {
+  "captured": "2026-12-09",
+  "agent": "news",
+  "scope": "News tab, 1-20 MW microreactor market. Event dates after 2026-12-07 first, then any gap in the prior 60 days. Starts from skip/candidates.json (all four candidates ruled out of lane: Romania NuScale is deals-lane, Westinghouse Saudi and Applied Atomics HQ and the Dutch-reactor fuel test are out of band). Checked against skip/news.json (125 shipped items) and skip/recently-checked.md.",
+  "angles_run": [
+   "candidates triage (skip/candidates.json)",
+   "reactor criticality and testing (MARVEL, Kaleidos DOME, DOE Reactor Pilot Program)",
+   "fuel: HALEU and TRISO supply (Centrus, Standard Nuclear)",
+   "financing and SPAC/IPO events (Deep Fission, Hadron, Standard Nuclear)",
+   "company sweep: Oklo, Last Energy, Aalo, Valar, Natura, Terrestrial, NANO, Deep Fission, Westinghouse eVinci, Kairos",
+   "WNN and ANS headline lists for 2026-12-01 to 2026-12-09"
+  ],
+  "absences": [
+   "No in-window (after 2026-12-07) microreactor event found beyond the Centrus item. Searches on Oklo, Last Energy, Aalo, Valar, Natura, Terrestrial, NANO Nuclear, Deep Fission, Westinghouse eVinci and Kairos returned no December 2026 coverage.",
+   "MARVEL (INL) initial criticality: the INL release of 2026-10-06 says criticality is anticipated in December. No primary page reports it happening; not filed.",
+   "Radiant Kaleidos DOME fuel loading and criticality after 2026-12-07: no primary or trade page found. Shipped fuel-loading item (2026-12-07) is the latest; the search index did not return anything newer.",
+   "Radiant R-50 NRC review target 2026-12-18: a future target, not an event; no primary page found. Not filed.",
+   "Hadron Energy SPAC close (GigCapital7): completion is reported by ANS (2026-07-09) but no closing date is stated; out of the 60-day window, so not filed. See the main-session lead in the final message.",
+   "ZiaCore (LANL) zero-power criticality: LANL release 2026-07-30, fetched and confirmed; out of the 60-day window and not filed. See the main-session lead.",
+   "NRC press releases, Radiant newsroom, Oklo IR and ANS RSS are blocked to non-browser fetches (per skip/candidates.json); primary company pages not reached.",
+   "ANS microreactor tag lists a 2026-12-09 item (NEA fuel melting qualification testing), not fetched; not obviously a 1-20 MW buyer event."
+  ]
+ },
+ "items": [
+  {
+   "id": "centrus-piketon-96-cascades-2033-2026-12-07",
+   "date": "2026-12-07",
+   "headline": "Centrus targets 96 Piketon enrichment cascades by 2033",
+   "companies": [
+    "Centrus"
+   ],
+   "category": "fuel",
+   "what_happened": "At its December 7 Investor Day at Piketon, Ohio, Centrus said it is targeting 96 new enrichment cascades there by 2033, which it says is 13 years ahead of prior estimates. It expects its construction contractor, Geiger Brothers, to begin modular construction at a new facility in Jackson, Ohio in the first quarter of 2027, toward commercial production in 2029.",
+   "why_it_matters": "A 1-20 MW reactor buyer depends on HALEU or LEU supply for fuel. This is a longer-run capacity plan, not delivered HALEU, and it does not give dates for fuel to reach reactor sites.",
+   "binding": false,
+   "binding_note": "A company deployment target announced at Investor Day, not a new contract, order or approved construction plan.",
+   "sources": [
+    {
+     "label": "World Nuclear News — Centrus accelerates enrichment expansion plans (8 December 2026)",
+     "url": "https://world-nuclear-news.org/articles/centrus-accelerates-enrichment-expansion-plans",
+     "quote": "Centrus says it is targeting an accelerated deployment of 96 new cascades at Piketon by 2033.",
+     "status": "fetched"
+    },
+    {
+     "label": "Construction Review Online — Centrus Accelerates $650 Million Uranium Enrichment Expansion in Ohio, Targets 96 Cascades by 2033",
+     "url": "https://constructionreviewonline.com/centrus-accelerates-650-million-uranium-enrichment-expansion-in-ohio-targets-96-cascades-by-2033/",
+     "quote": "targeting the deployment of up to 96 enrichment cascades by 2033, 13 years ahead of its previous conceptual timeline.",
+     "status": "fetched"
+    }
+   ]
+  }
+ ]
+}

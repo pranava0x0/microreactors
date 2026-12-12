@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "captured": "2026-12-10",
+    "agent": "politics",
+    "scope": "Rules and deal design tab: policy and regulation checks on shipped policy.json rows, new state and utility dockets in the last 90 days, dated political or regulatory events after 2026-12-07. Shipped skip lists read: policy.json, dockets.json, news.json, recently-checked.md, web-leads.md.",
+    "angles_run": [
+      "NRC Part 57 final-rule status (check on licensing pathway)",
+      "NRC Part 53 / Part 57 related final rule (DOE/DoD prior-authorization rule, Oct 2026)",
+      "State and utility PUC dockets naming SMRs or microreactors, Sep-Dec 2026",
+      "Virginia SCC SMR cost recovery (Appalachian Power, Dominion)",
+      "Duke Energy and Georgia Power SMR filings",
+      "State laws 2026: Pennsylvania HB 2017 (Act 37), New Jersey A4881/S4296, Illinois, Alaska SB 177",
+      "FY2027 NDAA microreactor provisions (HASC/House-passed bill)",
+      "FY2027 Energy and Water appropriations (advanced reactor demonstration funds)",
+      "NRC commission votes or approvals, Dec 2026",
+      "Louisiana PSC nuclear tariff (commissioner proposal, Aug 2026)",
+      "Indiana IURC SEA 424 SMR cost-recovery orders",
+      "Army Janus program and DoD policy, Dec 2026",
+      "General microreactor policy news, Dec 2026"
+    ],
+    "absences": [
+      "Part 57 final rule: the shipped licensing row says proposed and the task brief gives a final due date of 2026-11-23. The NRC rulemaking page (last updated 2026-09-14 per the fetch) gives no final-rule date and no Federal Register final notice was found. No final Part 57 rule was found, so the due date could not be confirmed as missed or met.",
+      "Part 57 MWe scope: the shipped row says 100 MWe or less. The NRC rulemaking page fetched does not state an MWe limit; the 100 MWe figure rests on the ANS April 2026 article already cited in the row. Not re-checked.",
+      "FY2027 NDAA microreactor language: the House-passed H.R. 8800 (passed July 22, 2026 per CRS dated 2026-12-02) carries a Harrigan amendment for a transportable microreactor in the Indo-Pacific Command area (50 MW or less), adopted in HASC markup in June. That is before the 90-day and after-12-07 windows. Senate text (S. 4784) and any conference outcome were not verified; no December 2026 NDAA action was found.",
+      "FY2027 Energy and Water appropriations: House and Senate bills exist (H.R. 9022; Senate summary draft). Senate summary says it repurposes $1 billion of IIJA funds for SMRs, advanced reactors and enrichment. No dated December 2026 committee or floor action was found. Dates in sources conflict (House committee approval given as April 22 by CRS and May 20 by committee release).",
+      "NRC commission votes: no December 2026 commission vote or scheduled meeting was found. The two 2026 approvals found (TerraPower Kemmerer construction permit, March 2026; TVA Clinch River construction permit) are already shipped or pre-window.",
+      "Louisiana PSC nuclear tariff (20-cent monthly fee on Entergy Louisiana, Cleco and SWEPCO bills to fund SMR and microreactor studies): proposed by Commissioner Skrmetta around 2026-08-12; vote postponed; scheduled for the Sept. 16, 2026 meeting. Outcome not found. Fetch of the Louisiana Illuminator article returned HTTP 403; the same story was read through search snippets only. Outside the 90-day window unless a September decision is confirmed; not filed.",
+      "Pennsylvania HB 2017 (Act 37 of 2026, SMR and micro-reactor definitions and fee change) and New Jersey A4881 / S4296 (Power NJ Act, signed 2026-07-13, BPU must issue an expression-of-interest request within 180 days, at least 1,100 MW target): both enacted before the 90-day window. Not filed as dockets. NJ is already on the dockets list (S4849, A5727, S4878).",
+      "Virginia SCC: Appalachian Power said it expected to request SMR site-cost recovery in mid-2026 (Nov. 2025 order approved site spending). No 2026 request or decision was found in search results. Dominion and Appalachian Power 2026 items are already shipped.",
+      "Duke Energy: the Belews Creek early site permit application (NRC, filed late Dec 2025, docketed early 2026) is federal, not a state docket, and is pre-window. No Georgia Power SMR filing was found.",
+      "Indiana IURC: SEA 424 authorizes SMR development-cost recovery petitions. No SMR-specific IURC order was found in the 2026 order list; NIPSCO and Duke Indiana dockets returned were not SMR-related.",
+      "Army Janus: the Janus award (five vendors, five installations, up to $2.2B) is dated 2026-08-26 and is already in the shipped record. No December 2026 DoD memo was found.",
+      "Radiant R-50 Part 70 review: NRC expects to complete review by 2026-12-18 (future target, not an event). Not filed.",
+      "Politics search coverage: the search index returned mostly 2025 and mid-2026 material for every December 2026 query. No dated political or regulatory event after 2026-12-07 could be verified from a fetched page in this lane, so the items list is empty.",
+      "Budget: 17 web searches and 7 fetches used of about 25 and 20. Two fetches failed or were summaries only (Louisiana Illuminator returned 403)."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-licensing-1",
+      "target": "licensing",
+      "file": "policy",
+      "claim": "NRC's proposed microreactor framework (May 2026, for reactors of 100 MWe or less) would approve fleets of identical units, allow limited construction ahead of full permitting, and streamline environmental review;",
+      "verdict": "confirmed",
+      "evidence": "NRC rulemaking page for proposed 10 CFR Part 57 (page last reviewed/updated 2026-09-14) still describes Part 57 as a proposed rule, cites 91 FR 23628 and Regulations.gov docket NRC-2025-0379, and gives no final-rule date. Status is proposed, consistent with the shipped text. The page states no MWe limit; the shipped 100 MWe figure is not contradicted but is not confirmed by this page.",
+      "sources": [
+        {
+          "label": "NRC — Proposed 10 CFR Part 57 licensing requirements for microreactors (rulemaking page)",
+          "url": "https://www.nrc.gov/reactors/new-reactors/advanced/modernizing/rulemaking/proposed-part57",
+          "quote": "Proposed Title 10 of the Code of Federal Regulations (10 CFR) Part 57 would establish a risk-informed and performance-based regulatory framework.",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "dockets": [],
+  "items": []
+}

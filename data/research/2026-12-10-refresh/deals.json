@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "captured": "2026-12-10",
+    "agent": "deals",
+    "scope": "Deals tab: Type G checks on shipped opportunities (ANPI, Janus-adjacent, Last Energy, Eielson) and Type N items for buyer deals dated after 2026-12-07 absent from skip/news.json. Excludes recently-checked ids (janus, doe-pilot, dome, canada-src, oklo-switch, nano-supermicro) and settled readings.",
+    "angles_run": [
+      "ANPI JBSA (Antares) status",
+      "ANPI Buckley (Radiant) status",
+      "ANPI Malmstrom (Westinghouse eVinci) status",
+      "Eielson (Oklo NOITA, NRC licensing, schedule)",
+      "Last Energy Llynfi site licence status",
+      "Last Energy London Gateway / DP World 2030 start-up claim",
+      "Microreactor PPA, MOU and data-center deals dated Dec 2026",
+      "Oklo Dec 2026 announcements (only Zeno americium isotope supply, dated 2026-12-07, out of band)",
+      "Radiant Kaleidos customer/order news Dec 2026",
+      "Valar, Aalo, Deployable, Antares customer news Dec 2026",
+      "NANO KRONOS agreements Dec 2026",
+      "Westinghouse eVinci agreements Dec 2026",
+      "Deep Fission and Last Energy deals Dec 2026"
+    ],
+    "absences": [
+      "No executed or announced in-band (1-20 MW) buyer deal dated after 2026-12-07 found in any angle searched; search index returned nothing dated 2026-12-08 to 2026-12-10 for the named vendors.",
+      "Oklo-Zeno americium-241 supply agreements (dated 2026-12-07 on Finviz) are isotope supply for NASA lunar batteries, not a reactor buyer, and are on the shipped-date boundary; not filed.",
+      "Eielson: the June 2026 DAF newsletter gives an estimated completion date of 2030 and the March 2026 fact sheet gives different NRC dates; the shipped row carries no date, so no check was written. A search summary said the Oklo award was rescinded and reissued; not verified in a fetched page.",
+      "ANPI JBSA, Buckley and Malmstrom: searches found no signed contract or unit order beyond the April 2026 selections; shipped text matches. No check written.",
+      "Last Energy London Gateway: the 2030 start-up target is confirmed by the company release of 2025-09-15 (fetched); the gov.uk page cited on the shipped row does not contain 2030 or Thames Freeport, but the row's claim is supported by the company release, so no check was written.",
+      "Last Energy Llynfi: ONR says a site licence decision by December 2027 is an aspiration; no licence decision found."
+    ]
+  },
+  "checks": [],
+  "items": []
+}
