@@ -1,0 +1,59 @@
+{
+  "_meta": {
+    "captured": "2026-12-13",
+    "agent": "politics",
+    "scope": "Rules and deal design tab, politics and regulation. Type G check on shipped policy.json interconnection pathway; no Type F dockets and no Type N items verified in the 2026-12-07 to 2026-12-13 window.",
+    "angles_run": [
+      "NRC Part 57 final rule status (licensing: excluded, read only)",
+      "FERC EL25-49 co-located load orders 2026",
+      "FY2027 NDAA microreactor provisions (House H.R. 8800, Senate S. 4784)",
+      "State microreactor bills signed, Dec 2026",
+      "FY2027 Energy and Water appropriations, DOE nuclear",
+      "NRC commission votes, Dec 2026",
+      "CNSC microreactor licence decisions, Dec 2026",
+      "Utility commission SMR filings and orders (Ameren, Georgia Power, Duke, Alaska RCA, Virginia SCC)",
+      "Army Janus program policy, Dec 2026",
+      "DOE Reactor Pilot Program status, Dec 2026",
+      "Microreactor policy news dated Dec 11-16, 2026",
+      "State microreactor siting laws and moratoria, late 2026"
+    ],
+    "absences": [
+      "No in-band (after 2026-12-07) policy event found in the search index for NRC votes, DOE/DoD policy, Congress or state laws. The index returned almost nothing dated after about 2026-12-10, so items are empty rather than padded.",
+      "FY2027 NDAA: House passed H.R. 8800 on 2026-07-22 (CRS update 2026-12-02); Senate S. 4784 reported from SASC in June with no floor passage found. The Harrigan Indo-Pacific transportable microreactor amendment was verified only at HASC markup (June 2026); its survival into the House-passed text was not confirmed.",
+      "FY2027 Energy and Water appropriations: House committee approved 2026-05-20; Senate and final enactment not found. No in-band action.",
+      "NRC Part 57 final rule: not found final as of the latest source (ANS, 2026-10); status belongs to the excluded licensing group.",
+      "DOE Reactor Pilot Program: latest source dated 2026-07-02; no December 2026 update found.",
+      "CNSC: a 2026-12-09 CANDU MONARK milestone was found, but MONARK is a large CANDU-class design, not a 1-20 MW buyer path, so not filed.",
+      "Dockets: no Type F filing with a date inside 2026-09-14 to 2026-12-13 that is not already in skip/dockets.json was verified. Louisiana nuclear tariff (Aug 2026) and Georgia Power Sept 10 site-study filing fall outside the window or do not name microreactors. Virginia SCC Appalachian Power cost-recovery request was anticipated mid-2026 but not found filed.",
+      "Policy pathways in skip/policy.json carry no id field; the check target uses the group id interconnection.",
+      "Requested topics not present in skip/policy.json as pathways (Price-Anderson, 45Y/48E credits, ADVANCE Act fee table, state siting moratoria) were not checked; no shipped claim to verify.",
+      "The shipped FERC EL25-49 pathway status reads proposed; the June 18, 2026 order is a rehearing and compliance order in a show-cause proceeding, so the status label was left as-is and flagged to the main session rather than corrected here.",
+      "WebFetch could not read the FERC order PDF (binary returned). The text was extracted locally with PyMuPDF from the saved copy; the quote was taken from that extraction.",
+      "WebFetch summaries of the CRS (2026-12-02) and Army (2026-08-26) pages are summaries, not raw bytes; their quotes were not used as sources."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-interconnection-1",
+      "target": "interconnection",
+      "file": "policy",
+      "claim": "on June 18, 2026 (EL25-49-002) it ruled on rehearing, set aside parts of that order, and directed further PJM compliance on the behind-the-meter rules.",
+      "verdict": "confirmed",
+      "evidence": "FERC order 195 FERC para 61,209, issued June 18, 2026, Docket EL25-49-002: the Commission states it set aside, in part, the December 2025 order and directs PJM to revise its Tariff to extend the three new transmission services to Eligible Customers taking service on behalf of load with behind-the-meter generation (BTMG).",
+      "sources": [
+        {
+          "label": "FERC — Order on rehearing, clarification, compliance and paper hearing, Docket EL25-49-002 (issued June 18, 2026)",
+          "url": "https://www.ferc.gov/sites/default/files/2026-06/EL25-49-002_0.pdf",
+          "quote": "We also set aside, in part, the December Order",
+          "status": "fetched"
+        },
+        {
+          "label": "Troutman Energy Report — FERC addresses arguments on rehearing and requires additional PJM tariff revisions to accommodate co-located load (June 2026)",
+          "url": "https://www.troutmanenergyreport.com/2026/06/ferc-addresses-arguments-on-rehearing-and-requires-additional-pjm-tariff-revisions-to-accommodate-co-located-load/",
+          "quote": "FERC set aside the December Order in part",
+          "status": "snippet-only"
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "captured": "2026-12-12",
+    "captured": "2026-12-13",
     "what_this_is": "Dated events in the microreactor market, newest first. Each row says which instrument the event rests on.",
-    "binding_note": "65 of 127 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 62 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
-    "window": "2026-01-05 to 2026-12-07",
+    "binding_note": "65 of 128 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 63 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
+    "window": "2026-01-05 to 2026-12-09",
     "refresh": "New items come from watching six trade and government news feeds and SEC filings. Each one is read against its source document before it goes up, because a headline alone cannot tell a selection from a signed contract."
   },
   "categories": [
@@ -21,7 +21,7 @@
     },
     {
       "id": "award",
-      "count": 14
+      "count": 15
     },
     {
       "id": "financing",
@@ -49,6 +49,36 @@
     }
   ],
   "items": [
+    {
+      "id": "texas-tandf-first-round-grants-2026-12-09",
+      "date": "2026-12-09",
+      "headline": "Texas names 14 first-round nuclear grant recipients, about $345 million total",
+      "companies": [
+        "Aalo Atomics",
+        "Antares Nuclear",
+        "Deployable Energy",
+        "Last Energy"
+      ],
+      "category": "award",
+      "what_happened": "The Texas Advanced Nuclear Energy Office announced 14 first-round grants from the Texas Advanced Nuclear Development Fund, about $345 million combined. Four microreactor-class projects each have an award of up to $7,873,700: Aalo's Gigawatt Factory in Georgetown, Antares' microreactor deployment at Joint Base San Antonio, Deployable Energy's 1 MWe Unity Nuclear Battery fleet at the Port of Corpus Christi, and Last Energy's pre-construction work for its first PWR-20 at the Caldwell Advanced Nuclear Energy Center. The state document describes the JBSA project as an up to 3 MWe DOE-authorized plant that can expand to about 10 MWe, with Unit 1 targeted for commissioning in 2028/29.",
+      "why_it_matters": "For a 1-20 MW buyer, these are reimbursement ceilings for site work, factory build-out and licensing, not payments for reactors. Several named projects still need NRC or DOE steps before any unit is built.",
+      "binding": false,
+      "binding_note": "Announced 'up to' reimbursement awards with benchmarks and milestones still to be met under House Bill 14. No executed grant agreement is shown in the sources, so not treated as binding.",
+      "sources": [
+        {
+          "label": "Texas Advanced Nuclear Energy Office, Governor's office — TANDF award announcements (PDF, 2026-12-09)",
+          "url": "https://content.govdelivery.com/attachments/TXGOV/2026/12/09/file_attachments/3890118/TANDF%20Annoucements.pdf",
+          "quote": "Unit 1 is targeted for commissioning in 2028/29",
+          "status": "fetched"
+        },
+        {
+          "label": "ANS Nuclear Newswire — Texas awards $345M in nuclear project grants (2026-12-10)",
+          "url": "https://www.ans.org/news/2026-12-10/article-8654/texas-awards-345m-in-nuclear-project-grants/",
+          "quote": "Up to $7,873,700 will go to Aalo Atomics for a modular reactor manufacturing factory in Williamson Co.",
+          "status": "fetched"
+        }
+      ]
+    },
     {
       "id": "radiant-kaleidos-fuel-loading-halfway-2026-12-07",
       "date": "2026-12-07",

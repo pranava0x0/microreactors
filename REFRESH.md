@@ -388,3 +388,11 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   Duke's own statement (curl-readable on Finviz) settled it. Read absences for decisions on shipped dockets, and drop any
   figure an agent cites ("$440M") that the primary page does not carry.
 
+
+- **2026-12-13: a state program's award round lands in the trade press, not the RSS watcher, and the governor's own URL can 404.**
+  The Texas TANDF first-round awards (12-09, four microreactor-class grants) were missed by the 12-10..12-12 runs and by the
+  watcher; one standard search ("microreactor news December 2026") surfaced the ANS headline. The search-indexed
+  gov.texas.gov release URL returns a real 404 page to curl and Playwright; the news agent found TANEO's award PDF on
+  `content.govdelivery.com/attachments/TXGOV/...`, which caches cleanly. For a state award, try the govdelivery attachment.
+  When a program a policy row describes makes its first awards, update that row in the same run. Deals and vendors spent
+  ~280K tokens for 0 records on a day whose only event was handed to news.

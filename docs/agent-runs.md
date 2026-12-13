@@ -911,3 +911,22 @@ verify_quotes MISMATCH 0 (1157 cache-verified), 158 tests OK, uat_paths mean 1.6
 | politics | 149K | 0 records; absence -> 1 docket correction | yes, via absences |
 
 ~297K agent tokens for 1 news item and 1 correction.
+
+## 2026-12-13 daily refresh (odd-day Sunday: news, deals, vendors, politics)
+
+Deploy check exit 0 (live site matches e005b9d). No refresh PR was open (#46 merged 12-12), so this run opened
+`refresh/2026-12-13`. The watcher's 9 candidates were all handled or out of band, but a main-session search of the ANS
+feed found the 12-09 Texas TANDF first-round grants (14 projects, ~$345M; four microreactor-class awards of up to
+$7,873,700 each). The news lane filed it and found TANEO's own award PDF on govdelivery (the governor's release URL
+404s to curl and Playwright); the main session dropped Terrestrial (no power rating, IMSR out of band) and added the
+PDF's JBSA plan (up to 3 MWe, expandable to ~10 MWe, Unit 1 in 2028/29). The Texas HB 14 policy row got a hand-added
+sentence on the first awards, cited to ANS. Gates: verify_quotes MISMATCH 0 (1160 cache-verified), 158 tests OK.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 149K | 1 news item (Texas TANDF awards) | yes |
+| deals | 137K | 0 records | no |
+| vendors | 142K | 0 records | no |
+| politics | 159K | 1 confirmation (PJM EL25-49 rehearing) | marginal |
+
+~587K agent tokens for 1 news item and 1 policy update.
