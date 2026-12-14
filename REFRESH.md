@@ -396,3 +396,10 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   `content.govdelivery.com/attachments/TXGOV/...`, which caches cleanly. For a state award, try the govdelivery attachment.
   When a program a policy row describes makes its first awards, update that row in the same run. Deals and vendors spent
   ~280K tokens for 0 records on a day whose only event was handed to news.
+
+- **2026-12-14: an in-band event can sit unshipped for two weeks behind a quiet watcher, and an absence's date needs its own check.**
+  The news lane found the 12-01 Natura-BWXT HALEU fuel contract (PR Newswire via Yahoo), missed by every run since; the RSS
+  watcher does not carry PR Newswire. The politics lane's absences said Radiant withdrew its Natrona County factory "in November
+  2026"; one search showed it was October 2025. Before treating an absence as a missed event, confirm its year. Also, the news
+  lane wrote that a Hadron "unit is expected to arrive" in January 2027; the release says a one-third-scale non-nuclear
+  demonstrator. Read "unit" and "reactor" in agent prose against the page.

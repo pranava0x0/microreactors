@@ -930,3 +930,22 @@ sentence on the first awards, cited to ANS. Gates: verify_quotes MISMATCH 0 (116
 | politics | 159K | 1 confirmation (PJM EL25-49 rehearing) | marginal |
 
 ~587K agent tokens for 1 news item and 1 policy update.
+
+## 2026-12-14 daily refresh (even-day Monday: news, politics, applications)
+
+Deploy check exit 0 (live site matches e005b9d). Committed onto the rolling `refresh/2026-12-13` branch (PR #47, 1 day
+old, no merge). The watcher's 7 candidates were all handled or out of band, and five main-session searches found no
+in-band event after 12-09, so per the 12-01 and 12-13 notes deals, vendors, costs and ideas were skipped; applications
+ran because news (TANDF) had shipped since its last run. The news lane found two items the earlier runs missed: the
+12-01 Natura-BWXT HALEU fuel contract and Hadron's 12-10 North Charleston HQ incentives. The main session rewrote the
+Hadron prose (the January 2027 unit is a one-third-scale non-nuclear demonstrator, not a reactor) and swapped a dead
+investing.com source for the PR Newswire original. Gates: verify_quotes MISMATCH 0 (1164 cache-verified), 158 tests OK,
+phone mean 1.70.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 169K | 2 news items (Natura-BWXT fuel, Hadron HQ) | yes |
+| politics | 144K | 0 records | no |
+| applications | 160K | 0 records (3 rows re-read, all consistent) | no |
+
+~473K agent tokens for 2 news items.

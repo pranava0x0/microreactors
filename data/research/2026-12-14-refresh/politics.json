@@ -1,0 +1,44 @@
+{
+  "_meta": {
+    "captured": "2026-12-14",
+    "agent": "politics",
+    "scope": "Rules and deal design tab: politics and regulation. Type G checks on policy.json (non-recently-checked groups only), Type F dockets not in skip/dockets.json (last 90 days), Type N items dated after 2026-12-09 (policy or regulatory).",
+    "angles_run": [
+      "PUC / IRP / RFP filings naming SMRs or microreactors, Oct-Dec 2026",
+      "state legislation signed 2026 (microreactor / SMR)",
+      "NRC Commission votes and Part 57 final status",
+      "NRC news releases Dec 2026",
+      "Army Janus / DOE microreactor policy Dec 2026",
+      "FY2027 Energy and Water appropriations (Office of Nuclear Energy, ARDP)",
+      "FY2027 NDAA microreactor provisions",
+      "utility IRPs with SMR content (Ameren, TVA, Duke, Grant County PUD)",
+      "Alaska RCA microreactor dockets",
+      "Indiana SMR RFP and IURC petitions (AEP/I&M, Sullivan County)",
+      "Wyoming PSC microreactor dockets",
+      "Congressional bills on microreactors, Dec 2026",
+      "CNSC SMR licence decisions, Dec 2026",
+      "NCSL state nuclear legislation tracker (2026 editions)",
+      "Pennsylvania HB 2017 / Act 37 (signed July 2026, outside window)"
+    ],
+    "absences": [
+      "Type G checks: zero written. The named targets (NRC Part 57, Part 53, ADVANCE Act fees, DOE pilot, EO deadlines, Price-Anderson, 45Y/48E, state siting laws and moratoria) are not pathways in skip/policy.json, or sit in the licensing group, which this run excludes. The only remaining group, batteries, has no time-sensitive regulatory claim to check.",
+      "NRC Part 57 final rule: no fetched or search-visible evidence of finalization as of 2026-12-14. Proposed rule published 2026-05-01; comments closed 2026-06-15. The NRC Federal Register and rulemaking page were not fetchable (nrc.gov returned 403 on a news release fetch).",
+      "NRC Commission votes in December 2026 on microreactor items: none found.",
+      "NRC news release 26-083 (Long Mott construction permit): date not confirmed; fetch returned 403. It is a four-reactor HTGR, not a 1-20 MW buyer path, so not filed.",
+      "Indiana I&M Rockport CPCN (IURC order dated December 2026): the PDF returned binary through WebFetch and could not be read. Whether it names SMRs is unverified; the filing is described in press as a 1,520 MW gas facility, so not filed as a microreactor docket.",
+      "FY2027 appropriations: the House and Senate bills differ on the nuclear demonstration funding amount (House: repurposed funds, no figure found; Senate: $1 billion IIJA repurposing per committee summary; a Democratic summary states $2.7 billion). Conflicting figures and no enacted number, so not filed as an item.",
+      "FY2027 NDAA: House Armed Services Committee passed a Harrigan amendment in June 2026 for a transportable microreactor program in INDOPACOM (50 MWe or less). Floor, Senate and conference status not found, and it predates the window. Not filed.",
+      "Alaska: no 2026 RCA microreactor docket found; the only RCA items were unrelated tariff and PCE dockets.",
+      "Wyoming PSC: no microreactor docket found in 2026. Radiant withdrew its Natrona County manufacturing facility in November 2026 (before the window; not filed).",
+      "Pennsylvania HB 2017 (Act 37 of 2026): signed July 2026, effective 2026-09-18 per one summary. Outside the 90-day docket window and before the item window, so not filed. The statute title differs across sources (Radiation Protection Act vs. Radiation Safety Act) and was not verified against enacted text.",
+      "Congress: no microreactor-specific bill introduced in December 2026 found. Senate and House bills from 2026 (Lee-McCormick Nuclear Energy Innovation and Deployment Act, April; Coons-Budd FIRST Act, July) predate the window.",
+      "CNSC: no SMR licence decision dated December 2026 found. The most recent CNSC SMR licence (OPG Darlington BWRX-300) dates to April 2025.",
+      "Army Janus: vendor and site selection (Antares Fort Bragg, BWXT Fort Campbell, GA-EMS Fort Hood, Radiant Fort Benning, Westinghouse Fort Drum) dated 2026-08-26 per army.mil; outside the item window and not re-filed.",
+      "Utah, Idaho, Montana, Oregon, Arizona, New Jersey dockets: already on skip/dockets.json or not checked for December events.",
+      "Search index coverage of Dec 10-14, 2026 is thin. Five targeted searches on the window returned nothing dated after 2026-12-09 in this lane. Absence may reflect index lag rather than the absence of events."
+    ]
+  },
+  "items": [],
+  "dockets": [],
+  "checks": []
+}
