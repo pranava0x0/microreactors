@@ -949,3 +949,18 @@ phone mean 1.70.
 | applications | 160K | 0 records (3 rows re-read, all consistent) | no |
 
 ~473K agent tokens for 2 news items.
+
+## 2026-12-15 daily refresh (odd-day Tuesday: news, politics)
+
+Deploy check exit 0 (live site matches e005b9d). Committed onto the rolling `refresh/2026-12-13` branch (PR #47, 2 days
+old, no merge). The watcher's 5 candidates were all shipped or out of band (the DCD "Brookfield's Radiant" item is a
+data-center business, not Radiant Industries), and three main-session searches (one extended) found no in-band event
+after 12-10, so per the 12-01 note only news and politics ran. Both filed 0 records. Gates on shipped data:
+verify_quotes MISMATCH 0 (1164 cache-verified), 158 tests OK. No data files changed; only the pass dir is committed.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 141K | 0 records | no |
+| politics | 141K | 0 records (every rule its check step names sits in the excluded `licensing` group) | no |
+
+~283K agent tokens for 0 records.

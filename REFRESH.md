@@ -403,3 +403,8 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   2026"; one search showed it was October 2025. Before treating an absence as a missed event, confirm its year. Also, the news
   lane wrote that a Hadron "unit is expected to arrive" in January 2027; the release says a one-third-scale non-nuclear
   demonstrator. Read "unit" and "reactor" in agent prose against the page.
+
+- **2026-12-15: excluding `licensing` leaves the politics lane's check step with nothing to check.** Every time-sensitive rule step (1)
+  names (Part 57, Part 53, ADVANCE Act, DOE pilot, Price-Anderson, 45Y/48E) lives in the `licensing` group, which the 12-11 fix
+  excludes, so the lane wrote 0 checks. While `licensing` is on the recently-checked list, rewrite step (1) to name the other
+  `policy.json` groups (or drop the check step). A quiet Tuesday with news and politics only cost ~283K tokens for 0 records.
