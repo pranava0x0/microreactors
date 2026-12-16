@@ -30,3 +30,8 @@
 - politics: Part 57 still a proposed rule; Federal Register API shows no final rule through 2026-12-16 (latest: proposed 2026-05-01, correction 2026-05-15).
 - vendors absences: Oklo 12-07 (isotope supply contracts with Zeno Power for space batteries) is out of band. eVinci criticality date conflict (Defense News 08-24 vs DOE 09-03) left: the shipped row gives no date.
 - deals absence: an undated Dairyland Power / Applied Atomics LOI; not filed without a dated primary page.
+
+## Merge-gate review fix
+
+- opportunities `dome`: `vendor` still listed Westinghouse eVinci, though the shipped eVinci row and the 2026-09-30 news item say
+  Westinghouse gave up its 2027 DOME slot and Deployable Energy holds it. Vendor field corrected; WNN Deployable source added.
