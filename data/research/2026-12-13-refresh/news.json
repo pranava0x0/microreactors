@@ -1,0 +1,72 @@
+{
+  "_meta": {
+    "captured": "2026-12-13",
+    "agent": "news",
+    "scope": "News tab, 1-20 MW microreactor market, events after 2026-12-07 (then prior-60-day gap). Candidates from skip/candidates.json triaged first; web-leads.md lead filed.",
+    "angles_run": [
+      "candidates triage (RSS/SEC watcher, 2026-12-07 onward)",
+      "web-leads.md Texas TANDF first-round grants",
+      "Radiant Kaleidos criticality at INL DOME",
+      "DOE Reactor Pilot Program criticality after July 4",
+      "Aalo, Valar, Antares announcements",
+      "NANO, Oklo, Deep Fission announcements",
+      "Westinghouse eVinci, Kairos, X-energy",
+      "Deployable Energy Unity / Corpus Christi",
+      "Last Energy Caldwell / PWR-20 LWA",
+      "SPAC and financing events",
+      "HALEU and TRISO deliveries",
+      "key hires and departures",
+      "NRC docketing decisions",
+      "Radiant R-50 Part 70 review",
+      "Natura MSR-1 salt and fuel",
+      "Terrestrial TETRA and RELLIS"
+    ],
+    "absences": [
+      "Radiant Kaleidos criticality at DOME: WNN 12-07 said 'in the coming days'; no primary page or dated action after 2026-12-07 found, so not filed.",
+      "MARVEL dry criticality (INL October release said anticipated December): no dated confirmation found, not filed.",
+      "Radiant R-50 Part 70 NRC review (target 2026-12-18): a target, not an event; no decision found, not filed.",
+      "Westinghouse eVinci, Kairos, X-energy: no in-band item dated after 2026-12-07 surfaced. Westinghouse and X-energy items seen were large-reactor or out of band.",
+      "Valar Atomics, Aalo, Antares, NANO Nuclear, Oklo, Deep Fission: no December 2026 company announcement found beyond items already shipped.",
+      "DOE Reactor Pilot Program: latest criticality announcement found was Oklo Groves, 2026-08-06 (outside the 60-day gap and not in the shipped list); no later criticality found.",
+      "Microreactor SPAC or IPO closings dated December 2026: none found. Terra Innovatum closing and Nuclea/NorthStrive deal dates could not be confirmed from search snippets.",
+      "HALEU or TRISO deliveries dated December 2026: none found.",
+      "Key hires or departures at microreactor companies dated December 2026: none found (latest seen: NANO Nuclear VP Fuel Technology, 2026-10-06).",
+      "NRC docketing acceptances dated December 2026: none found (latest microreactor acceptance seen: UIUC KRONOS, May 2026).",
+      "Prior 60-day gap (2026-10-08 to 2026-12-07): no unshipped in-band event found beyond the items already on the News tab.",
+      "Governor's own TANDF release (gov.texas.gov) not cited: lead reports a 404 to non-browser clients. The state's TANDF PDF was used instead.",
+      "Deployable Energy 'Brazos' label in the state PDF versus 'Port of Corpus Christi' in the ANS text: the PDF body places the Unity fleet at Port of Corpus Christi, so the item uses that location."
+    ]
+  },
+  "items": [
+    {
+      "id": "texas-tandf-first-round-grants-2026-12-09",
+      "date": "2026-12-09",
+      "headline": "Texas names 14 first-round nuclear grant recipients, about $345 million total",
+      "companies": [
+        "Aalo Atomics",
+        "Antares Nuclear",
+        "Deployable Energy",
+        "Last Energy"
+      ],
+      "category": "award",
+      "what_happened": "The Texas Advanced Nuclear Energy Office announced 14 first-round grants from the Texas Advanced Nuclear Development Fund, about $345 million combined. Four microreactor-class projects each have an award of up to $7,873,700: Aalo's Gigawatt Factory in Georgetown, Antares' microreactor deployment at Joint Base San Antonio, Deployable Energy's 1 MWe Unity Nuclear Battery fleet at the Port of Corpus Christi, and Last Energy's pre-construction work for its first PWR-20 at the Caldwell Advanced Nuclear Energy Center. The state document describes the JBSA project as an up to 3 MWe DOE-authorized plant that can expand to about 10 MWe, with Unit 1 targeted for commissioning in 2028/29.",
+      "why_it_matters": "For a 1-20 MW buyer, these are reimbursement ceilings for site work, factory build-out and licensing, not payments for reactors. Several named projects still need NRC or DOE steps before any unit is built.",
+      "binding": false,
+      "binding_note": "Announced 'up to' reimbursement awards with benchmarks and milestones still to be met under House Bill 14. No executed grant agreement is shown in the sources, so not treated as binding.",
+      "sources": [
+        {
+          "label": "Texas Advanced Nuclear Energy Office, Governor's office — TANDF award announcements (PDF, 2026-12-09)",
+          "url": "https://content.govdelivery.com/attachments/TXGOV/2026/12/09/file_attachments/3890118/TANDF%20Annoucements.pdf",
+          "quote": "Unit 1 is targeted for commissioning in 2028/29",
+          "status": "fetched"
+        },
+        {
+          "label": "ANS Nuclear Newswire — Texas awards $345M in nuclear project grants (2026-12-10)",
+          "url": "https://www.ans.org/news/2026-12-10/article-8654/texas-awards-345m-in-nuclear-project-grants/",
+          "quote": "Up to $7,873,700 will go to Aalo Atomics for a modular reactor manufacturing factory in Williamson Co.",
+          "status": "fetched"
+        }
+      ]
+    }
+  ]
+}

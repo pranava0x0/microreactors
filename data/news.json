@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "captured": "2026-12-12",
+    "captured": "2026-12-16",
     "what_this_is": "Dated events in the microreactor market, newest first. Each row says which instrument the event rests on.",
-    "binding_note": "65 of 127 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 62 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
-    "window": "2026-01-05 to 2026-12-07",
+    "binding_note": "67 of 131 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 64 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
+    "window": "2026-01-05 to 2026-12-16",
     "refresh": "New items come from watching six trade and government news feeds and SEC filings. Each one is read against its source document before it goes up, because a headline alone cannot tell a selection from a signed contract."
   },
   "categories": [
@@ -13,7 +13,7 @@
     },
     {
       "id": "fuel",
-      "count": 25
+      "count": 26
     },
     {
       "id": "contract",
@@ -21,7 +21,7 @@
     },
     {
       "id": "award",
-      "count": 14
+      "count": 16
     },
     {
       "id": "financing",
@@ -32,12 +32,12 @@
       "count": 9
     },
     {
-      "id": "policy",
+      "id": "criticality",
       "count": 8
     },
     {
-      "id": "criticality",
-      "count": 7
+      "id": "policy",
+      "count": 8
     },
     {
       "id": "setback",
@@ -49,6 +49,90 @@
     }
   ],
   "items": [
+    {
+      "id": "radiant-kaleidos-zero-power-criticality-2026-12-16",
+      "date": "2026-12-16",
+      "headline": "Radiant's Kaleidos reaches zero-power criticality at INL's DOME",
+      "companies": [
+        "Radiant"
+      ],
+      "category": "criticality",
+      "what_happened": "Radiant says its Kaleidos reactor reached zero-power criticality at INL's DOME test bed, using its full commercial fuel load and reactor core. POWER reports this is the second of five phases. The DOME test produces heat, not electricity.",
+      "why_it_matters": "This is the first operating test of a Radiant reactor with its commercial-design fuel load, but it is not a power run. The next phases go above 1 MWth toward a 3.5 MWth full-power target with at least 150 hours of continuous operation. Customer deliveries are expected from 2028.",
+      "binding": true,
+      "binding_note": "An achieved test milestone under DOE startup authorization (shipped 2026-12-04). It is not a power-production, NRC licence or delivery milestone.",
+      "sources": [
+        {
+          "label": "POWER Magazine — Radiant's Kaleidos Microreactor Achieves Criticality at INL's DOME, Advancing Toward Full-Power Demonstration (2026)",
+          "url": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration/",
+          "quote": "Radiant has now achieved its second-phase objective of zero-power criticality.",
+          "status": "fetched"
+        },
+        {
+          "label": "Radiant — Radiant starts full-power test with criticality (2026-12-16)",
+          "url": "https://www.radiantnuclear.com/news/radiant-starts-full-power-test-with-criticality",
+          "quote": "Radiant successfully initiated a self-sustaining nuclear chain reaction in Kaleidos using its full commercial fuel load and reactor core",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "hadron-north-charleston-hq-sc-incentives-2026-12-10",
+      "date": "2026-12-10",
+      "headline": "Hadron Energy moves headquarters to North Charleston with state incentives",
+      "companies": [
+        "Hadron Energy"
+      ],
+      "category": "award",
+      "what_happened": "On 2026-12-10 Hadron Energy said the South Carolina Enterprise Program had qualified and allocated performance-based Phase 1 incentives for its North Charleston headquarters and operations center. The release gives no investment or jobs figure. Hadron develops the Halo, a 10-megawatt-electric light-water reactor; a one-third-scale, non-nuclear Halo demonstration unit is expected to arrive at the South Carolina facility in January 2027.",
+      "why_it_matters": "A 10 MWe light-water design sits in the 1-20 MW band, but the company's own timeline puts NRC applications in 2028 and initial commercial deployment in 2031-2032, so this is a site and staffing step, not a licensing or purchase milestone.",
+      "binding": false,
+      "binding_note": "The incentives are performance-based and only qualified and allocated, not yet earned. The headquarters move is not a reactor milestone.",
+      "sources": [
+        {
+          "label": "Hadron Energy, Business Wire release (2026-12-10), carried by The Canadian Press News",
+          "url": "https://www.thecanadianpressnews.ca/businesswire_press_releases/hadron-energy-is-endorsed-by-the-state-of-south-carolina-establishes-north-charleston-headquarters-and/article_7c54e5f2-f22b-57b0-9328-bd68240a39a2.html",
+          "quote": "The agency has qualified and allocated Hadron performance-based Phase 1 incentives to establish its headquarter operations in North Charleston.",
+          "status": "fetched"
+        },
+        {
+          "label": "Hadron Energy, company update page (2026-12-10)",
+          "url": "https://www.hadronenergy.com/p/hadron-energy-is-endorsed-by-the-state-of-south-carolina-establishes-north-charleston-headquarters-and-operations-center-as-first-phase-of-larger-growth-plan-to-scale-halo-microreactor-toward-commercialization",
+          "quote": "Hadron's Halo MMR is a 10-megawatt-electric reactor based on proven operational light-water reactor technology",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "texas-tandf-first-round-grants-2026-12-09",
+      "date": "2026-12-09",
+      "headline": "Texas names 14 first-round nuclear grant recipients, about $345 million total",
+      "companies": [
+        "Aalo Atomics",
+        "Antares Nuclear",
+        "Deployable Energy",
+        "Last Energy"
+      ],
+      "category": "award",
+      "what_happened": "The Texas Advanced Nuclear Energy Office announced 14 first-round grants from the Texas Advanced Nuclear Development Fund, about $345 million combined. Four microreactor-class projects each have an award of up to $7,873,700: Aalo's Gigawatt Factory in Georgetown, Antares' microreactor deployment at Joint Base San Antonio, Deployable Energy's 1 MWe Unity Nuclear Battery fleet at the Port of Corpus Christi, and Last Energy's pre-construction work for its first PWR-20 at the Caldwell Advanced Nuclear Energy Center. The state document describes the JBSA project as an up to 3 MWe DOE-authorized plant that can expand to about 10 MWe, with Unit 1 targeted for commissioning in 2028/29.",
+      "why_it_matters": "For a 1-20 MW buyer, these are reimbursement ceilings for site work, factory build-out and licensing, not payments for reactors. Several named projects still need NRC or DOE steps before any unit is built.",
+      "binding": false,
+      "binding_note": "Announced 'up to' reimbursement awards with benchmarks and milestones still to be met under House Bill 14. No executed grant agreement is shown in the sources, so not treated as binding.",
+      "sources": [
+        {
+          "label": "Texas Advanced Nuclear Energy Office, Governor's office — TANDF award announcements (PDF, 2026-12-09)",
+          "url": "https://content.govdelivery.com/attachments/TXGOV/2026/12/09/file_attachments/3890118/TANDF%20Annoucements.pdf",
+          "quote": "Unit 1 is targeted for commissioning in 2028/29",
+          "status": "fetched"
+        },
+        {
+          "label": "ANS Nuclear Newswire — Texas awards $345M in nuclear project grants (2026-12-10)",
+          "url": "https://www.ans.org/news/2026-12-10/article-8654/texas-awards-345m-in-nuclear-project-grants/",
+          "quote": "Up to $7,873,700 will go to Aalo Atomics for a modular reactor manufacturing factory in Williamson Co.",
+          "status": "fetched"
+        }
+      ]
+    },
     {
       "id": "radiant-kaleidos-fuel-loading-halfway-2026-12-07",
       "date": "2026-12-07",
@@ -194,6 +278,34 @@
           "label": "World Nuclear News — ConverDyn agreement sees Antares secure its fuel supply (2026-12-03)",
           "url": "https://www.world-nuclear-news.org/articles/converdyn-agreement-sees-antares-secure-its-fuel-supply",
           "quote": "enough natural uranium to fuel more than 20 reactors and uranium hexafluoride (UF6) conversion services",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "natura-bwxt-haleu-fuel-contract-2026-12-01",
+      "date": "2026-12-01",
+      "headline": "BWXT signs contract to make Natura's MSR-1 fuel from DOE HALEU",
+      "companies": [
+        "Natura Resources",
+        "BWXT"
+      ],
+      "category": "fuel",
+      "what_happened": "Natura Resources and BWX Technologies signed a contract under which BWXT will convert and fabricate DOE-supplied HALEU into the fuel form for Natura's MSR-1 molten salt reactor at Abilene Christian University. The contract is conditional on Natura executing a HALEU lease agreement with the Department of Energy. The release gives no contract value and no delivery schedule.",
+      "why_it_matters": "A buyer of a molten salt reactor gets a named fuel fabrication step, but the HALEU itself still depends on a DOE lease that has not been reported as executed, so the fuel date is not set.",
+      "binding": true,
+      "binding_note": "The contract is signed, but its effect depends on a DOE HALEU lease, which is not reported as executed. No fuel has been delivered or fabricated.",
+      "sources": [
+        {
+          "label": "Natura Resources and BWXT, PRNewswire release (dated Abilene, Dec. 1, 2026), carried by Yahoo Finance (2026-12-01)",
+          "url": "https://finance.yahoo.com/energy/articles/natura-resources-signs-contract-bwxt-151300097.html",
+          "quote": "BWXT will convert and fabricate DOE-supplied HALEU into the fuel form specified for Natura's MSR-1 design",
+          "status": "fetched"
+        },
+        {
+          "label": "Natura Resources and BWXT, PR Newswire release (Abilene, Dec. 1, 2026)",
+          "url": "https://www.prnewswire.com/news-releases/natura-resources-signs-contract-with-bwxt-to-process-haleu-fuel-for-msr-1-reactor-302953635.html",
+          "quote": "Subject to the successful execution of a HALEU lease agreement with the U.S. Department of Energy (DOE), the HALEU material will be obtained through DOE's HALEU Availability Program",
           "status": "fetched"
         }
       ]

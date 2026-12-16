@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "captured": "2026-12-13",
+    "agent": "deals",
+    "scope": "Deals tab: Type G checks on shipped opportunities not on recently-checked.md (ANPI Joint Base San Antonio, Buckley, Malmstrom, Eielson; Equinix-Radiant; uk-lastenergy); Type N search for new signed or announced buyer deals dated after 2026-12-07 absent from skip/news.json.",
+    "angles_run": [
+      "ANPI selections: anpi-jbsa, anpi-buckley, anpi-malmstrom (DAF next-steps release, Antares JBSA, Radiant Buckley)",
+      "Eielson NOITA status (eielson)",
+      "Equinix-Radiant 20-unit preorder (equinix-radiant)",
+      "Last Energy Thames Freeport / London Gateway (uk-lastenergy)",
+      "Army Janus vendor agreements (cross-check only; janus is on recently-checked.md)",
+      "Texas TANDF award to Antares at JBSA (cross-check against anpi-jbsa)",
+      "New buyer deals after 2026-12-07: PPA, LOI, MOU, data-center site agreements, Radiant customer agreements"
+    ],
+    "absences": [
+      "No in-window (after 2026-12-07) signed or announced buyer deal found. The search index returned almost no December 2026 items; the newest deal-type results were 2026-12-04 (Missouri S&T / NuScale MOU, already shipped, and a university, not a buyer) and 2026-10-28 (Deep Fission Kansas, already shipped).",
+      "Eielson (eielson): NOITA status unchanged in the June 2026 AF CAMP newsletter, which gives an estimated completion of 2030 and says the contract depends on NRC licensing. No check written: the shipped row does not state a completion date that conflicts, and the source is six months old (outside the ~60-day confirmation window).",
+      "Equinix-Radiant (equinix-radiant): only 2025 sources found on the preorder and 2026 delivery plans; settled reading in recently-checked.md (deposits/pre-orders). No check written.",
+      "uk-lastenergy: no 2026 primary page on a Thames Freeport PPA, site licence or FID. The powermag PPA article fetched is dated 2023-03-23 and gives no binding status for the UK PPAs, so it neither confirms nor corrects 'no disclosed executed PPA'. No check written.",
+      "anpi-jbsa and Texas TANDF: the state grant (up to $7,873,700 to Antares for a JBSA microreactor deployment) is a state reimbursement, not a unit order. The row's 'no committed JBSA unit order' statement stays true. Grant date was not confirmed from a fetched Texas primary (govdelivery PDF was not fetched; the af.mil DAF release returned HTTP 403). No check written.",
+      "anpi-buckley and anpi-malmstrom: no fetched page dated within ~60 days stating a changed status; the April 2026 DAF selection stands. No check written.",
+      "Janus (on recently-checked.md, not checked): search surfaced the 2026-08-26 Army Janus release naming Radiant at Fort Benning with a binding OTA up to $750M for 15 Kaleidos units, and Antares at Fort Bragg. Passed to the vendors/deployment lanes as context only.",
+      "Nuclea Energy / Utah OED MOU (2026-08-05): exploratory, out of band for this window and not a buyer deal. Not filed."
+    ]
+  },
+  "checks": [],
+  "items": []
+}
