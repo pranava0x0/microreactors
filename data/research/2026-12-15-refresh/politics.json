@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "captured": "2026-12-15",
+    "agent": "politics",
+    "scope": "Rules and deal design tab: politics and regulation after 2026-12-10. Type G checks limited to skip/policy.json groups outside the excluded set (licensing, diesel, liability, interconnection). Type F dockets not in skip/dockets.json. Type N items with category policy or regulatory.",
+    "angles_run": [
+      "NRC Part 57 final-rule status (out of lane: licensing group excluded; status observed only)",
+      "FY2027 NDAA nuclear and microreactor provisions",
+      "State microreactor laws signed or pending, December 2026",
+      "NRC commission votes and construction approvals, December 2026",
+      "New Jersey S4878 micro-reactor bill status",
+      "Army microreactor policy and Janus program updates",
+      "CNSC small modular reactor decisions",
+      "Louisiana LANE program and PSC docket status",
+      "FY2027 Energy and Water appropriations, reactor demonstration funding",
+      "DOE Reactor Pilot Program announcements",
+      "Price-Anderson extension and 2026 scope bills (S. 4284)",
+      "INL MAGNET battery pairing status (batteries group Type G candidate)",
+      "UK ONR SMR regulatory decisions",
+      "State PUC SMR dockets filed or decided in the last 90 days"
+    ],
+    "absences": [
+      "No dated political or regulatory event after 2026-12-10 was found in any angle; searches returned only events dated on or before 2026-12-10, most already shipped.",
+      "NRC Part 57: no evidence of finalization found (latest source ANS 2026-10-22 says not yet final); the NRC rulemaking page was not fetched. Not a Type G check because the licensing group is excluded for this run.",
+      "Every time-sensitive rule named in the task (Part 57, Part 53, ADVANCE Act fees, DOE pilot track, executive-order deadlines, Price-Anderson, 45Y/48E) lives in the licensing group or is outside skip/policy.json, so no Type G check on those was attempted.",
+      "Batteries group Type G: INL MAGNET status could not be confirmed. The INL document page returned HTTP 403 to WebFetch, and search results showed only early-2026 planning slides (demo dated 2026-06-04, report due 2026-08-27, outcome unknown). Insufficient to write a verdict.",
+      "No battery-major nuclear pairing check written; a negative claim needs a fetched search record, which was not obtained.",
+      "FY2027 NDAA: Senate bill S. 4784 on the calendar and House H.R. 8800 committee-passed; no final text, conference, or signing found, so no microreactor provision could be cited.",
+      "FY2027 Energy and Water (H.R. 9022): committee-stage only; no enacted FY27 microreactor line item found.",
+      "New Jersey S4878: introduced and referred 2026-11-23; no committee action found. Already shipped as a docket.",
+      "Army: no December 2026 directive found; the 2026-08-26 Army release is the latest found and is not a dated post-12-10 event.",
+      "CNSC and UK ONR: no SMR licence or decision dated after 2026-12-10 found.",
+      "State PUC: no SMR docket filed in the 90-day window (2026-09-16 to 2026-12-15) surfaced beyond entries already shipped; Louisiana LANE is already shipped as lpsc-lane-microreactor-vendor-directive-2026.",
+      "Price-Anderson: no 2026 bill extending the expiration date found; S. 4284 (introduced 2026-04-14) changes scope and is not an event in the window.",
+      "Web search only, no WebFetch-verified pages in this run; the tool limited fetches to what is needed for quotes, and no candidate event reached that stage."
+    ]
+  },
+  "checks": [],
+  "dockets": [],
+  "items": []
+}

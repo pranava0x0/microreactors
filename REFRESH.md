@@ -388,3 +388,30 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   Duke's own statement (curl-readable on Finviz) settled it. Read absences for decisions on shipped dockets, and drop any
   figure an agent cites ("$440M") that the primary page does not carry.
 
+
+- **2026-12-13: a state program's award round lands in the trade press, not the RSS watcher, and the governor's own URL can 404.**
+  The Texas TANDF first-round awards (12-09, four microreactor-class grants) were missed by the 12-10..12-12 runs and by the
+  watcher; one standard search ("microreactor news December 2026") surfaced the ANS headline. The search-indexed
+  gov.texas.gov release URL returns a real 404 page to curl and Playwright; the news agent found TANEO's award PDF on
+  `content.govdelivery.com/attachments/TXGOV/...`, which caches cleanly. For a state award, try the govdelivery attachment.
+  When a program a policy row describes makes its first awards, update that row in the same run. Deals and vendors spent
+  ~280K tokens for 0 records on a day whose only event was handed to news.
+
+- **2026-12-14: an in-band event can sit unshipped for two weeks behind a quiet watcher, and an absence's date needs its own check.**
+  The news lane found the 12-01 Natura-BWXT HALEU fuel contract (PR Newswire via Yahoo), missed by every run since; the RSS
+  watcher does not carry PR Newswire. The politics lane's absences said Radiant withdrew its Natrona County factory "in November
+  2026"; one search showed it was October 2025. Before treating an absence as a missed event, confirm its year. Also, the news
+  lane wrote that a Hadron "unit is expected to arrive" in January 2027; the release says a one-third-scale non-nuclear
+  demonstrator. Read "unit" and "reactor" in agent prose against the page.
+
+- **2026-12-15: excluding `licensing` leaves the politics lane's check step with nothing to check.** Every time-sensitive rule step (1)
+  names (Part 57, Part 53, ADVANCE Act, DOE pilot, Price-Anderson, 45Y/48E) lives in the `licensing` group, which the 12-11 fix
+  excludes, so the lane wrote 0 checks. While `licensing` is on the recently-checked list, rewrite step (1) to name the other
+  `policy.json` groups (or drop the check step). A quiet Tuesday with news and politics only cost ~283K tokens for 0 records.
+
+- **2026-12-16: radiantnuclear.com renders in headless Playwright again, and POWER's body needs it too.** Radiant's criticality
+  release (12-16) loaded in the venv's Playwright with a desktop Chrome user agent and a 4s wait (supersedes the 10-31 timeout
+  note), and powermag.com served curl only its nav and JSON-LD, though Playwright got the full article. When curl returns a page
+  whose text never mentions the headline's subject, retry in Playwright before reaching for the browser pane. The same-day
+  POWER item came through the RSS watcher, so the watcher can catch a milestone hours after it is announced.
+
