@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "captured": "2026-12-13",
+    "agent": "vendors",
+    "scope": "Vendors tab: Type G checks for shipped vendors (excluding antares, radiant, evinci, valar-ward250) where something changed; Type N items for vendor milestones dated after 2026-12-07 not in skip/news.json, for vendors not in the shipped table with a 1-20 MWe design.",
+    "angles_run": [
+      "bwxt-banr: Janus Fort Campbell status after Oct 2026",
+      "general-atomics-ga-tes: Janus Fort Hood status",
+      "oklo-aurora: Aurora-INL startup window after Q3 2026",
+      "aalo-x: zero-power criticality and 2027 demonstration plant status",
+      "deployable-energy: Unity dated milestones after 2026-12-07 (incl. Port of Corpus Christi lead)",
+      "nano-nuclear: KRONOS and ZEUS dated milestones after 2026-12-07",
+      "last-energy: Texas PWR-20 dated milestones after 2026-12-07",
+      "natura-resources: MSR-1 dated milestones after 2026-12-07",
+      "terra-innovatum: SOLO NRC dated actions after 2026-12-07",
+      "steady-energy: LO-1 news",
+      "blue-energy: Texas project dated actions after 2026-12-07 (out of 1-20 MWe band; BWRX-300 based)",
+      "valar-atomics: dated milestones after 2026-12-07",
+      "texas-tandf: first-round grants (lead filed by news lane; no vendor row changed)"
+    ],
+    "absences": [
+      "No Type G check written: no shipped vendor row (bwxt-banr, general-atomics-ga-tes, aalo-x, oklo-aurora) was contradicted by a fetched page dated after its shipped text. bwxt-banr early-2030s operation and ga-tes 'not published' delivery date still hold per the August 2026 Janus coverage; aalo-x and oklo-aurora show no change.",
+      "No Type N item: no dated vendor milestone after 2026-12-07 found for Deployable Energy, NANO Nuclear (KRONOS/ZEUS), Last Energy, Aalo, Valar, Natura Resources, Terra Innovatum, Steady Energy or Blue Energy (Blue Energy's 2 Dec 2026 NRC docketing is before the band and its BWRX-300 design is outside 1-20 MWe).",
+      "TANDF Aalo factory and Last Energy Caldwell grants: filed once by the news lane (texas-tandf-first-round-grants-2026-12-09); not duplicated here per web-leads.md.",
+      "Steady Energy: search returned no coverage of its LO-1 reactor in 2026.",
+      "Oklo Aurora: an aggregator (Nasdaq) says 'late 2027 and early 2028'; Oklo's Q3 2026 call coverage and the shipped 2028-2029 window agree, so no correction. The aggregator was not fetched.",
+      "Natura MSR-1: sources conflict (a January 2026 release says deploy in 2026; a July 2026 Fortune profile says online in 2028). Natura is not a shipped vendor row, so not checked; flagged for the main session.",
+      "Antares Mark-1 and Valar Ward 250 dates were not checked (excluded by the recently-checked list).",
+      "No primary fetch was made in this pass; all search-only facts are unverified."
+    ]
+  },
+  "checks": [],
+  "items": []
+}

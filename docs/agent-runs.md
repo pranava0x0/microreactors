@@ -911,3 +911,74 @@ verify_quotes MISMATCH 0 (1157 cache-verified), 158 tests OK, uat_paths mean 1.6
 | politics | 149K | 0 records; absence -> 1 docket correction | yes, via absences |
 
 ~297K agent tokens for 1 news item and 1 correction.
+
+## 2026-12-13 daily refresh (odd-day Sunday: news, deals, vendors, politics)
+
+Deploy check exit 0 (live site matches e005b9d). No refresh PR was open (#46 merged 12-12), so this run opened
+`refresh/2026-12-13`. The watcher's 9 candidates were all handled or out of band, but a main-session search of the ANS
+feed found the 12-09 Texas TANDF first-round grants (14 projects, ~$345M; four microreactor-class awards of up to
+$7,873,700 each). The news lane filed it and found TANEO's own award PDF on govdelivery (the governor's release URL
+404s to curl and Playwright); the main session dropped Terrestrial (no power rating, IMSR out of band) and added the
+PDF's JBSA plan (up to 3 MWe, expandable to ~10 MWe, Unit 1 in 2028/29). The Texas HB 14 policy row got a hand-added
+sentence on the first awards, cited to ANS. Gates: verify_quotes MISMATCH 0 (1160 cache-verified), 158 tests OK.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 149K | 1 news item (Texas TANDF awards) | yes |
+| deals | 137K | 0 records | no |
+| vendors | 142K | 0 records | no |
+| politics | 159K | 1 confirmation (PJM EL25-49 rehearing) | marginal |
+
+~587K agent tokens for 1 news item and 1 policy update.
+
+## 2026-12-14 daily refresh (even-day Monday: news, politics, applications)
+
+Deploy check exit 0 (live site matches e005b9d). Committed onto the rolling `refresh/2026-12-13` branch (PR #47, 1 day
+old, no merge). The watcher's 7 candidates were all handled or out of band, and five main-session searches found no
+in-band event after 12-09, so per the 12-01 and 12-13 notes deals, vendors, costs and ideas were skipped; applications
+ran because news (TANDF) had shipped since its last run. The news lane found two items the earlier runs missed: the
+12-01 Natura-BWXT HALEU fuel contract and Hadron's 12-10 North Charleston HQ incentives. The main session rewrote the
+Hadron prose (the January 2027 unit is a one-third-scale non-nuclear demonstrator, not a reactor) and swapped a dead
+investing.com source for the PR Newswire original. Gates: verify_quotes MISMATCH 0 (1164 cache-verified), 158 tests OK,
+phone mean 1.70.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 169K | 2 news items (Natura-BWXT fuel, Hadron HQ) | yes |
+| politics | 144K | 0 records | no |
+| applications | 160K | 0 records (3 rows re-read, all consistent) | no |
+
+~473K agent tokens for 2 news items.
+
+## 2026-12-15 daily refresh (odd-day Tuesday: news, politics)
+
+Deploy check exit 0 (live site matches e005b9d). Committed onto the rolling `refresh/2026-12-13` branch (PR #47, 2 days
+old, no merge). The watcher's 5 candidates were all shipped or out of band (the DCD "Brookfield's Radiant" item is a
+data-center business, not Radiant Industries), and three main-session searches (one extended) found no in-band event
+after 12-10, so per the 12-01 note only news and politics ran. Both filed 0 records. Gates on shipped data:
+verify_quotes MISMATCH 0 (1164 cache-verified), 158 tests OK. No data files changed; only the pass dir is committed.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 141K | 0 records | no |
+| politics | 141K | 0 records (every rule its check step names sits in the excluded `licensing` group) | no |
+
+~283K agent tokens for 0 records.
+
+## 2026-12-16 daily refresh (even-day Wednesday: news, politics, deals, vendors)
+
+Deploy check exit 0 (live site matches e005b9d). Committed onto the rolling `refresh/2026-12-13` branch (PR #47, 3 days
+old, merge gate run). The RSS watcher caught POWER's same-day report that Radiant's Kaleidos reached zero-power criticality
+at INL's DOME; the main session read POWER and Radiant's own release in headless Playwright (curl got the nav shell),
+cached both, filed the lead to the news lane, and hand-corrected the `radiant` vendor row and the `dome` opportunity row.
+Applications, costs and ideas skipped (12-06 note: the applications rows were swept 12-14 and only today's event, already
+handled, has shipped since). Gates: verify_quotes MISMATCH 0 (1169 cache-verified), 158 tests OK.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 124K | 1 news item (Kaleidos criticality) | yes |
+| politics | 164K | 2 confirmations (licensing: Part 57 still proposed, Part 53 final) | marginal |
+| deals | 154K | 1 confirmation (canada-src); Janus citation concern overruled | no |
+| vendors | 150K | 0 records | no |
+
+~592K agent tokens for 1 news item and 2 hand corrections.
