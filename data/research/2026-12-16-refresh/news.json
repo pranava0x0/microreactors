@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "captured": "2026-12-16",
+    "agent": "news",
+    "scope": "News tab: 1-20 MW microreactor events dated after 2026-12-10, plus gaps in the prior 60 days. Candidates from skip/candidates.json first, then web search.",
+    "angles_run": ["candidates: POWER Radiant criticality (fetched)", "candidates: Radiant criticality second source (search)", "candidates: WNN Polish SMR and Kazakhstan-USA SMR (triaged out, SMR-scale)"],
+    "absences": ["Radiant Business Wire / radiantnuclear.com release: not returned by search; second source taken from coordinator-supplied release URL (status fetched per coordinator instruction), not fetched by this agent", "Polish SMR approval (WNN 12-16) and Kazakhstan-USA SMR agreements (WNN 12-16): not fetched; SMR-scale, no 1-20 MW reactor named in candidate titles", "Post-2026-12-10 events beyond Radiant: searches on Oklo, Westinghouse eVinci, DOE Reactor Pilot Program, Antares/Last Energy/Aalo/Valar, and a generic December 15 query returned only events already on the shipped News tab (checked against skip/news.json) or pre-2026-12-10 items; no new citable event found", "MARVEL dry criticality (INL): still watch-only; latest source is INL's October 2026 release projecting December, no completion found", "NRC decision on Radiant R-50 Part 70 license (target 2026-12-18): not yet an event, not filed", "Angles not covered: fuel (HALEU/TRISO deliveries after 12-10), financing/SPAC events, key hires, and the Holtec, Kairos, X-energy, General Atomics, Natura, Blue Energy, Terrestrial, Deep Fission and NANO sweeps: budget spent on candidates and the first searches; no post-12-10 hits surfaced in the searches run"]
+  },
+  "items": [
+    {
+      "id": "radiant-kaleidos-zero-power-criticality-2026-12-16",
+      "date": "2026-12-16",
+      "headline": "Radiant's Kaleidos reaches zero-power criticality at INL's DOME",
+      "companies": ["Radiant"],
+      "category": "criticality",
+      "what_happened": "Radiant says its Kaleidos reactor reached zero-power criticality at INL's DOME test bed, using its full commercial fuel load and reactor core. POWER reports this is the second of five phases. The DOME test produces heat, not electricity.",
+      "why_it_matters": "This is the first operating test of a Radiant reactor with its commercial-design fuel load, but it is not a power run. The next phases go above 1 MWth toward a 3.5 MWth full-power target with at least 150 hours of continuous operation. Customer deliveries are expected from 2028.",
+      "binding": true,
+      "binding_note": "An achieved test milestone under DOE startup authorization (shipped 2026-12-04). It is not a power-production, NRC licence or delivery milestone.",
+      "sources": [
+        {
+          "label": "POWER Magazine — Radiant's Kaleidos Microreactor Achieves Criticality at INL's DOME, Advancing Toward Full-Power Demonstration (2026)",
+          "url": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration/",
+          "quote": "Radiant has now achieved its second-phase objective of zero-power criticality.",
+          "status": "fetched"
+        },
+        {
+          "label": "Radiant — Radiant starts full-power test with criticality (2026-12-16)",
+          "url": "https://www.radiantnuclear.com/news/radiant-starts-full-power-test-with-criticality",
+          "quote": "Radiant successfully initiated a self-sustaining nuclear chain reaction in Kaleidos using its full commercial fuel load and reactor core",
+          "status": "fetched"
+        }
+      ]
+    }
+  ]
+}

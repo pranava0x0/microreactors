@@ -964,3 +964,21 @@ verify_quotes MISMATCH 0 (1164 cache-verified), 158 tests OK. No data files chan
 | politics | 141K | 0 records (every rule its check step names sits in the excluded `licensing` group) | no |
 
 ~283K agent tokens for 0 records.
+
+## 2026-12-16 daily refresh (even-day Wednesday: news, politics, deals, vendors)
+
+Deploy check exit 0 (live site matches e005b9d). Committed onto the rolling `refresh/2026-12-13` branch (PR #47, 3 days
+old, merge gate run). The RSS watcher caught POWER's same-day report that Radiant's Kaleidos reached zero-power criticality
+at INL's DOME; the main session read POWER and Radiant's own release in headless Playwright (curl got the nav shell),
+cached both, filed the lead to the news lane, and hand-corrected the `radiant` vendor row and the `dome` opportunity row.
+Applications, costs and ideas skipped (12-06 note: the applications rows were swept 12-14 and only today's event, already
+handled, has shipped since). Gates: verify_quotes MISMATCH 0 (1169 cache-verified), 158 tests OK.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 124K | 1 news item (Kaleidos criticality) | yes |
+| politics | 164K | 2 confirmations (licensing: Part 57 still proposed, Part 53 final) | marginal |
+| deals | 154K | 1 confirmation (canada-src); Janus citation concern overruled | no |
+| vendors | 150K | 0 records | no |
+
+~592K agent tokens for 1 news item and 2 hand corrections.

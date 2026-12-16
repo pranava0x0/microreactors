@@ -408,3 +408,10 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   names (Part 57, Part 53, ADVANCE Act, DOE pilot, Price-Anderson, 45Y/48E) lives in the `licensing` group, which the 12-11 fix
   excludes, so the lane wrote 0 checks. While `licensing` is on the recently-checked list, rewrite step (1) to name the other
   `policy.json` groups (or drop the check step). A quiet Tuesday with news and politics only cost ~283K tokens for 0 records.
+
+- **2026-12-16: radiantnuclear.com renders in headless Playwright again, and POWER's body needs it too.** Radiant's criticality
+  release (12-16) loaded in the venv's Playwright with a desktop Chrome user agent and a 4s wait (supersedes the 10-31 timeout
+  note), and powermag.com served curl only its nav and JSON-LD, though Playwright got the full article. When curl returns a page
+  whose text never mentions the headline's subject, retry in Playwright before reaching for the browser pane. The same-day
+  POWER item came through the RSS watcher, so the watcher can catch a milestone hours after it is announced.
+
