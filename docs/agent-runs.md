@@ -982,3 +982,21 @@ handled, has shipped since). Gates: verify_quotes MISMATCH 0 (1169 cache-verifie
 | vendors | 150K | 0 records | no |
 
 ~592K agent tokens for 1 news item and 2 hand corrections.
+
+## 2026-12-17 daily refresh (odd-day Thursday: news, politics, deals, vendors)
+
+Deploy check exit 0 (live site matches 2512151). No open refresh PR (#47 merged 12-16), so this run opened
+`refresh/2026-12-17`. The RSS watcher caught POWER's same-day report that DOE authorized Valar's Ward 250 for
+unrestricted operations within its approved safety basis; the main session read it in headless Playwright, cached it,
+filed it to the news lane and hand-updated the `valar-ward250` vendor row (first electricity 2026-07-01, the 12-17
+authorization, and the 30 MW NVIDIA AI-factory exploration replacing "not re-checked"). Gates: verify_quotes MISMATCH 0
+(1174 cache-verified), 158 tests OK, uat_paths mean 1.69 (baseline).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 128K | 1 news item (Valar unrestricted operations); one overstated clause fixed by hand | yes |
+| politics | 160K | 0 records; flagged FERC EL25-49 `status: proposed` (left as an editorial call) | no |
+| deals | 147K | 0 records | no |
+| vendors | 151K | 1 confirmation (antares 2028) | no |
+
+~586K agent tokens for 1 news item, 1 confirmation and 1 hand correction.

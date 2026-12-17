@@ -572,7 +572,7 @@
       "mwe_label": "Research reactor; 100 kWt design, zero-power criticality June 2026 and 10 kWt output on June 22; a DOE NEPA record describes a 250 kWt proposed facility",
       "first_delivery_target": "Not published",
       "first_delivery_year": null,
-      "notes": "Ward 250 reached zero-power criticality in Utah. Valar later filed an initial BLM application for a campus near Price, UT (Project Beehive: 456 reactors, 9.6 GW per NPR-reported documents); the BLM has not approved it, but Utah's Trust Lands Administration Board approved a lease of more than 640 acres of state trust land in Carbon County on Sept. 17, 2026. The Nvidia 30 MW claim was not re-checked.",
+      "notes": "Ward 250 reached zero-power criticality in Utah on 2026-06-18 and generated electricity on 2026-07-01. On 2026-12-17 Valar said DOE had authorized unrestricted operations within the reactor's approved safety basis after power testing; it has not said which restrictions that lifts. Valar later filed an initial BLM application for a campus near Price, UT (Project Beehive: 456 reactors, 9.6 GW per NPR-reported documents); the BLM has not approved it, but Utah's Trust Lands Administration Board approved a lease of more than 640 acres of state trust land in Carbon County on Sept. 17, 2026. POWER (2026-12-17) reports Valar and NVIDIA are exploring a 30 MW waterless AI factory in Utah; no agreement is published.",
       "sources": [
         {
           "label": "ANS — Reactor Pilot Program status",
@@ -595,6 +595,12 @@
           "url": "https://www.ans.org/news/2026-06-22/article-8136/valars-ward-250-reaches-criticality-in-utah/",
           "quote": "Valar is now proceeding with a planned power ascension",
           "status": "fetched"
+        },
+        {
+          "label": "POWER — Valar Atomics secures DOE clearance for unrestricted reactor operations (2026-12-17)",
+          "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
+          "quote": "authorization to conduct unrestricted operations within the reactor",
+          "status": "fetched"
         }
       ],
       "gaps": [
@@ -610,6 +616,30 @@
           "source": {
             "label": "ANS — Reactor Pilot Program status",
             "url": "https://www.ans.org/news/2026-07-02/article-8178/the-deadline-arrives-checking-in-on-the-reactor-pilot-program/",
+            "status": "fetched"
+          }
+        },
+        {
+          "date": "2026-07-01",
+          "status": "done",
+          "unit": "Ward 250",
+          "label": "Ward 250 generated its first electricity",
+          "source": {
+            "label": "POWER — Valar Atomics secures DOE clearance for unrestricted reactor operations (2026-12-17)",
+            "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
+            "quote": "generated electricity on July 1",
+            "status": "fetched"
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "status": "done",
+          "unit": "Ward 250",
+          "label": "DOE authorized unrestricted operations within the approved safety basis",
+          "source": {
+            "label": "POWER — Valar Atomics secures DOE clearance for unrestricted reactor operations (2026-12-17)",
+            "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
+            "quote": "authorization to conduct unrestricted operations within the reactor",
             "status": "fetched"
           }
         }
