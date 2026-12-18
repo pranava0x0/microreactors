@@ -1,7 +1,7 @@
 {
  "_meta": {
   "captured": "2026-09-28",
-  "what_this_is": "22 utility plans, dockets and state laws that name advanced reactors. 4 of them name a reactor of 1-20 MW; 13 model small modular reactors, and the rest name nuclear without a size. None of the nine Janus or ANPI host bases has a utility commission filing yet.",
+  "what_this_is": "23 utility plans, dockets and state laws that name advanced reactors. 4 of them name a reactor of 1-20 MW; 13 model small modular reactors, and the rest name nuclear without a size. None of the nine Janus or ANPI host bases has a utility commission filing yet.",
   "method": "The 2026-09-26 filings pass plus the 2026-09-28 contract-approval follow-up, searched against commissions' own dockets, minutes and testimony; integrated by data/research/2026-09-26-refresh/integrate_dockets.py."
  },
  "dockets": [
@@ -538,6 +538,35 @@
      "status": "fetched"
     }
    ]
+  },
+  {
+   "id": "ca-ab2647-nuclear-assessment-2026",
+   "forum": "California Legislature",
+   "docket": "AB 2647",
+   "url": "https://www.gov.ca.gov/2026/09/30/governor-newsom-signs-legislation-to-accelerate-californias-fusion-industry-announces-major-investment-for-quantum-research/",
+   "utility": "California Energy Commission (assessment owner)",
+   "state": "CA",
+   "type": "legislation",
+   "date": "2026-09-30",
+   "size_class": "unspecified",
+   "status": "enacted",
+   "what_it_says": "AB 2647 (Calderon), signed 2026-09-30, requires the California Energy Commission to prepare an assessment, with public input, of the potential role of advanced nuclear technologies in the state by January 1, 2028, including whether new nuclear power plants could help California reach 100% zero-carbon electricity by 2045. As introduced in February, the bill would have clarified that the state's 1976 moratorium on new nuclear plants does not cover advanced reactors; the enacted bill orders the assessment instead.",
+   "microreactor_read": "A study order only: a 1-20 MW buyer in California still has no legal path opened by this bill, because the moratorium stays in force until a later law changes it.",
+   "sources": [
+    {
+     "label": "Governor Newsom signs legislation (Sep 30, 2026), California Governor's Office",
+     "url": "https://www.gov.ca.gov/2026/09/30/governor-newsom-signs-legislation-to-accelerate-californias-fusion-industry-announces-major-investment-for-quantum-research/",
+     "quote": "Develop a comprehensive assessment with public input on the potential for new nuclear power plants",
+     "status": "fetched"
+    },
+    {
+     "label": "American Nuclear Society Nuclear Newswire — California bills consider new nuclear power plant and plan for the future of fusion (2026-10-02)",
+     "url": "https://www.ans.org/news/article-8456/california-bills-consider-new-nuclear-power-plant-and-plan-for-the-future-of-fusion/",
+     "quote": "prepare an assessment of the potential role for advanced nuclear technologies in the state by January 1, 2028",
+     "status": "fetched"
+    }
+   ],
+   "review": "Main session 2026-12-18: deadline confirmed as January 1, 2028 on the ANS page (curl); the governor's page (headless Playwright) carries the comprehensive-assessment line. The agent's 'sources disagree on the deadline' sentence was dropped, and the moratorium sentence now says what the ANS page says (the introduced version's moratorium clarification), not that the law leaves it untouched."
   }
  ]
 }

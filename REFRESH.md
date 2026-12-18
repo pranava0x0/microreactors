@@ -421,3 +421,9 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   Also: the politics lane flagged FERC EL25-49's `status: proposed` though the row's mechanism already describes both orders;
   the status enum has no value for "ordered, compliance tariff pending", so it stays an editorial call, not a correction.
 
+- **2026-12-18: a design dropped as out of band can re-enter on another page's electric rating.** The 12-02 run dropped BlueCore's
+  BC-15 because ANS gave only 45 MWt; today the applications lane found WNN's July 2026 Port of Long Beach article stating
+  "BlueCore Energy's initial 10 MWe system", and it shipped as a ports application. An out-of-band verdict is about the page
+  read, not the company: keep dropped names in `web-leads.md`'s watch list, not the "do not file" list. Also: the politics lane
+  shipped "the sources disagree on the deadline, so confirm it against the chaptered text" inside a docket's `what_it_says`. An
+  agent's to-do note in shipped prose passes every gate; grep new records for "confirm", "verify" and "disagree" before integrating.

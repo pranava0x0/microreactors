@@ -1000,3 +1000,25 @@ authorization, and the 30 MW NVIDIA AI-factory exploration replacing "not re-che
 | vendors | 151K | 1 confirmation (antares 2028) | no |
 
 ~586K agent tokens for 1 news item, 1 confirmation and 1 hand correction.
+
+## 2026-12-18 daily refresh (even-day Friday: news, politics, applications, costs, ideas)
+
+Deploy check exit 0 (live site matches 2512151). Committed onto the rolling `refresh/2026-12-17` branch (PR #48, 1 day
+old, no merge). The watcher's 5 candidates and three main-session searches found no in-band event after 12-17 (NRC's
+R-50 Part 70 target date was today; no decision found). Deals and vendors were skipped (ran 12-17 on a quiet day, per the
+12-01 note); applications ran because news shipped since its 12-14 run; costs and ideas had not run since 12-08.
+Main session verified the BlueCore 10 MWe figure on the WNN page (curl), and rewrote the AB 2647 docket's prose: the
+agent had shipped "the sources disagree on the deadline, so confirm it against the chaptered text" inside `what_it_says`;
+the ANS page gives January 1, 2028, and the governor's page (headless Playwright) carries the assessment line. Dockets
+and Applications intro counts re-counted (23, 35). Gates: verify_quotes MISMATCH 0 (1177 cache-verified), 158 tests OK,
+uat_paths mean 1.69 (baseline).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 134K | 0 records | no |
+| applications | 177K | 1 application (Port of Long Beach / BlueCore 10 MWe, July 2026, missed until now) | yes |
+| politics | 166K | 1 docket (California AB 2647, signed 2026-09-30); prose fixed by hand | yes |
+| costs | 125K | 0 records | no |
+| ideas | 133K | 0 records | no |
+
+~735K agent tokens for 1 application and 1 docket, both gap-fills from months back.

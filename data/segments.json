@@ -1,7 +1,7 @@
 {
  "_meta": {
   "captured": "2026-10-18",
-  "what_this_is": "34 named projects and buyers outside the eight sector tabs: lunar and in-space power, a launch site, district and process heat, a port, broadcast data centres, an Arctic outpost, university research reactors, and data-center, mining, shipping and industrial buyers.",
+  "what_this_is": "35 named projects and buyers outside the eight sector tabs: lunar and in-space power, a launch site, district and process heat, two ports, broadcast data centres, an Arctic outpost, university research reactors, and data-center, mining, shipping and industrial buyers.",
   "method": "A search-seeded draft (data/research/2026-10-08-refresh/drafts/space-apps.json) rewritten against fetched pages by a second agent, then quote-checked offline. 19 of 23 distinct sources are cached and quote-checked offline; the rest sit on hosts that block scripts. The group is curated in that folder's integrate_segments.py.",
   "groups": [
    {
@@ -936,6 +936,28 @@
     }
    ],
    "group": "compute-industry"
+  },
+  {
+   "id": "port-of-long-beach-bluecore-smr",
+   "segment": "ports and cold-chain logistics",
+   "name": "Port of Long Beach and BlueCore Energy port SMR (MARAD memorandum of cooperation)",
+   "status": "proposed",
+   "power_class": "10 MWe initial system (BlueCore Energy)",
+   "timeline": "Memorandum of cooperation with MARAD signed, non-binding; reported by WNN 2026-07-27",
+   "sponsor": "Port of Long Beach; U.S. Maritime Administration (MARAD)",
+   "vendor": "BlueCore Energy",
+   "what_it_says": "The Port of Long Beach became the first US port to sign a non-binding memorandum of cooperation with the Maritime Administration on small modular reactors for commercial vessels and port use. BlueCore Energy, which holds a lease at the port, is developing an initial 10 MWe system that the developer says can power about 15,000 homes. The port CEO says future zero-emissions operations will require hundreds of megawatts; no price is published.",
+   "microreactor_read": "A 10 MWe block sits inside the 1-20 MW band, but the port agreement is a non-binding memorandum and the source names no berth load, site or price. The port's hundreds-of-megawatts ambition is above the band.",
+   "sources": [
+    {
+     "label": "World Nuclear News — First port signs up to US initiative on maritime SMRs (2026-07-27)",
+     "url": "https://world-nuclear-news.org/articles/first-port-signs-up-to-us-initiative-on-maritime-smrs",
+     "quote": "BlueCore Energy's initial 10 MWe system is being developed to power the equivalent of about 15,000 homes",
+     "status": "fetched"
+    }
+   ],
+   "group": "ports-sites",
+   "review": "Main session 2026-12-18: WNN page fetched by curl; the 10 MWe, 15,000 homes, non-binding and hundreds-of-megawatts statements are all on it. Segment and group set to the shipped ports row."
   }
  ]
 }
