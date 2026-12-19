@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "captured": "2026-12-17",
+    "captured": "2026-12-19",
     "what_this_is": "Dated events in the microreactor market, newest first. Each row says which instrument the event rests on.",
-    "binding_note": "68 of 132 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 64 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
+    "binding_note": "69 of 133 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 64 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
     "window": "2026-01-05 to 2026-12-17",
     "refresh": "New items come from watching six trade and government news feeds and SEC filings. Each one is read against its source document before it goes up, because a headline alone cannot tell a selection from a signed contract."
   },
@@ -28,12 +28,12 @@
       "count": 13
     },
     {
-      "id": "construction",
+      "id": "criticality",
       "count": 9
     },
     {
-      "id": "criticality",
-      "count": 8
+      "id": "construction",
+      "count": 9
     },
     {
       "id": "policy",
@@ -66,6 +66,34 @@
           "label": "POWER Magazine — Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI (2026-12-17)",
           "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
           "quote": "unrestricted operations within the reactor's approved safety basis",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "marvel-zero-power-criticality-inl-2026-12-17",
+      "date": "2026-12-17",
+      "headline": "DOE's MARVEL microreactor reaches zero-power criticality at INL",
+      "companies": [
+        "Idaho National Laboratory",
+        "U.S. Department of Energy"
+      ],
+      "category": "criticality",
+      "what_happened": "DOE says MARVEL reached zero-power criticality on December 17, 2026, at INL's Transient Reactor Test facility, in a dry configuration with no coolant circulating. MARVEL is a sodium-potassium-cooled test reactor designed for 85 kWt and fueled with HALEU.",
+      "why_it_matters": "MARVEL is DOE's test bed for researchers and industry, not a commercial unit. At 85 kWt it is far below the 1-20 MW class; the zero-power run checks the reactor physics models before higher-power operation.",
+      "binding": true,
+      "binding_note": "An achieved criticality is a completed test milestone. The run was zero-power and dry, so it is not power generation.",
+      "sources": [
+        {
+          "label": "U.S. Department of Energy, Office of Nuclear Energy: DOE's MARVEL Microreactor Achieves Criticality at Idaho National Laboratory (2026-12-18)",
+          "url": "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory",
+          "quote": "MARVEL achieved initial criticality in a dry configuration",
+          "status": "fetched"
+        },
+        {
+          "label": "POWER Magazine: DOE's MARVEL Microreactor Achieves Criticality at INL After Six Years of Development (2026-12-19)",
+          "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
+          "quote": "Additional fuel was loaded before MARVEL achieved criticality on Dec. 17.",
           "status": "fetched"
         }
       ]

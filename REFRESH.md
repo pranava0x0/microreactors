@@ -427,3 +427,10 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   read, not the company: keep dropped names in `web-leads.md`'s watch list, not the "do not file" list. Also: the politics lane
   shipped "the sources disagree on the deadline, so confirm it against the chaptered text" inside a docket's `what_it_says`. An
   agent's to-do note in shipped prose passes every gate; grep new records for "confirm", "verify" and "disagree" before integrating.
+
+- **2026-12-19: a vendor's criticality changes a count on another file's row, and nothing flags it.** The 12-16 run shipped Radiant's
+  Kaleidos criticality and corrected the radiant and dome rows, but the DOE pilot row kept "Five critical" and
+  `reactors_critical_2026: 5` (which feeds a Home headline figure) for three days, until the deals lane read DOE's "sixth
+  DOE-authorized advanced reactor". When news ships a criticality, update `doe-pilot` (status, timeline, count) in the same run.
+  Also, the vendors lane reported a Unity date conflict in the news row; the conflict was in `doe-pilot`'s timeline (07-01
+  announcement vs 06-30 criticality). Grep every file for the date before deciding which copy is wrong.

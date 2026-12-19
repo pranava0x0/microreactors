@@ -1022,3 +1022,25 @@ uat_paths mean 1.69 (baseline).
 | ideas | 133K | 0 records | no |
 
 ~735K agent tokens for 1 application and 1 docket, both gap-fills from months back.
+
+## 2026-12-19 daily refresh (odd-day Saturday: news, politics, deals, vendors)
+
+Deploy check exit 0 (live site matches 2512151). Committed onto the rolling `refresh/2026-12-17` branch (PR #48, 2 days
+old, no merge). The watcher surfaced DOE-NE's MARVEL criticality release (12-18), the day's only in-band event; two
+main-session searches found no NRC decision on Radiant's R-50 Part 70 license (target was 12-18). Main session rewrote
+the MARVEL item's prose (the agent called the zero-power run a "licensing test"; DOE says it validates reactor physics),
+updated the `inl-marvel-desalination` segment timeline, and hand-applied the DOE pilot row beyond the spliced status:
+timeline adds Radiant (DOE's "sixth DOE-authorized advanced reactor", 12-16), `reactors_critical_2026` 5 -> 6, and
+Deployable Unity's date 07-01 -> 06-30 (criticality per POWER; 07-01 is the announcement, as the news row already says).
+Pennsylvania Act 37 (HB 2017; micro reactor definitions and fee structure) surfaced in the politics lane's notes; the
+sponsor's release confirms it, but its signing date and enacted definition need the enacted text, so it is left as a lead.
+Gates: verify_quotes MISMATCH 0 (1184 cache-verified), 158 tests OK, uat_paths mean 1.69 (baseline).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 136K | 1 news item (MARVEL zero-power criticality, 12-17); prose fixed by hand | yes |
+| politics | 153K | 0 records (named PA Act 37 as out of window) | partly |
+| deals | 151K | 1 correction (DOE pilot five -> six critical), 2 confirmations | yes |
+| vendors | 152K | 1 correction (eVinci NCERC zero-power testing done Aug 2026) | yes |
+
+~592K agent tokens for 1 news item and 2 corrections.
