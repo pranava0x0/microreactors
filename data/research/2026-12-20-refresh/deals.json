@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "captured": "2026-12-20",
+    "agent": "deals",
+    "scope": "Deals tab: Type G checks on shipped opportunities rows (not recently-checked, not dome/canada-src/doe-pilot/janus/nano-supermicro); Type N items for buyer deals dated after 2026-12-17 not in skip/news.json.",
+    "angles_run": [
+      "eielson-oklo NOITA status (no contract found; NOITA date consistent with shipped row)",
+      "uk-lastenergy Llynfi timeline (fetched WNN 2025-02-17 and 2025-07-29: first unit 2027 target, site licence decision by Dec 2027; shipped 'target online 2030' not contradicted by a dated 2026 source, no check written)",
+      "anpi-jbsa Antares order status (selection only; no committed unit order found)",
+      "oklo-switch master agreement (no 2026 binding PPA found; FY2025 10-K still describes non-binding framework; no fetched 2026 page, no check)",
+      "buyer PPA/MOU/LOI sweep dated 2026-12-18 onward (none found)",
+      "aalo / valar / deployable / eVinci customer agreements (none dated after 2026-12-17)",
+      "radiant customer agreement sweep (none dated after 2026-12-17)",
+      "janus site agreements (Aug 26 2026 announcement only; no December change)",
+      "GridMarket-Deployable (2026-07-07, pre-window; not an item)",
+      "Tract-X-energy (2026-12-16, pre-window and SMR-class; not an item)"
+    ],
+    "absences": [
+      "No buyer deal (PPA, MOU, LOI, contract, site selection) found dated 2026-12-18 or later for microreactors in the 1-20 MW class.",
+      "Eielson (Oklo NOITA): no signed 30-year contract found; no fetched page dated within 60 days, so no confirmed check written.",
+      "Last Energy UK (uk-lastenergy): company target for first unit in 2027 (WNN 2025-02-17) and site licence decision by December 2027 (WNN 2025-07-29) conflict with shipped 'Target online 2030'; the only fetched sources are older than the shipped row and no 2026 primary source was found, so no correction written.",
+      "Oklo-Switch (oklo-switch): no 2026 binding power agreement found; status not verified beyond the FY2025 10-K excerpt, which was not fetched.",
+      "ANPI selections (anpi-jbsa, anpi-buckley, anpi-malmstrom): no contract or order announcement found after April 2026.",
+      "Equinix-Radiant, texas-backup, jp-kr-moc, ianc, romania-nuscale: not checked (equinix-radiant and romania-nuscale and texas-backup are on the settled-readings list; ianc and jp-kr-moc had no new trigger found).",
+      "Budget: about 11 web searches and 2 fetches used of the ~25/20 quota; checks were prioritised by change likelihood and stopped after two consecutive angles surfaced nothing new."
+    ]
+  },
+  "checks": [],
+  "items": []
+}

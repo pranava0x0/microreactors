@@ -1,0 +1,61 @@
+{
+  "_meta": {
+    "captured": "2026-12-19",
+    "agent": "news",
+    "scope": "News tab Type N items: 1-20 MW microreactor market, events after 2026-12-17, then any gap in the prior 60 days (2026-10-20 to 2026-12-17). Starts from skip/candidates.json, then open search.",
+    "angles_run": [
+      "skip/candidates.json triage (MARVEL, X-energy Amazon-Vistra, Radiant DOME, Valar, TVO-Westinghouse, Uzbekistan Holtec/NuScale, Blykalla, Oklo-Lightbridge)",
+      "NRC Radiant R-50 Part 70 license decision (docket 70-7045)",
+      "Oklo news December 2026",
+      "Aalo, Valar, Last Energy announcements December 2026",
+      "Deep Fission, NANO Nuclear, Antares news December 2026",
+      "HALEU and TRISO fuel deliveries December 2026",
+      "Westinghouse eVinci news December 2026",
+      "World Nuclear News SMR and microreactor 18 December 2026",
+      "DOE Reactor Pilot Program criticality December 2026",
+      "Deployable Energy, Terrestrial Energy, Blue Energy December 2026",
+      "NANO Nuclear KRONOS December 2026",
+      "Last Energy PWR-20 Texas December 2026",
+      "SR-1 Freedom design decisions (NASA space reactor; out of band, not filed)"
+    ],
+    "absences": [
+      "Only one in-window event found (MARVEL). Searches for further 2026-12-17 to 2026-12-19 microreactor events from Aalo, Valar, Deep Fission, NANO Nuclear, Antares, Oklo, Last Energy, Deployable Energy, Terrestrial Energy, Blue Energy and Westinghouse returned no December 2026 items.",
+      "NRC decision on Radiant R-50 Part 70 license (docket 70-7045): NRC review target date was 2026-12-18; no decision found. Not filed (a target date is not an event).",
+      "World Nuclear News or ANS items dated 2026-12-18 could not be confirmed; the latest ANS listing seen is dated 2026-12-15.",
+      "Oklo-Lightbridge broadened collaboration (WNN 2026-12-17): the page names only the Groves Isotope Test Reactor and gives no reactor size, so no 1-20 MW tie. Not filed.",
+      "X-energy for Amazon-Vistra (Pennsylvania), TVO-Westinghouse ATLAS fuel contract, Uzbekistan Holtec/NuScale talks, Blykalla pre-licensing application, Kazakhstan US SMR feasibility (2026-12-14), and Wisconsin/Vermont former-plant SMR studies: large reactors or SMRs above 20 MW; not filed.",
+      "NASA SR-1 Freedom design decisions (ANS 2026-12-14): space reactor, not a 1-20 MW terrestrial buyer; not filed.",
+      "Radiant DOME criticality (2026-12-16), Valar Ward 250 unrestricted operations (2026-12-17) and Missouri S&T and NuScale MOU (2026-12-04): already shipped; not re-filed."
+    ]
+  },
+  "items": [
+    {
+      "id": "marvel-zero-power-criticality-inl-2026-12-17",
+      "date": "2026-12-17",
+      "headline": "DOE's MARVEL microreactor reaches zero-power criticality at INL",
+      "companies": [
+        "Idaho National Laboratory",
+        "U.S. Department of Energy"
+      ],
+      "category": "criticality",
+      "what_happened": "DOE says MARVEL reached zero-power criticality on December 17, 2026, at INL's Transient Reactor Test facility, in a dry configuration with no coolant circulating. MARVEL is a sodium-potassium-cooled test reactor designed for 85 kWt and fueled with HALEU.",
+      "why_it_matters": "MARVEL is DOE's test bed for researchers and industry, not a commercial unit. At 85 kWt it is far below the 1-20 MW class; the zero-power run checks the reactor physics models before higher-power operation.",
+      "binding": true,
+      "binding_note": "An achieved criticality is a completed test milestone. The run was zero-power and dry, so it is not power generation.",
+      "sources": [
+        {
+          "label": "U.S. Department of Energy, Office of Nuclear Energy: DOE's MARVEL Microreactor Achieves Criticality at Idaho National Laboratory (2026-12-18)",
+          "url": "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory",
+          "quote": "MARVEL achieved initial criticality in a dry configuration",
+          "status": "fetched"
+        },
+        {
+          "label": "POWER Magazine: DOE's MARVEL Microreactor Achieves Criticality at INL After Six Years of Development (2026-12-19)",
+          "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
+          "quote": "Additional fuel was loaded before MARVEL achieved criticality on Dec. 17.",
+          "status": "fetched"
+        }
+      ]
+    }
+  ]
+}

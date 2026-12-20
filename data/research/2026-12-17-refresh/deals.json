@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "captured": "2026-12-17",
+    "agent": "deals",
+    "scope": "Deals tab: Type G checks on shipped opportunities rows (janus, anpi-jbsa, anpi-buckley, anpi-malmstrom, anpi-eielson, doe-pilot, equinix-radiant, oklo-switch, nano-supermicro, uk-lastenergy) and Type N items for new buyer deals dated after 2026-12-16 absent from skip/news.json. canada-src and dome excluded per recently-checked.md.",
+    "angles_run": [
+      "Army Janus award status and site list (army.mil release 2026-08-26 fetched)",
+      "Air Force ANPI JBSA selection and 2028 deployment target (ANS 2026-04-23 and POWER 2026-04-23 fetched; jbsa.mil, af.mil and businesswire returned HTTP 403)",
+      "Air Force ANPI Buckley (Radiant) and Malmstrom (Westinghouse) status",
+      "Air Force ANPI Eielson NOITA status (DAF newsletter and FAQ, search summaries only)",
+      "DOE Reactor Pilot Program criticality count (DOE and ANS search summaries; sixth reactor not found)",
+      "Equinix-Radiant preorder status (search summaries only)",
+      "Oklo-Switch master power agreement and any binding PPA (search summaries only)",
+      "NANO Nuclear-Supermicro MOU status (search summaries only)",
+      "Last Energy DP World London Gateway status (search summaries only)",
+      "New buyer deals dated 2026-12-16 or later: PPA, MOU, LOI, data-center SMR agreements (5 searches, none dated after 2026-12-16 found)"
+    ],
+    "absences": [
+      "No checks written. Every shipped row checked was either corroborated by a fetched or search-summary source or had no contradicting source found, so no outdated, wrong or unsupported verdict met the bar.",
+      "anpi-jbsa timeline 'Deployment targeted 2028 or earlier' is supported by POWER 2026-04-23 (Antares: systems targeted for deployment by 2028 or earlier), so it was not flagged.",
+      "janus status: the Army 2026-08-26 release (fetched) confirms five vendors and five initial locations and says additional sites will be announced later. It does not state the nine-candidate count, the 'four unassigned' figure, or the up-to-$2.2bn ceiling; those came from search summaries only, so no check was written.",
+      "Janus: Radiant's up-to-$750M figure and the Janus $2.2bn ceiling are reported in trade press search summaries only, not in a fetched primary page.",
+      "anpi-jbsa, anpi-buckley, anpi-malmstrom and anpi-eielson primary pages (jbsa.mil, af.mil DAF release 4465439, businesswire 2026-04-22) returned HTTP 403 to WebFetch, so their status claims rest on trade-press summaries.",
+      "equinix-radiant: no December 2026 update found; the only coverage is from August 2025 (preorder and deposits, settled reading).",
+      "oklo-switch: no 2026 binding PPA found; master agreement still described as non-binding; no fetched 2026 source.",
+      "nano-supermicro: no advancement to a binding or joint deployment found; NANO company page dates the MOU to 2026-05-06 (search summary, not fetched).",
+      "uk-lastenergy: no 2026 site licence, binding contract or construction milestone found for DP World London Gateway; ONR aspiration for a site licence decision by December 2027 is from a 2025 search summary.",
+      "doe-pilot: no sixth DOE Reactor Pilot Program criticality found after Oklo Groves (2026-08-05, DOE 2026-08-06 release, search summary). Coverage stops in early August, so a later milestone could be missing.",
+      "Not a Deals-lane item: Oklo and Zeno Power americium-241 supply agreements announced 2026-12-07 (before the window, and a fuel supply contract rather than a microreactor buyer deal); Last Energy PPAs for 34 PWR-20 units in Poland and the UK (undated in the POWER article, which gives no year; not in window).",
+      "Items: no new buyer deal dated after 2026-12-16 was found in five searches. The Missouri S&T and NuScale MOU (2026-12-04) and the Texas TANDF awards are already shipped. The Radiant Kaleidos DOME criticality (2026-12-16) is a news-lane event and already shipped.",
+      "Budget used: 15 web searches and 8 fetches of the 20 allowed; 3 fetches were blocked (HTTP 403)."
+    ]
+  },
+  "checks": [],
+  "items": []
+}

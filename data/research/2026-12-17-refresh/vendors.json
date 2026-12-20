@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "captured": "2026-12-17",
+    "agent": "vendors",
+    "scope": "Vendors tab: Type G checks on shipped vendor rows (excluding radiant and valar-ward250); Type N items for vendor milestones dated after 2026-12-16 not in skip/news.json, including 1-20 MWe vendors outside the table.",
+    "angles_run": [
+      "Shipped rows antares, evinci, bwxt-banr, general-atomics-ga-tes, aalo-x, oklo-aurora: web search and primary-page fetch for dated milestones and delivery targets",
+      "Janus awardee delivery years and unit counts (POWER, fetched)",
+      "Antares Mark-1 / R1 timeline (ANS 2026-11-02, fetched)",
+      "Not-in-table 1-20 MWe vendors: Deployable Energy, Last Energy, Terra Innovatum, Steady Energy, Blue Energy, NANO Nuclear KRONOS/ZEUS",
+      "Generic sweep for microreactor fuel loading / criticality dated 2026-12-16 to 2026-12-17"
+    ],
+    "absences": [
+      "No vendor milestone dated after 2026-12-16 found for any shipped or table-absent 1-20 MWe vendor in this pass; searches returned no December 2026 items for Antares, Westinghouse, BWXT, Oklo, General Atomics, Aalo, Deployable Energy, Last Energy, Terra Innovatum, Steady Energy, NANO Nuclear.",
+      "Westinghouse eVinci: no primary page fetched for first_delivery_target or refuel interval (8 years); row left unchecked.",
+      "BWXT BANR: 'early 2030s' operation confirmed by POWER (2026-08-26, trade press, older than 60 days, not primary); no check written.",
+      "General Atomics GA-TES: mwe range (about 5 MWe, scalable to about 20 MWe) matched search summaries only; no fetched primary page; no check written.",
+      "Aalo-X: search summary said criticality unconfirmed, but the shipped 2026-07-04 POWER milestone is in the row; not re-checked.",
+      "Terra Innovatum: NRC Safety Evaluations 'late 2026' is a company projection from an undated release; not filed.",
+      "Steady Energy: first plant construction 2028 or 2029 per trade press; no dated event after 2026-12-16; not filed.",
+      "Antares Mark-1 full-power operation at INL in 2027 (ANS fetched 2026-11-02) is a future target absent from the shipped row; not filed as an item because it is undated as an event."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-antares-1",
+      "target": "antares",
+      "file": "vendors",
+      "claim": "2028 or earlier",
+      "verdict": "confirmed",
+      "evidence": "ANS, 2026-11-02: Antares plans to deploy multiple R1 units at Fort Bragg, with the first unit planned for a 2028 deployment. POWER (Janus Five article, 2026-08-26): Antares will deploy initial production units to U.S. military installations beginning in 2028.",
+      "sources": [
+        {
+          "label": "ANS — Antares, Last Energy, and Radiant hit DOE authorization milestones (2026-11-02)",
+          "url": "https://www.ans.org/news/2026-11-02/article-8549/antares-last-energy-and-radiant-hit-doe-authorization-milestones/",
+          "quote": "with the first unit planned for a 2028 deployment",
+          "status": "fetched"
+        },
+        {
+          "label": "POWER — The Janus Five: 20+ Commercial Nuclear Microreactors, Starting in 2028 (2026-08-26)",
+          "url": "https://www.powermag.com/the-janus-five-20-commercial-nuclear-microreactors-starting-in-2028/",
+          "quote": "deploy initial production units to U.S. military installations beginning in 2028",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "items": []
+}
