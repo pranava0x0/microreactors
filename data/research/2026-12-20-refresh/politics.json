@@ -1,0 +1,47 @@
+{
+  "_meta": {
+    "captured": "2026-12-20",
+    "agent": "politics",
+    "scope": "Rules and deal design tab: policy and regulation. Type G checks on shipped diesel/batteries/interconnection pathways and shipped dockets (excluding ferc-el25-49 and licensing); Type F dockets not already shipped, last 90 days; Type N policy/regulatory items after 2026-12-17.",
+    "angles_run": [
+      "FY2027 NDAA nuclear and microreactor provisions (House HASC Harrigan amendment; Senate S. 4784 calendar; no conference or enactment found)",
+      "FY2027 Energy and Water appropriations (House and Senate advanced-reactor funding; no enacted bill found)",
+      "State microreactor and SMR legislation, Dec 2026 (none found in window)",
+      "State PUC and SMR cost-recovery dockets, Oct to Dec 2026 (Louisiana fee vote postponed Aug 2026; Kentucky PSC 2025-00186 investigation order 2026-11-25, contents not readable)",
+      "NRC commission and staff actions, Dec 2026 (no Dec 18-19 release found)",
+      "Army and DoD microreactor policy (Janus selections Aug 2026 already shipped; no December policy action found)",
+      "DOE microreactor policy, Dec 2026 (Radiant DOME criticality 2026-12-16 already shipped; no policy directive found)",
+      "Texas Backup Power Package Program adopted rule (check of shipped diesel row)",
+      "California SB 978 status (check of shipped diesel row)"
+    ],
+    "absences": [
+      "California SB 978 status: leginfo, LegiScan and Digital Democracy returned HTTP 403 to WebFetch; the most recent status I could see is the May 14, 2026 'held in committee' entry from search summaries only. The shipped diesel row was not checked and no check was written.",
+      "Texas 16 TAC 25.513 adopted text: the Texas Register page returned HTTP 404 (both URL forms). The check relies on a trade-press article's sentence quoting the rule's fuel mix; the adopted rule text was not reached, so the exclusion of nuclear itself is not confirmed by a primary page.",
+      "FY2027 NDAA Indo-Pacific transportable microreactor program (Harrigan amendment, HASC June 2026): no conference report, final passage or signature found in window. Status unknown after the Dec 2 CRS update.",
+      "FY2027 Energy and Water appropriations: House committee bill (May 20, 2026) and Senate bill (July 2026 placeholder) differ on the amount moved to SMR and advanced-reactor demonstrations ($2.7B vs $1B per the summaries). No enacted text found.",
+      "Kentucky PSC Case 2025-00186 (investigation of nuclear energy, generation and storage): order of 2026-11-25 is an unreadable scanned PDF through WebFetch and no text extraction tool is available in this environment. Not written as a docket record because its microreactor content could not be read.",
+      "Louisiana PSC 'nuclear tariff' (20 cents a month on Entergy Louisiana, Cleco and SWEPCO bills for small-reactor studies): vote postponed in August 2026; no later outcome found. Outside the 90-day window as of the last report.",
+      "Virginia SCC Appalachian Power SMR cost-recovery petition: the utility was expected to file in mid-2026; no filing or order dated Oct to Dec 2026 found.",
+      "Dated in-window policy items (after 2026-12-17): none found with a fetched primary page. Searches on NRC releases, DOE directives, Army policy, state bills and PUC orders returned only pre-window items or undated pages.",
+      "Type F dockets in the last 90 days (since 2026-09-21): none found that name microreactors or SMRs and were verifiable on a fetched page. Shipped dockets already cover the New Jersey bills, Dominion, Ameren, Appalachian Power and California AB 2647."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-diesel-texas-tbpp-1",
+      "target": "Texas Backup Power Package Program excludes nuclear",
+      "file": "policy",
+      "claim": "fixes the technology mix to natural gas or propane generation, battery storage and solar",
+      "verdict": "confirmed",
+      "evidence": "A trade-press report (scttx.com) states the PUCT adopted the Texas Backup Power Package Program rule on May 7, 2026, and that the systems 'must include a combination of natural gas or propane generation, battery storage, and solar generation'. The article names no excluded technologies and does not mention nuclear. The adopted 16 TAC 25.513 text was not reached, so the shipped sentence 'Nuclear is not an eligible source' is not checked here.",
+      "sources": [
+        {
+          "label": "scttx.com — PUC of Texas Adopts Rule for Texas Backup Power Package Program (May 2026)",
+          "url": "https://scttx.com/node/50226",
+          "quote": "The systems must include a combination of natural gas or propane generation, battery storage, and solar generation",
+          "status": "fetched"
+        }
+      ]
+    }
+  ]
+}

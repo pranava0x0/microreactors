@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "captured": "2026-12-20",
+    "agent": "vendors",
+    "scope": "Vendors tab: Type G checks on shipped vendor rows (excluding radiant, antares, valar-ward250, evinci) and Type N items for vendor milestones dated after 2026-12-17 not in skip/news.json, including non-table 1-20 MWe designs.",
+    "angles_run": [
+      "Aalo-X demonstration plant construction and licensing status (2 searches)",
+      "BWXT BANR Fort Campbell Janus status (1 search)",
+      "General Atomics GA-TES Fort Hood Janus status, plus Army Janus announcement fetch (1 search, 1 fetch)",
+      "Oklo Aurora-INL milestone after 2026-12-17 (1 search)",
+      "Deployable Energy Unity / DOME (1 search)",
+      "Last Energy PWR-5 Texas A&M-RELLIS (1 search)",
+      "Natura MSR-1 Abilene (1 search)",
+      "Blue Energy (1 search; shipped design is a 300 MWe BWRX-300 class plant, out of band)",
+      "Terra Innovatum SOLO NRC review (1 search)",
+      "Steady Energy (1 search; no matching vendor found)",
+      "NANO Nuclear ZEUS (1 search)",
+      "Generic December 18-19 2026 microreactor criticality and fuel-load sweep (1 search; only MARVEL and Radiant, both shipped)"
+    ],
+    "absences": [
+      "No vendor milestone dated after 2026-12-17 was found for any in-band (1-20 MWe) design. Searches for Aalo, BWXT, General Atomics, Oklo, Deployable Energy, Last Energy, Natura, Terra Innovatum, NANO Nuclear and a generic 18-19 December sweep returned nothing dated after 2026-12-17 beyond the shipped Radiant and MARVEL events.",
+      "Steady Energy: no 2026 news found; search results pointed to NANO Nuclear's LOKI design instead. Not treated as a vendor record.",
+      "Blue Energy: a 2026-12-09 Texas award of $110 million appears only in a directory profile (secondary source) and concerns a BWRX-300 class plant, so it is out of the 1-20 MWe band and was not filed.",
+      "Aalo-X: an NRC letter dated around 2026-12-08 (ML26342A077) says the NRC staff understands Aalo intends to seek an NRC license for Aalo-X. The PDF could not be read through WebFetch (compressed binary), so no verdict was written; the shipped 'construction and licensing in 2027' text was not checked against it. The letter is also dated before the 2026-12-17 cutoff.",
+      "Aalo-X: a search summary says the Aalo-X reactor completes at the end of 2026. Snippet-only and contradictory, so not filed.",
+      "BWXT BANR: searches found no December 2026 news. Coverage through October 2026 says construction is targeted for 2028 and operation for the early 2030s, which matches the shipped 'early 2030s' target, so no check was written.",
+      "General Atomics GA-TES: the Army's 2026-08-26 release (fetched) gives no vendor-specific date or MWe. The program-level September 2028 target is not vendor-specific, so the shipped 'Not published' first_delivery_target was left unchanged.",
+      "Oklo Aurora: no Aurora-INL milestone dated after 2026-12-17 found; the shipped 2026-06-11 and 2026-08-05 milestones are consistent with the coverage found. Aurora is 75 MWe and out of band in any case.",
+      "Last Energy PWR-5: the most recent status found was the DOE PDSA approval; no criticality or December 2026 report found, so no check or item was written.",
+      "Deployable Energy: the DOME selection for 2027 is dated 2026-09-30 to 2026-10-07, before the cutoff. The search also surfaced a 2026-07-01 criticality, already dated before the cutoff.",
+      "Budget used: 13 web searches and 2 fetches (one fetch of an NRC PDF failed as binary). No checks written: none of the four eligible shipped rows showed a fetched change."
+    ]
+  },
+  "checks": [],
+  "items": []
+}

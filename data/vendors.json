@@ -114,6 +114,17 @@
           }
         },
         {
+          "date": "2026-12-14",
+          "status": "done",
+          "label": "Raised a $465M Series D at a $4B post-money valuation, led by Paradigm, mixing equity and debt (split not disclosed)",
+          "source": {
+            "label": "SatNews — Antares Nuclear raises $465 million Series D at $4 billion valuation (2026-12-15)",
+            "url": "https://satnews.com/2026/12/15/antares-nuclear-raises-465-million-series-d-at-4-billion-valuation/",
+            "quote": "has raised $465 million in a Series D financing round led by Paradigm",
+            "status": "fetched"
+          }
+        },
+        {
           "date": "2026-08-26",
           "status": "done",
           "label": "Selected for the Army's Janus programme at Fort Bragg, NC, to own, build and operate three R1 units. Antares declined to disclose the contract value.",
@@ -320,7 +331,7 @@
       "transport": "Transportable, factory-built",
       "anpi_site": "Malmstrom Air Force Base, MT",
       "janus_site": "Fort Drum, NY (via Westinghouse Government Services)",
-      "test_reactor": "Scaled 3 MWt heat-pipe nuclear test reactor conditionally selected for INL DOME on 2025-07-01 (2027 slot); Westinghouse told NRIC about two months later it would not take the slot, and Deployable Energy now holds it. Zero-power criticality testing moved to NCERC in Nevada; a return to DOME waits on a new NRIC application round in 2027",
+      "test_reactor": "Scaled 3 MWt heat-pipe nuclear test reactor conditionally selected for INL DOME on 2025-07-01 (2027 slot); Westinghouse told NRIC about two months later it would not take the slot, and Deployable Energy now holds it. Zero-power criticality done at NCERC, Nevada, Aug 2026; a return to DOME waits on a new NRIC application round in 2027",
       "commercial": "First-customer SRC pilot (CA$80M, target 2029) cancelled by Westinghouse in fall 2025 — eVinci refocused on space, defense and government applications. Penn State FRONTIER: NRC notice of intent (letter dated 2025-02-17, submitted 2025-02-28) to apply for a construction permit for a 15 MWt eVinci-based research reactor at University Park, PA.",
       "notes": "The only one of the three with a published site-footprint figure — designed to produce 5 MWe on sites as small as two acres. Delivers 24/7 for eight-plus years without refueling. Westinghouse Government Services was selected for the Army's Janus program at Fort Drum, NY on 2026-08-26. Neither the contract value nor the unit count was disclosed.",
       "sources": [
@@ -384,6 +395,18 @@
         {
           "label": "Nuclear Engineering International — NUB to begin full-power DOME testing (2026-10-05)",
           "url": "https://www.neimagazine.com/news/nub-to-begin-full-power-dome-testing/"
+        },
+        {
+          "label": "Westinghouse — eVinci Microreactor Achieves Zero-Power Criticality",
+          "url": "https://info.westinghousenuclear.com/news/westinghouse-evinci-microreactor-achieves-zero-power-criticality",
+          "quote": "on August 24, 2026 at 10:39 a.m. PT.",
+          "status": "fetched"
+        },
+        {
+          "label": "DOE Office of Nuclear Energy — Westinghouse eVinci Microreactor Achieves Criticality Milestone",
+          "url": "https://www.energy.gov/ne/articles/westinghouse-evinci-microreactor-achieves-criticality-milestone",
+          "quote": "On September 3, 2026, the eVinci test reached criticality at 663 degrees Celsius.",
+          "status": "fetched"
         }
       ],
       "gaps": [
@@ -572,7 +595,7 @@
       "mwe_label": "Research reactor; 100 kWt design, zero-power criticality June 2026 and 10 kWt output on June 22; a DOE NEPA record describes a 250 kWt proposed facility",
       "first_delivery_target": "Not published",
       "first_delivery_year": null,
-      "notes": "Ward 250 reached zero-power criticality in Utah. Valar later filed an initial BLM application for a campus near Price, UT (Project Beehive: 456 reactors, 9.6 GW per NPR-reported documents); the BLM has not approved it, but Utah's Trust Lands Administration Board approved a lease of more than 640 acres of state trust land in Carbon County on Sept. 17, 2026. The Nvidia 30 MW claim was not re-checked.",
+      "notes": "Ward 250 reached zero-power criticality in Utah on 2026-06-18 and generated electricity on 2026-07-01. On 2026-12-17 Valar said DOE had authorized unrestricted operations within the reactor's approved safety basis after power testing; it has not said which restrictions that lifts. Valar later filed an initial BLM application for a campus near Price, UT (Project Beehive: 456 reactors, 9.6 GW per NPR-reported documents); the BLM has not approved it, but Utah's Trust Lands Administration Board approved a lease of more than 640 acres of state trust land in Carbon County on Sept. 17, 2026. POWER (2026-12-17) reports Valar and NVIDIA are exploring a 30 MW waterless AI factory in Utah; no agreement is published.",
       "sources": [
         {
           "label": "ANS — Reactor Pilot Program status",
@@ -595,6 +618,12 @@
           "url": "https://www.ans.org/news/2026-06-22/article-8136/valars-ward-250-reaches-criticality-in-utah/",
           "quote": "Valar is now proceeding with a planned power ascension",
           "status": "fetched"
+        },
+        {
+          "label": "POWER — Valar Atomics secures DOE clearance for unrestricted reactor operations (2026-12-17)",
+          "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
+          "quote": "authorization to conduct unrestricted operations within the reactor",
+          "status": "fetched"
         }
       ],
       "gaps": [
@@ -610,6 +639,30 @@
           "source": {
             "label": "ANS — Reactor Pilot Program status",
             "url": "https://www.ans.org/news/2026-07-02/article-8178/the-deadline-arrives-checking-in-on-the-reactor-pilot-program/",
+            "status": "fetched"
+          }
+        },
+        {
+          "date": "2026-07-01",
+          "status": "done",
+          "unit": "Ward 250",
+          "label": "Ward 250 generated its first electricity",
+          "source": {
+            "label": "POWER — Valar Atomics secures DOE clearance for unrestricted reactor operations (2026-12-17)",
+            "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
+            "quote": "generated electricity on July 1",
+            "status": "fetched"
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "status": "done",
+          "unit": "Ward 250",
+          "label": "DOE authorized unrestricted operations within the approved safety basis",
+          "source": {
+            "label": "POWER — Valar Atomics secures DOE clearance for unrestricted reactor operations (2026-12-17)",
+            "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
+            "quote": "authorization to conduct unrestricted operations within the reactor",
             "status": "fetched"
           }
         }

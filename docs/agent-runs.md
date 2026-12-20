@@ -982,3 +982,84 @@ handled, has shipped since). Gates: verify_quotes MISMATCH 0 (1169 cache-verifie
 | vendors | 150K | 0 records | no |
 
 ~592K agent tokens for 1 news item and 2 hand corrections.
+
+## 2026-12-17 daily refresh (odd-day Thursday: news, politics, deals, vendors)
+
+Deploy check exit 0 (live site matches 2512151). No open refresh PR (#47 merged 12-16), so this run opened
+`refresh/2026-12-17`. The RSS watcher caught POWER's same-day report that DOE authorized Valar's Ward 250 for
+unrestricted operations within its approved safety basis; the main session read it in headless Playwright, cached it,
+filed it to the news lane and hand-updated the `valar-ward250` vendor row (first electricity 2026-07-01, the 12-17
+authorization, and the 30 MW NVIDIA AI-factory exploration replacing "not re-checked"). Gates: verify_quotes MISMATCH 0
+(1174 cache-verified), 158 tests OK, uat_paths mean 1.69 (baseline).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 128K | 1 news item (Valar unrestricted operations); one overstated clause fixed by hand | yes |
+| politics | 160K | 0 records; flagged FERC EL25-49 `status: proposed` (left as an editorial call) | no |
+| deals | 147K | 0 records | no |
+| vendors | 151K | 1 confirmation (antares 2028) | no |
+
+~586K agent tokens for 1 news item, 1 confirmation and 1 hand correction.
+
+## 2026-12-18 daily refresh (even-day Friday: news, politics, applications, costs, ideas)
+
+Deploy check exit 0 (live site matches 2512151). Committed onto the rolling `refresh/2026-12-17` branch (PR #48, 1 day
+old, no merge). The watcher's 5 candidates and three main-session searches found no in-band event after 12-17 (NRC's
+R-50 Part 70 target date was today; no decision found). Deals and vendors were skipped (ran 12-17 on a quiet day, per the
+12-01 note); applications ran because news shipped since its 12-14 run; costs and ideas had not run since 12-08.
+Main session verified the BlueCore 10 MWe figure on the WNN page (curl), and rewrote the AB 2647 docket's prose: the
+agent had shipped "the sources disagree on the deadline, so confirm it against the chaptered text" inside `what_it_says`;
+the ANS page gives January 1, 2028, and the governor's page (headless Playwright) carries the assessment line. Dockets
+and Applications intro counts re-counted (23, 35). Gates: verify_quotes MISMATCH 0 (1177 cache-verified), 158 tests OK,
+uat_paths mean 1.69 (baseline).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 134K | 0 records | no |
+| applications | 177K | 1 application (Port of Long Beach / BlueCore 10 MWe, July 2026, missed until now) | yes |
+| politics | 166K | 1 docket (California AB 2647, signed 2026-09-30); prose fixed by hand | yes |
+| costs | 125K | 0 records | no |
+| ideas | 133K | 0 records | no |
+
+~735K agent tokens for 1 application and 1 docket, both gap-fills from months back.
+
+## 2026-12-19 daily refresh (odd-day Saturday: news, politics, deals, vendors)
+
+Deploy check exit 0 (live site matches 2512151). Committed onto the rolling `refresh/2026-12-17` branch (PR #48, 2 days
+old, no merge). The watcher surfaced DOE-NE's MARVEL criticality release (12-18), the day's only in-band event; two
+main-session searches found no NRC decision on Radiant's R-50 Part 70 license (target was 12-18). Main session rewrote
+the MARVEL item's prose (the agent called the zero-power run a "licensing test"; DOE says it validates reactor physics),
+updated the `inl-marvel-desalination` segment timeline, and hand-applied the DOE pilot row beyond the spliced status:
+timeline adds Radiant (DOE's "sixth DOE-authorized advanced reactor", 12-16), `reactors_critical_2026` 5 -> 6, and
+Deployable Unity's date 07-01 -> 06-30 (criticality per POWER; 07-01 is the announcement, as the news row already says).
+Pennsylvania Act 37 (HB 2017; micro reactor definitions and fee structure) surfaced in the politics lane's notes; the
+sponsor's release confirms it, but its signing date and enacted definition need the enacted text, so it is left as a lead.
+Gates: verify_quotes MISMATCH 0 (1184 cache-verified), 158 tests OK, uat_paths mean 1.69 (baseline).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 136K | 1 news item (MARVEL zero-power criticality, 12-17); prose fixed by hand | yes |
+| politics | 153K | 0 records (named PA Act 37 as out of window) | partly |
+| deals | 151K | 1 correction (DOE pilot five -> six critical), 2 confirmations | yes |
+| vendors | 152K | 1 correction (eVinci NCERC zero-power testing done Aug 2026) | yes |
+
+~592K agent tokens for 1 news item and 2 corrections.
+
+## 2026-12-20 daily refresh (even-day Sunday: news, politics, deals, vendors)
+
+Deploy check exit 0 (live site matches 2512151). Committed onto `refresh/2026-12-17` (PR #48). Costs and ideas skipped
+(weekend rule); applications skipped because the only news since its 12-18 run (MARVEL) was already applied to its segment
+row. Three main-session searches found no new event and no NRC decision on Radiant's R-50 license. The news lane found
+Antares's $465M Series D (announced 2026-12-14), missed by the watcher and by every run since. The main session read both
+pages by curl, dropped the agent's "three R1 units at Fort Bragg" (on neither page), rewrote why_it_matters from SatNews's
+dated steps, and added a Series D milestone to the antares vendor row. Gates: verify_quotes MISMATCH 0 (1187 cache-verified),
+158 tests OK, uat_paths mean 1.69 (baseline).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 156K | 1 news item (Antares Series D); prose fixed by hand | yes |
+| politics | 152K | 1 confirmation (TBPP fuel mix) | partly |
+| deals | 131K | 0 records | no |
+| vendors | 140K | 0 records | no |
+
+~579K agent tokens for 1 news item and 1 confirmation.

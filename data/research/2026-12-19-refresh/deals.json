@@ -1,0 +1,81 @@
+{
+  "_meta": {
+    "captured": "2026-12-19",
+    "agent": "deals",
+    "scope": "Deals tab: Type G checks on shipped opportunities (Janus, ANPI, DOE Reactor Pilot, Equinix-Radiant, Oklo-Switch, NANO, Last Energy); Type N items for buyer deals dated after 2026-12-17 not in skip/news.json. Excluded per brief: canada-src, dome.",
+    "angles_run": [
+      "Army Janus site and vendor status",
+      "Air Force ANPI selections and contract status (Buckley, JBSA, Malmstrom)",
+      "Eielson NOITA status (primary AF page returned 403)",
+      "DOE Reactor Pilot Program criticality count",
+      "Equinix-Radiant order status",
+      "Oklo-Switch master power agreement status",
+      "NANO Nuclear x Supermicro MOU",
+      "Last Energy Llynfi site licence and Thames Freeport",
+      "New buyer deals after 2026-12-17: generic PPA/LOI/MOU/site searches, Oklo, Last Energy, Deep Fission, Terra Innovatum, Valar, Aalo, Deployable, data-center deals"
+    ],
+    "absences": [
+      "Items: no buyer deal dated after 2026-12-17 found in any angle searched; nothing written to items.",
+      "Oklo-Zeno Power americium-241 supply contracts (announced 2026-12-07) fall before the window and are isotope supply for space batteries, not a 1-20 MW buyer deal; not filed.",
+      "Eielson (id eielson, NOITA): the Air Force page returned HTTP 403 to WebFetch, and search summaries give three different NOITA dates (May 2026, 2026-06-11, 2026-08-31). No check written; the shipped 2025-06-11 date is unverified by a fetched page.",
+      "Oklo-Switch: no 2026 source found naming a binding Switch PPA; Oklo's Q1 2026 release was not read in full. Shipped binding=false not contested.",
+      "Equinix-Radiant: no 2026 update on the 20-unit order, delivery schedule or site found; the shipped row stands unchanged.",
+      "ANPI Buckley, JBSA and Malmstrom: no contract award, dollar value or site order found after the 2026-04-22 selections; shipped Selected status holds.",
+      "Last Energy Llynfi (Wales): no site licence decision found; ONR/WNN target is a site licence decision by December 2027. No shipped claim contradicted.",
+      "Deployable Energy (Unity, DOE pilot): no 2026 results found in search.",
+      "DOE pilot row field reactors_critical_2026 (value 5) and the timeline text 'five critical as of this research' are also stale after Radiant's criticality; the check corrects only the status field. Main session should update the other two.",
+      "Source-level: the DOE criticality page was read via WebFetch; the quoted sentence is the fetch output's quotation, not independently re-read against raw bytes."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-doe-pilot-1",
+      "target": "doe-pilot",
+      "file": "opportunities",
+      "claim": "Five critical, others in safety review",
+      "verdict": "outdated",
+      "evidence": "DOE Office of Nuclear Energy release dated December 16, 2026, on Radiant's Kaleidos zero-power criticality at INL's DOME, says the achievement is the sixth DOE-authorized advanced reactor to reach criticality.",
+      "correction": "Six critical, others in safety review",
+      "sources": [
+        {
+          "label": "DOE Office of Nuclear Energy — Radiant microreactor achieves criticality (2026-12-16)",
+          "url": "https://www.energy.gov/node/4861947",
+          "quote": "The achievement marks the sixth DOE-authorized advanced reactor to achieve the criticality milestone.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "check-janus-1",
+      "target": "janus",
+      "file": "opportunities",
+      "claim": "Five vendors selected for five named bases on 2026-08-26, up to $2.2bn across FY2027-FY2031 under milestone-based Other Transactions agreements the Army says it is negotiating; four of the nine candidate sites are still unassigned",
+      "verdict": "confirmed",
+      "evidence": "Army article dated August 26, 2026 names five vendors and bases (Antares at Fort Bragg, BWXT at Fort Campbell, General Atomics at Fort Hood, Radiant at Fort Benning, Westinghouse Government Services at Fort Drum), describes selections for negotiation, and gives up to a combined $2.2 billion paid on milestones across FY2027-2031. Five of the nine November 2025 candidate sites are named, so four remain unassigned.",
+      "sources": [
+        {
+          "label": "U.S. Army — Army reaches agreement with private industry for nuclear micro-reactors (2026-08-26)",
+          "url": "https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors",
+          "quote": "the Army down-selected potential industry awardees for negotiation of Other Transactions Authority-based agreements",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "check-nano-supermicro-1",
+      "target": "nano-supermicro",
+      "file": "opportunities",
+      "claim": "MOU signed May 2026",
+      "verdict": "confirmed",
+      "evidence": "NANO Nuclear release dated May 6, 2026 announces a Memorandum of Understanding with Super Micro Computer, Inc., and states the MOU is non-binding and establishes a foundation for future definitive agreements.",
+      "sources": [
+        {
+          "label": "NANO Nuclear — NANO Nuclear Signs Strategic MOU with Supermicro (2026-05-06)",
+          "url": "https://nanonuclearenergy.com/nano-nuclear-signs-strategic-mou-with-supermicro-to-power-the-next-generation-of-ai-data-centers-with-advanced-nuclear-energy/",
+          "quote": "today announced it has entered into a Memorandum of Understanding (MOU) with Super Micro Computer, Inc.",
+          "status": "fetched"
+        }
+      ]
+    }
+  ]
+}
