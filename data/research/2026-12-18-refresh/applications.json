@@ -1,0 +1,69 @@
+{
+  "_meta": {
+    "captured": "2026-12-18",
+    "agent": "applications",
+    "scope": "Applications tab: Type G checks on shipped segments and deployment_sites rows most likely to have changed; Type S new named buyer projects in segments the tab lacks or covers thinly; Type E regions only if new with a price and load number. Newest shipped news 2026-12-17. Lane excludes news, politics, deals, vendors, costs, ideas.",
+    "angles_run": [
+      "Type G: NASA/DOE lunar fission surface power (NASA release fetched; OSTP NSTM-3 via secondary coverage)",
+      "Type G: Penn State eVinci research reactor (NRC letter of intent status)",
+      "Type G: UIUC KRONOS MMR (Federal Register notice of 2026-04-21 fetched; NRC docketing schedule)",
+      "Type G: Steady Energy LDR-50 Helen Helsinki pilot (construction start)",
+      "Type G: Last Energy PWR-20 DP World London Gateway",
+      "Type G: Oklo and Wyoming Hyperscale Aspen Mountain LOI",
+      "Type G: Deep Fission and Endeavour 2 GW",
+      "Type G: Idaho Strategic Resources and Radiant Kaleidos MOU",
+      "Type G: Copper Valley Electric Association MMR, Valdez",
+      "Type G: Chalk River Global First Power MMR (CNSC status)",
+      "Type S: hospitals and disaster-recovery backup power",
+      "Type S: hydrogen and ammonia microreactors",
+      "Type S: remote mines and mine-site power",
+      "Type S: Alaska village microreactors",
+      "Type S: behind-the-meter AI data centers",
+      "Type S: ports, port electrification and maritime SMRs (WNN 2026-07-27 fetched)",
+      "Type E: Faroe Islands (no nuclear activity found; no price fetched; not filed)"
+    ],
+    "absences": [
+      "No Type G verdicts written. Most shipped rows checked (NASA FSP, UIUC KRONOS, Steady LDR-50, Penn State eVinci, Last Energy London Gateway, Oklo Wyoming, Deep Fission Endeavour, Idaho Strategic/Radiant, CVEA Valdez, Chalk River) showed no 2026 status change in search results or fetched pages. Most were checked from search summaries, not fetched pages, so a confirmed verdict would not meet the source rule.",
+      "UIUC KRONOS (shipped row uiuc-kronos-mmr): the timeline field says the construction permit application is dated 2026-03-27 and the what_it_says field says it was submitted on 31 March 2026. The Federal Register notice of 2026-04-21 (fetched) says 'The construction permit application is dated March 27, 2026.' No fetched source gives a 31 March submission date, so this row needs a reconciliation by the main session, not a check from this lane.",
+      "NASA FSP (shipped row nasa-doe-fsp-lunar): the shipped timeline says 'first quarter of fiscal 2030'. The fetched NASA release (2026-01-13, updated 2026-02-02) says 'a lunar surface reactor by 2030' and gives no fiscal quarter. The fiscal-quarter wording is not verified here.",
+      "OSTP National Initiative memo NSTM-3 (dated 2026-04-14): secondary coverage (ANS 2026-04-16, Power Magazine) says it directs NASA to develop a mid-power space reactor with a lunar fission surface power variant ready for launch by 2030, and one trade outlet says it halts and replaces the earlier lunar program. The PDF at whitehouse.gov could not be read by WebFetch (binary output), so the memo text is unverified. Not filed as a check.",
+      "Oklo and Wyoming Hyperscale (oklo-wyoming-hyperscale-aspen-mountain): no 2026 update found; the letter of intent is still described as non-binding; the 10-year vs 20-year PPA term is disputed across sources.",
+      "Idaho Strategic and Radiant (radiant-idaho-strategic-mine-pilot): no 2026 update found on any INL test or unit assigned to an Idaho Strategic site.",
+      "Copper Valley Electric Association Valdez MMR: no 2026 news found. The vendor's 2024 Chapter 11 is consistent with the shipped row but was not fetched.",
+      "Chalk River (chalk-river-mmr): CNSC project page lists the project as paused (staff halted work August 2024). No NANO Nuclear restart found.",
+      "Type S, hospitals: no 2026 microreactor hospital or medical-campus power agreement found in two searches.",
+      "Type S, hydrogen and ammonia: no 2026 project with a stated MWe found. An Ultra Safe Nuclear / Hyundai / SK ecoplant hydrogen hub MOU is undated in the results (the URL suggests 2023) and USNC is in Chapter 11, so it was not filed.",
+      "Type S, mines: the Seligdar Kyuchus gold project (RITM-200N SMR, at least 35 MW, supply agreement signed January 2022) is outside the 1-20 MW band and was not filed. No 2026 microreactor mine PPA found.",
+      "Type S, Alaska villages: no village microreactor project with a kW rating or diesel-replacement schedule found. Eielson is already shipped.",
+      "Type S, behind-the-meter data centers: Valar Atomics and Nvidia's 30 MW Utah pilot was found only in one secondary source (CryptoBriefing), not filed. Other 2026 items are already shipped or are letters of intent dated 2025.",
+      "Type E: no new region filed. Faroe Islands has diesel, hydro and wind but no nuclear activity in the results, and no fetched price, so it has no record.",
+      "No Type N items: no news event dated after 2026-12-17 was found in this lane's searches."
+    ]
+  },
+  "checks": [],
+  "applications": [
+    {
+      "id": "port-of-long-beach-bluecore-smr",
+      "segment": "ports and cold-chain logistics",
+      "name": "Port of Long Beach and BlueCore Energy port SMR (MARAD memorandum of cooperation)",
+      "status": "proposed",
+      "power_class": "10 MWe initial system (BlueCore Energy)",
+      "timeline": "Memorandum of cooperation with MARAD signed, non-binding; reported by WNN 2026-07-27",
+      "sponsor": "Port of Long Beach; U.S. Maritime Administration (MARAD)",
+      "vendor": "BlueCore Energy",
+      "what_it_says": "The Port of Long Beach became the first US port to sign a non-binding memorandum of cooperation with the Maritime Administration on small modular reactors for commercial vessels and port use. BlueCore Energy, which holds a lease at the port, is developing an initial 10 MWe system that the developer says can power about 15,000 homes. The port CEO says future zero-emissions operations will require hundreds of megawatts; no price is published.",
+      "microreactor_read": "A 10 MWe block sits inside the 1-20 MW band, but the port agreement is a non-binding memorandum and the source names no berth load, site or price. The port's hundreds-of-megawatts ambition is above the band.",
+      "sources": [
+        {
+          "label": "World Nuclear News — First port signs up to US initiative on maritime SMRs (2026-07-27)",
+          "url": "https://world-nuclear-news.org/articles/first-port-signs-up-to-us-initiative-on-maritime-smrs",
+          "quote": "BlueCore Energy's initial 10 MWe system is being developed to power the equivalent of about 15,000 homes",
+          "status": "fetched"
+        }
+      ],
+      "group": "ports-sites",
+      "review": "Main session 2026-12-18: WNN page fetched by curl; the 10 MWe, 15,000 homes, non-binding and hundreds-of-megawatts statements are all on it. Segment and group set to the shipped ports row."
+    }
+  ],
+  "regions": []
+}

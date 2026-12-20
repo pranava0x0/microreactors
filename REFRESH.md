@@ -415,3 +415,28 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   whose text never mentions the headline's subject, retry in Playwright before reaching for the browser pane. The same-day
   POWER item came through the RSS watcher, so the watcher can catch a milestone hours after it is announced.
 
+- **2026-12-17: a lane's "since July 1" is a continuity claim the page never made.** The news lane wrote that Ward 250 "has
+  generated electricity since July 1"; POWER says it "generated electricity on July 1" (first electricity), with nothing on
+  continuous output. Read "since <date>" in agent prose as a claim of uninterrupted state and check it against the page.
+  Also: the politics lane flagged FERC EL25-49's `status: proposed` though the row's mechanism already describes both orders;
+  the status enum has no value for "ordered, compliance tariff pending", so it stays an editorial call, not a correction.
+
+- **2026-12-18: a design dropped as out of band can re-enter on another page's electric rating.** The 12-02 run dropped BlueCore's
+  BC-15 because ANS gave only 45 MWt; today the applications lane found WNN's July 2026 Port of Long Beach article stating
+  "BlueCore Energy's initial 10 MWe system", and it shipped as a ports application. An out-of-band verdict is about the page
+  read, not the company: keep dropped names in `web-leads.md`'s watch list, not the "do not file" list. Also: the politics lane
+  shipped "the sources disagree on the deadline, so confirm it against the chaptered text" inside a docket's `what_it_says`. An
+  agent's to-do note in shipped prose passes every gate; grep new records for "confirm", "verify" and "disagree" before integrating.
+
+- **2026-12-19: a vendor's criticality changes a count on another file's row, and nothing flags it.** The 12-16 run shipped Radiant's
+  Kaleidos criticality and corrected the radiant and dome rows, but the DOE pilot row kept "Five critical" and
+  `reactors_critical_2026: 5` (which feeds a Home headline figure) for three days, until the deals lane read DOE's "sixth
+  DOE-authorized advanced reactor". When news ships a criticality, update `doe-pilot` (status, timeline, count) in the same run.
+  Also, the vendors lane reported a Unity date conflict in the news row; the conflict was in `doe-pilot`'s timeline (07-01
+  announcement vs 06-30 criticality). Grep every file for the date before deciding which copy is wrong.
+
+- **2026-12-20: a funding round reported only in trade press slipped past six runs and the watcher.** Antares's $465M Series D
+  (announced 12-14) surfaced only when the news lane searched by company; SatNews and TNW both curl cleanly. The lane also
+  wrote "the three R1 units it is to build at Fort Bragg" into why_it_matters from memory of the shipped Janus row: neither cited
+  page says it. Prose that restates a fact from another shipped row needs that row's source on this item, or it goes.
+  When news ships a vendor's funding round, add it as a milestone on the vendor row in the same run.

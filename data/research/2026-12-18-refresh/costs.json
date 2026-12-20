@@ -1,0 +1,23 @@
+{
+ "_meta": {
+  "captured": "2026-12-18",
+  "agent": "costs",
+  "scope": "Costs tab: Type G checks on shipped costs.json numbers and Type N items for dated fuel-supply or financing events after 2026-12-17 not in skip/news.json.",
+  "angles_run": [
+   "Alaska PCE base rate FY2027 (docket U-26-010) vs shipped displaced_alternatives Alaska band",
+   "DOE HALEU/LEU enrichment awards, Dec 2026",
+   "TRISO fuel supply contracts for microreactor developers, Dec 2026",
+   "DOE Office of Energy Dominance Financing / LPO loans for advanced reactor fuel, Dec 2026",
+   "HALEU deliveries (Centrus, Urenco, Orano), Dec 2026",
+   "OBBBA 45Y/48E nuclear construction-start deadline (incentives block)"
+  ],
+  "absences": [
+   "No DOE HALEU or enrichment award, TRISO supply contract, fuel-supply loan, or HALEU delivery dated after 2026-12-17 was found in the searches. The newest fuel items found were Centrus DOE contract (2026-07-06), Centrus 900 kg delivery to DOE (2026-09), and DOE EDF AP1000 and Constellation conditional loans (2026-06 and 2026-10); all are either already shipped or not in band.",
+   "Alaska PCE: the RCA notice for docket U-26-010 proposes a 22.11 cents/kWh base amount (up from 20.38). No final order was found. The shipped row already cites the 2026 notice, so no correction. A third-party listing gave a June 2, 2026 comment deadline; not confirmed against the RCA notice.",
+   "OBBBA nuclear 45Y/48E deadline: sources disagree on the exact cutoff (CRS and NASEO say end of 2033; ANS says 2032-2033). The Morgan Lewis fetch returned a model summary, not verbatim text, so the 'before 2034' wording could not be quote-verified and no check was written. Statute text (IRC 45Y/48E as amended by P.L. 119-21) was not fetched.",
+   "Not checked for lack of budget: HALEU per-kg prices and DOE allocation figures (no shipped number in the costs file names them); INL RPT-25-87273 'cost stops falling after 100' assumption; the diesel breakeven threshold paper (ScienceDirect S2210670723002317); the NBP 'published range' row."
+  ]
+ },
+ "checks": [],
+ "items": []
+}
