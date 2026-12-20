@@ -1044,3 +1044,22 @@ Gates: verify_quotes MISMATCH 0 (1184 cache-verified), 158 tests OK, uat_paths m
 | vendors | 152K | 1 correction (eVinci NCERC zero-power testing done Aug 2026) | yes |
 
 ~592K agent tokens for 1 news item and 2 corrections.
+
+## 2026-12-20 daily refresh (even-day Sunday: news, politics, deals, vendors)
+
+Deploy check exit 0 (live site matches 2512151). Committed onto `refresh/2026-12-17` (PR #48). Costs and ideas skipped
+(weekend rule); applications skipped because the only news since its 12-18 run (MARVEL) was already applied to its segment
+row. Three main-session searches found no new event and no NRC decision on Radiant's R-50 license. The news lane found
+Antares's $465M Series D (announced 2026-12-14), missed by the watcher and by every run since. The main session read both
+pages by curl, dropped the agent's "three R1 units at Fort Bragg" (on neither page), rewrote why_it_matters from SatNews's
+dated steps, and added a Series D milestone to the antares vendor row. Gates: verify_quotes MISMATCH 0 (1187 cache-verified),
+158 tests OK, uat_paths mean 1.69 (baseline).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 156K | 1 news item (Antares Series D); prose fixed by hand | yes |
+| politics | 152K | 1 confirmation (TBPP fuel mix) | partly |
+| deals | 131K | 0 records | no |
+| vendors | 140K | 0 records | no |
+
+~579K agent tokens for 1 news item and 1 confirmation.

@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "captured": "2026-12-19",
+    "captured": "2026-12-20",
     "what_this_is": "Dated events in the microreactor market, newest first. Each row says which instrument the event rests on.",
-    "binding_note": "69 of 133 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 64 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
+    "binding_note": "70 of 134 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 64 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
     "window": "2026-01-05 to 2026-12-17",
     "refresh": "New items come from watching six trade and government news feeds and SEC filings. Each one is read against its source document before it goes up, because a headline alone cannot tell a selection from a signed contract."
   },
@@ -25,7 +25,7 @@
     },
     {
       "id": "financing",
-      "count": 13
+      "count": 14
     },
     {
       "id": "criticality",
@@ -124,6 +124,34 @@
           "status": "fetched"
         }
       ]
+    },
+    {
+      "id": "antares-series-d-2026-12-14",
+      "date": "2026-12-14",
+      "headline": "Antares raises $465M Series D at $4B valuation",
+      "companies": [
+        "Antares"
+      ],
+      "category": "financing",
+      "what_happened": "Antares announced on Monday, 14 December 2026, that it has raised a $465 million Series D at a $4 billion post-money valuation, led by Paradigm. Trade reports say the round mixes equity and debt and the split was not disclosed. The company says the money will fund reactor fabrication, fuel supply readiness and testing ahead of milestones over the next two years.",
+      "why_it_matters": "Antares plans reactors of 100 kW to 1 MW, at or below the bottom of the 1-20 MW band. The money goes to fabrication, fuel supply and testing ahead of two dated steps: running Mark-1 for power at INL for about six months in 2027, and delivering a first reactor to Fort Bragg in September 2028. A buyer should watch whether those dates hold.",
+      "binding": true,
+      "binding_note": "Reported as raised, so a closed financing. The equity portion is not disclosed, so the $465 million total should not be read as all equity.",
+      "sources": [
+        {
+          "label": "SatNews — Antares Nuclear raises $465 million Series D at $4 billion valuation (2026-12-15)",
+          "url": "https://satnews.com/2026/12/15/antares-nuclear-raises-465-million-series-d-at-4-billion-valuation/",
+          "quote": "has raised $465 million in a Series D financing round",
+          "status": "fetched"
+        },
+        {
+          "label": "The Next Web — Antares raises $465mn at a $4bn valuation to build nuclear microreactors (2026-12-15)",
+          "url": "https://thenextweb.com/news/antares-465m-series-d-4bn-valuation-nuclear-reactors",
+          "quote": "Antares has raised a $465mn Series D at a $4bn post-money valuation, the company announced on Monday.",
+          "status": "fetched"
+        }
+      ],
+      "review": "Main session 2026-12-20: both pages read by curl. SatNews dates the announcement Dec. 14 and carries the fabrication/fuel/testing use of funds, the 2027 INL run and the September 2028 Fort Bragg delivery; TNW carries the 100 kW-1 MW range and that Antares declined to detail the equity/debt split. The agent's 'three R1 units at Fort Bragg' is on neither page and was dropped."
     },
     {
       "id": "hadron-north-charleston-hq-sc-incentives-2026-12-10",

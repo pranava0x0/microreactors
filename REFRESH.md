@@ -434,3 +434,9 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   DOE-authorized advanced reactor". When news ships a criticality, update `doe-pilot` (status, timeline, count) in the same run.
   Also, the vendors lane reported a Unity date conflict in the news row; the conflict was in `doe-pilot`'s timeline (07-01
   announcement vs 06-30 criticality). Grep every file for the date before deciding which copy is wrong.
+
+- **2026-12-20: a funding round reported only in trade press slipped past six runs and the watcher.** Antares's $465M Series D
+  (announced 12-14) surfaced only when the news lane searched by company; SatNews and TNW both curl cleanly. The lane also
+  wrote "the three R1 units it is to build at Fort Bragg" into why_it_matters from memory of the shipped Janus row: neither cited
+  page says it. Prose that restates a fact from another shipped row needs that row's source on this item, or it goes.
+  When news ships a vendor's funding round, add it as a milestone on the vendor row in the same run.
