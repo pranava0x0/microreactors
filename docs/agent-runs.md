@@ -1063,3 +1063,19 @@ dated steps, and added a Series D milestone to the antares vendor row. Gates: ve
 | vendors | 140K | 0 records | no |
 
 ~579K agent tokens for 1 news item and 1 confirmation.
+
+## 2026-12-21: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Odd day: news, politics, deals, vendors, 2 at a time (the agent hook's cap). The Federal Register API gave the day's one event, DOE's
+proposed part 835 rule; the main session read the full text and rewrote the politics lane's item. The main session also
+corrected MARVEL's output in segments from "up to 20 kWe" to about 10 kWe (POWER, ANS). Gates: verify_quotes MISMATCH 0,
+full test suite exit 0, uat_paths mean 1.70 (baseline 1.69; same taps and swipes budget, 0 swipes).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 143K | 0 records | no |
+| politics | 227K | 1 news item, rewritten by hand | yes |
+| deals | 180K | 0 records, 0 fetches | no |
+| vendors | 148K | 0 records | no |
+
+~698K agent tokens for 1 news item.
