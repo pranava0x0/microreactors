@@ -440,3 +440,10 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   wrote "the three R1 units it is to build at Fort Bragg" into why_it_matters from memory of the shipped Janus row: neither cited
   page says it. Prose that restates a fact from another shipped row needs that row's source on this item, or it goes.
   When news ships a vendor's funding round, add it as a milestone on the vendor row in the same run.
+
+- **2026-12-21: an agent that reads a rule's abstract will report the rule's scope as unknown.** The politics lane wrote that DOE's
+  part 835 proposal "does not say" whether it covers reactor testing; the full text names the Reactor Pilot Program and the Launch Pad
+  and prices the saving at $1 million per new microreactor. For any Federal Register item, read `raw_text_url` from
+  `/api/v1/documents/<doc>.json` (curl, no blocking) and grep it for the site's own terms before accepting "unconfirmed".
+  Also, a follow-up write-up of a shipped event can still correct a spec: ANS and POWER's MARVEL articles gave about 10 kWe where
+  the segments row had 20 kWe. Read the output figures on every follow-up article, even when the event is on the do-not-file list.

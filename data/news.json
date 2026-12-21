@@ -1,15 +1,15 @@
 {
   "_meta": {
-    "captured": "2026-12-20",
+    "captured": "2026-12-21",
     "what_this_is": "Dated events in the microreactor market, newest first. Each row says which instrument the event rests on.",
-    "binding_note": "70 of 134 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 64 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
-    "window": "2026-01-05 to 2026-12-17",
+    "binding_note": "70 of 135 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 65 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
+    "window": "2026-01-05 to 2026-12-21",
     "refresh": "New items come from watching six trade and government news feeds and SEC filings. Each one is read against its source document before it goes up, because a headline alone cannot tell a selection from a signed contract."
   },
   "categories": [
     {
       "id": "regulatory",
-      "count": 28
+      "count": 29
     },
     {
       "id": "fuel",
@@ -49,6 +49,33 @@
     }
   ],
   "items": [
+    {
+      "id": "doe-part-835-occupational-radiation-proposed-2026-12-21",
+      "date": "2026-12-21",
+      "headline": "DOE proposes to drop the ALARA rule for radiation at its sites, including pilot reactors",
+      "companies": [
+        "U.S. Department of Energy"
+      ],
+      "category": "regulatory",
+      "what_happened": "DOE published a proposed rule on December 21, 2026 that would remove the \"as low as reasonably achievable\" (ALARA) principle from 10 CFR part 835, its worker radiation protection rules, and loosen the shielding design requirements for new facilities. It covers companies in the Reactor Pilot Program and the Nuclear Energy Launch Pad that are under DOE contract or control. DOE also asks whether its public dose limit of 100 mrem a year should rise, without proposing a number. Comments are due January 20, 2027.",
+      "why_it_matters": "DOE estimates the change would save about $1 million, once, on the design and construction of each new microreactor under its authority, from less shielding and other dose-limiting features. That applies to reactors DOE authorizes; a unit licensed by the NRC follows the NRC's own radiation rules.",
+      "binding": false,
+      "binding_note": "A proposed rule. Nothing changes until DOE issues a final one; comments close January 20, 2027.",
+      "sources": [
+        {
+          "label": "Federal Register, 91 FR 83997 — DOE, Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing (proposed rule, 2026-12-21)",
+          "url": "https://www.federalregister.gov/documents/full_text/text/2026/12/21/2026-25906.txt",
+          "quote": "estimated at $1 million in one-time savings per new microreactor",
+          "status": "fetched"
+        },
+        {
+          "label": "U.S. Department of Energy — Energy Department Moves to Strengthen Radiation Safety Standards (2026-12-17)",
+          "url": "https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
+          "quote": "Comments will be accepted for 30 days after publication in the Federal Register.",
+          "status": "fetched"
+        }
+      ]
+    },
     {
       "id": "valar-unrestricted-operations-ward250-2026-12-17",
       "date": "2026-12-17",
