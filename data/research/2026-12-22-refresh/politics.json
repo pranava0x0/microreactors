@@ -1,0 +1,41 @@
+{
+ "_meta": {
+  "captured": "2026-12-22",
+  "agent": "politics",
+  "scope": "Rules and deal design tab: politics and regulation. Type G checks on shipped policy rows, Type F dockets not in skip/dockets.json, Type N policy/regulatory items dated after 2026-12-21.",
+  "angles_run": [
+   "NRC Part 57 microreactor rule status",
+   "NRC Part 53 and DOE/DOD-authorized reactor rule (Oct 2026)",
+   "DOE Reactor Pilot Program news after 2026-12-21",
+   "FY2027 Energy and Water appropriations nuclear energy",
+   "FY2027 NDAA nuclear and Army microreactor provisions",
+   "state microreactor laws and bills (Alaska, Indiana, Illinois, Pennsylvania, Arizona HB2774, New Jersey)",
+   "NRC commission votes and construction permits",
+   "Virginia SCC: Appalachian Power Joshua Falls cost recovery; Dominion 2026 IRP",
+   "Louisiana PSC R-37871 (shipped; excluded)",
+   "Utility commission SMR filings Nov-Dec 2026",
+   "Section 45Y/48E nuclear credit guidance",
+   "Army Janus program licensing",
+   "CNSC microreactor and SMR licensing"
+  ],
+  "absences": [
+   "No NRC Part 57 final rule found; NRC pages (reg-activities, proposed-part-57) returned HTTP 403 to WebFetch. Latest source found is an ANS article dated 2026-10-22 saying Part 57 has not been finalized; not fetched verbatim, so no check written. The prompt's 2026-11-23 final-rule target has no evidence of being met.",
+   "No dated political or regulatory event after 2026-12-21 found in news, Federal Register, NRC, DOE, Army or state searches. Search results stopped at early-to-mid December 2026.",
+   "No FY2027 NDAA final text or microreactor provision text fetched. Committee-stage results only (HASC 44-12 vote; Sec. 311 title only).",
+   "No FY2027 Energy and Water microreactor line item found; Office of Nuclear Energy request figure ($1.53B) comes from search summaries, not fetched.",
+   "Dominion Energy Virginia 2026 IRP update (SCC case number PUR-2026-00163 and 2,046 MW SMR figure) is reported in search summaries only; SCC, Virginia Mercury, IEEFA and News from the States pages returned HTTP 403 or did not state the figures. Not written as a docket.",
+   "Appalachian Power Joshua Falls filing date and SCC case number not stated in the fetched article; record date is the article date (2026-11-05). SCC docket page not reached.",
+   "No Type G check written: no shipped policy row could be confirmed or corrected against a fetched primary page with verbatim quotes. Shipped Part 57 'proposed' text appears still accurate by search evidence only.",
+   "Texas Backup Power Package Program row and ferc-el25-49 excluded per task instructions. Louisiana R-37871 and NJ S4849/S4878/A5727 already in skip list.",
+   "Arizona HB2774 (2025 bill) was vetoed in April 2025; out of window. Arizona 2026 zoning bill (KJZZ, June 2026) number not confirmed.",
+   "Section 45Y/48E: no 2026 Treasury guidance specific to microreactors or advanced nuclear fuel found; FEOC nuclear guidance status unconfirmed.",
+   "CNSC: OPG Darlington BWRX-300 operating-licence application (filed 2026-03-25) is an SMR, out of band; no CNSC microreactor decision found.",
+   "Army Janus: vendor selections announced 2026-08-26 (out of window); no Janus licensing announcement after 2026-12-21 found.",
+   "NY PSC Nuclear Reliability Backbone proceeding (8.4 GW) is large-reactor scale; not written as a docket."
+  ],
+  "main_session_review": [
+   "Dropped docket appalachian-power-joshua-falls-site-cost-recovery-2026: duplicate of shipped dockets.json row appalachian-power-joshua-falls-smr-cost-recovery-2026 (same Cardinal News source)."
+  ]
+ },
+ "dockets": []
+}

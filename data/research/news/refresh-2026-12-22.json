@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "captured": "2026-12-22",
+    "agent": "refresh-2026-12-22",
+    "scope": "daily refresh: haiku agents, quotes repaired and verified offline"
+  },
+  "items": [
+    {
+      "id": "deep-fission-atm-sales-agreement-2026-12-18",
+      "date": "2026-12-18",
+      "headline": "Deep Fission signs up to $100M stock sales agreement",
+      "companies": [
+        "Deep Fission"
+      ],
+      "category": "financing",
+      "what_happened": "On December 18, 2026, Deep Fission entered into a sales agreement with R.F. Lafferty & Co. under which it may sell up to $100 million of common stock through an at-the-market offering, set out in a prospectus supplement filed with the SEC the same day.",
+      "why_it_matters": "The $100 million is a ceiling, not cash raised: sales, if any, happen over time, and the sales agent is not required to sell any set number or dollar amount of shares. The filing targets each Gravity Reactor at up to 15 MWe.",
+      "binding": false,
+      "binding_note": "A signed sales agreement that lets the company sell shares when it chooses. The sales agent is not required to sell any set amount, and no sales under it appear in the sources reviewed.",
+      "sources": [
+        {
+          "label": "Deep Fission, Inc. — Prospectus supplement (Form 424B5), dated December 18, 2026 (SEC EDGAR)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001918102/000110465926138893/tm2628600-6_424b5.htm",
+          "quote": "we may offer and sell shares of our common stock having an aggregate offering price of up to $100,000,000",
+          "status": "fetched"
+        },
+        {
+          "label": "Orrick — Deep Fission Signs Agreement for Up to $100M At-the-Market Offering (December 18, 2026)",
+          "url": "https://www.orrick.com/en/News/2026/12/Deep-Fission-Signs-Agreement-for-Up-to-100M-At-the-Market-Offering",
+          "quote": "under which Deep Fission may sell up to $100 million of common stock",
+          "status": "fetched"
+        }
+      ],
+      "review": "Main session 2026-12-22: read the 424B5 in full (curl, generic SEC UA). Lafferty, the 2026-12-18 dates, the agent's no-obligation term and the 15 MWe target are all on the page; rewrote why_it_matters from the filing."
+    }
+  ]
+}
