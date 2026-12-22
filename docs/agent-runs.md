@@ -1079,3 +1079,19 @@ full test suite exit 0, uat_paths mean 1.70 (baseline 1.69; same taps and swipes
 | vendors | 148K | 0 records | no |
 
 ~698K agent tokens for 1 news item.
+
+## 2026-12-22: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Even-day Tuesday, news and politics only: the watcher's two candidates were out-of-band SMRs, and main-session searches plus the
+Federal Register API found no in-band event after 12-21, so deals, vendors, applications, costs and ideas were skipped (12-01 and
+12-06 notes). The news lane found Deep Fission's 12-18 $100M at-the-market sales agreement; the main session read the 424B5 by curl
+(generic SEC UA), cached it, and rewrote the prose from the filing. The politics lane's one docket duplicated the shipped
+Appalachian Power Joshua Falls row under a new id and was dropped. Gates: verify_quotes MISMATCH 0, full test suite exit 0
+(158 tests), uat_paths mean 1.70 (baseline 1.69, 0 swipes). PR #49 is 1 day old, so no merge.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 149K | 1 news item, prose tightened by hand | yes |
+| politics | 159K | 1 duplicate docket, dropped | no |
+
+~308K agent tokens for 1 news item.

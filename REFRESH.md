@@ -447,3 +447,10 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   `/api/v1/documents/<doc>.json` (curl, no blocking) and grep it for the site's own terms before accepting "unconfirmed".
   Also, a follow-up write-up of a shipped event can still correct a spec: ANS and POWER's MARVEL articles gave about 10 kWe where
   the segments row had 20 kWe. Read the output figures on every follow-up article, even when the event is on the do-not-file list.
+
+- **2026-12-22: an SEC filing on the watcher's dark leg still reaches the news lane through a law firm's deal note.** With EDGAR search
+  403ing the watcher (10-27 note), Deep Fission's 12-18 at-the-market agreement surfaced via Orrick's deal announcement, and the 424B5
+  itself curled cleanly with a generic `@example.org` UA (11-08 note) and cached with `--from-file`. `check_pass_numbers.py` could not
+  read the SEC copy, so a figure written only in the filing's form ("$100,000,000") read UNSUPPORTED; write the figure the way a
+  readable source does ("$100 million"). Same day, the politics lane re-filed the shipped Appalachian Power docket under a new id
+  (the 12-02 failure): grep the source URL in `data/dockets.json`, not only the id.
