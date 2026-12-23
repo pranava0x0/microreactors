@@ -454,3 +454,9 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   read the SEC copy, so a figure written only in the filing's form ("$100,000,000") read UNSUPPORTED; write the figure the way a
   readable source does ("$100 million"). Same day, the politics lane re-filed the shipped Appalachian Power docket under a new id
   (the 12-02 failure): grep the source URL in `data/dockets.json`, not only the id.
+
+- **2026-12-23: an agent's "this adds nothing before <date>" is an inference dressed as a fact.** The news lane wrote that BWXT's TRISO
+  expansion "adds no fuel supply before" 2028 because the new furnaces enter service then; POWER says the $25 million is spent
+  "incrementally over several years", and BWXT had already funded a doubling in August. Read any "not until"/"no ... before" in
+  agent prose against the page, the same as a "since <date>" (12-17 note). Also, a vendors-lane "unsupported" on a dated figure
+  (Valar 10 kWt on June 22) was answered by grepping `data/cache` for the figure: the row's own ANS source carries it (11-22 note).

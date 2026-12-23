@@ -1095,3 +1095,21 @@ Appalachian Power Joshua Falls row under a new id and was dropped. Gates: verify
 | politics | 159K | 1 duplicate docket, dropped | no |
 
 ~308K agent tokens for 1 news item.
+
+## 2026-12-23: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Odd day: news, deals, vendors, politics (2 at a time under the agent cap). The watcher's one in-band lead was BWXT's Lynchburg
+TRISO expansion (WNN and POWER, 12-23); the news lane filed it and the main session read POWER in Playwright, cached both pages and
+rewrote why_it_matters (the lane had written "adds no fuel supply before 2028", which the page does not say). Deals confirmed
+canada-src (SRC's own FAQ). The vendors lane doubted Valar's "10 kWt output on June 22"; the row's cached ANS source says exactly
+that, so no check. Politics found nothing new. Gates: verify_quotes MISMATCH 0, full test suite exit 0 (158 tests), uat_paths mean
+1.69 (baseline 1.69, 0 swipes). PR #49 is 2 days old, so no merge.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 157K | 1 news item (BWXT TRISO), prose edited | yes |
+| deals | 153K | 1 confirmation | marginal |
+| vendors | 145K | 0 records | no |
+| politics | 129K | 0 records | no |
+
+~584K agent tokens for 1 news item.
