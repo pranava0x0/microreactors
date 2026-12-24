@@ -460,3 +460,9 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   "incrementally over several years", and BWXT had already funded a doubling in August. Read any "not until"/"no ... before" in
   agent prose against the page, the same as a "since <date>" (12-17 note). Also, a vendors-lane "unsupported" on a dated figure
   (Valar 10 kWt on June 22) was answered by grepping `data/cache` for the figure: the row's own ANS source carries it (11-22 note).
+
+- **2026-12-23 (merge review of PR #49): two errors every gate passed.** The BWXT row carried the articles' date (12-23); POWER's
+  second paragraph says the expansion was "announced on Dec. 22", and the contract asks for the event's date. Read the page for
+  "announced on" before taking the byline date. Deep Fission's signed at-the-market agreement shipped `binding: false` while Oklo's
+  (`oklo-atm-refresh-1b-2026-09-11`), the same instrument, is `true`: before setting `binding`, grep `data/news.json` for the
+  same instrument and match it. The no-obligation term goes in `binding_note`.
