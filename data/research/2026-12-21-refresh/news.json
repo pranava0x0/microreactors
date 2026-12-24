@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "captured": "2026-12-21",
+    "agent": "news",
+    "scope": "News tab, 1-20 MW microreactor market: events after 2026-12-17, then any gap in the prior 60 days (2026-10-22 to 2026-12-16) not already shipped in skip/news.json. Candidates from skip/candidates.json checked first.",
+    "angles_run": [
+      "watcher candidates (skip/candidates.json): Blykalla SEALER pre-licensing, Oklo-Lightbridge MOU expansion, Radiant/Kaleidos criticality follow-ups",
+      "DOE Reactor Pilot Program and INL DOME criticality, Dec 2026",
+      "Aalo, Valar, Last Energy, Deep Fission, Deployable Energy, Natura, NuCube news, Dec 2026",
+      "NANO Nuclear KRONOS, Westinghouse eVinci, BWXT BANR, Dec 2026",
+      "NRC Radiant R-50 Part 70 decision status",
+      "Terrestrial Energy TEFLA fuel line pilot date",
+      "Army Janus / Fort Drum eVinci follow-up",
+      "Oklo news Dec 18-20 2026",
+      "Centrus, Standard Nuclear, Valar fuel announcements Dec 2026"
+    ],
+    "absences": [
+      "No new 1-20 MW microreactor event dated after 2026-12-17 was found that is not already in skip/news.json. Radiant Kaleidos criticality (2026-12-16), MARVEL criticality (2026-12-17), Valar Ward 250 clearance (2026-12-17) and Antares Series D (2026-12-14) are shipped.",
+      "Blykalla SEALER pre-licensing application (WNN 2026-12-17) not filed: SEALER-55 is 140 MWt / 55 MWe, outside the 1-20 MW band. Application date not stated in the fetched page.",
+      "Oklo-Lightbridge expanded MOU (WNN and RTTNews 2026-12-17) not filed: non-binding, and the fetched page gives no reactor size or link to a 1-20 MW buyer. Scope is uranium and fuel supply and testing at the Groves isotope test reactor.",
+      "NRC decision on Radiant R-50 Part 70 license (docket 70-7045): target date 2026-12-18 passed; no decision found in search results. A target date is not an event, so not filed. Recheck the NRC docket.",
+      "Natura-NOV-Shepherd Power transaction: dated 2025-12-10, outside the window. Not filed.",
+      "Terrestrial Energy Project TEFLA DOE OTA: January 2026, outside the 60-day gap. Not filed.",
+      "BWXT Project Pele full TRISO core at INL: delivered 2025-11-05, announced 2025-12. Outside the window. Not filed.",
+      "Oklo americium-241 supply deals with Zeno Power (reported around 2026-12-07): isotope offtake, not a 1-20 MW reactor buyer, and no fetched primary page. Not filed.",
+      "DOE OTA and Reactor Pilot Program: no DOE criticality or authorization announcement after 2026-12-16 found. The Radiant DOE release on energy.gov was seen only in search snippets.",
+      "Deployable Energy, NuCube, General Atomics GA-TES, Holtec, Kairos, Terrestrial Energy, Standard Nuclear and Valar: no December 2026 announcement found in search results. Searches returned 2025 or earlier 2026 items only.",
+      "Fetch failures: Nasdaq TEFLA release returned no data (timeout). Search summaries only for several items, so no snippet-only facts were written up.",
+      "ANS Nuclear Newswire RSS and NRC/Radiant/Oklo IR pages are blocked to non-browser clients (per skip/candidates.json). Company primary pages not reached in this pass."
+    ]
+  },
+  "items": []
+}

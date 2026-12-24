@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "captured": "2026-12-23",
+    "agent": "vendors",
+    "scope": "Vendors tab: Type G checks on shipped vendor rows where a fetched page changed a claim; Type N items for vendor milestones dated after 2026-12-21 not in skip/news.json; unlisted 1-20 MWe vendors counted only when the event is dated after 2026-12-21. Evinci skipped (recently checked). BWXT TRISO expansion lead left to the news lane.",
+    "angles_run": [
+      "Type G: antares (Mark-1 / Mark-0 / delivery), radiant (DOME full power, 150 h run, Janus), bwxt-banr (Fort Campbell timing), general-atomics-ga-tes (Fort Hood, MWe), valar-ward250 (Dec 17 authorization, June 22 output), aalo-x (Dec 2026 news), oklo-aurora (Groves, out of 1-20 MWe band)",
+      "Items: generic sweep for microreactor criticality, fuel loading and vendor milestones dated 2026-12-22 to 2026-12-23",
+      "Unlisted 1-20 MWe vendors: Deployable Energy (Unity), NANO Nuclear (KRONOS, ZEUS), Last Energy (PWR-5), Natura Resources (MSR-1), Blue Energy (out of band: GW-scale gas-plus-nuclear and 300 MW SMR), Terra Innovatum (SOLO), Steady Energy (no results)"
+    ],
+    "absences": [
+      "No vendor milestone dated after 2026-12-21 found for any shipped or unlisted vendor. Searches for 2026-12-22 and 2026-12-23 events returned only the already-shipped Radiant (12-16) and MARVEL (12-17) criticality items, which are news-lane and already on the News tab.",
+      "Antares: no December 2026 news found. Latest found is the 2026-10-23 DOE Nuclear Safety Design Agreement approval for Mark-1 (company target: electricity-producing operation at INL in 2027). Dated before the band, so not filed. Shipped row does not contradict it. No Mark-1 fetch was made.",
+      "Radiant: no full-power run or 150 h unattended-run result found. Zero-power criticality (2026-12-16) already shipped. Shipped 'no published date' wording for full power still matches the search results.",
+      "Valar Ward 250: no coverage found after 2026-12-17. A fetch of the POWER 2026-12-17 article (the milestone source) gave no date for the DOE unrestricted-operations authorization and no 10 kWt output date. The shipped mwe_label 'output on June 22' could not be verified from that page, so no check was written. Note the article gives 100 kWth thermal and does not state an electrical output figure.",
+      "Aalo: no December 2026 news found; latest Aalo coverage found is March 2026. Shipped Aalo-X zero-power criticality (2026-07-04) not contradicted.",
+      "BWXT BANR: no December 2026 Janus news found. August 2026 coverage gives groundbreaking late 2028 and operations early 2030s, consistent with the shipped row. No fetch made, so no confirmed check written.",
+      "General Atomics GA-TES: Fort Hood selection (2026-08-26) found; the search returned about 5 MWe scalable to about 20 MWe, matching the shipped row. No construction or operation date published. Fuel field not verified by fetch.",
+      "Oklo Groves: criticality 2026-08-05 and DOE unrestricted-operations clearance found, both before the band. Oklo is outside the 1-20 MWe band; not checked further.",
+      "Deployable Energy: Unity zero-power criticality (July 2026) and DOME full-power test slot in 2027 (announced October 2026) found. Nothing dated after 2026-12-21.",
+      "NANO Nuclear: KRONOS PALLAS reservation (2026-12-01) and a 2026-12-11 headline about a KRONOS NRC construction permit application were found. Both are before the band; the 12-11 item was seen only as a headline and was not fetched. ZEUS: no dated news found.",
+      "Last Energy PWR-5: DOE preliminary documented safety analysis approval (2026) and a mid-2026 criticality target found. The target appears to have passed with no confirmation. No December 2026 news found.",
+      "Natura Resources MSR-1 (Abilene Christian University): FLiBe salt delivery 2026-09-18 and BWXT HALEU contract found, both before the band. Search returned mostly unrelated mining aggregator pages.",
+      "Blue Energy: Texas TANEO $110M award (2026-12-09) and NRC Federal Register docketing (2026-12-02) found. Out of the 1-20 MWe band (300 MW SMR-class and GW-scale gas-plus-nuclear), so not filed.",
+      "Terra Innovatum SOLO: Q3 2026 earnings call (2026-11-18) and Uvation LOI found, both before the band. Nothing dated after 2026-12-21.",
+      "Steady Energy: no results from search. Not verified.",
+      "Fetch budget used: 1 page (POWER Valar article). Searches used: 16."
+    ]
+  },
+  "checks": [],
+  "items": []
+}

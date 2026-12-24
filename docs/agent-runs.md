@@ -1063,3 +1063,53 @@ dated steps, and added a Series D milestone to the antares vendor row. Gates: ve
 | vendors | 140K | 0 records | no |
 
 ~579K agent tokens for 1 news item and 1 confirmation.
+
+## 2026-12-21: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Odd day: news, politics, deals, vendors, 2 at a time (the agent hook's cap). The Federal Register API gave the day's one event, DOE's
+proposed part 835 rule; the main session read the full text and rewrote the politics lane's item. The main session also
+corrected MARVEL's output in segments from "up to 20 kWe" to about 10 kWe (POWER, ANS). Gates: verify_quotes MISMATCH 0,
+full test suite exit 0, uat_paths mean 1.70 (baseline 1.69; same taps and swipes budget, 0 swipes).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 143K | 0 records | no |
+| politics | 227K | 1 news item, rewritten by hand | yes |
+| deals | 180K | 0 records, 0 fetches | no |
+| vendors | 148K | 0 records | no |
+
+~698K agent tokens for 1 news item.
+
+## 2026-12-22: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Even-day Tuesday, news and politics only: the watcher's two candidates were out-of-band SMRs, and main-session searches plus the
+Federal Register API found no in-band event after 12-21, so deals, vendors, applications, costs and ideas were skipped (12-01 and
+12-06 notes). The news lane found Deep Fission's 12-18 $100M at-the-market sales agreement; the main session read the 424B5 by curl
+(generic SEC UA), cached it, and rewrote the prose from the filing. The politics lane's one docket duplicated the shipped
+Appalachian Power Joshua Falls row under a new id and was dropped. Gates: verify_quotes MISMATCH 0, full test suite exit 0
+(158 tests), uat_paths mean 1.70 (baseline 1.69, 0 swipes). PR #49 is 1 day old, so no merge.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 149K | 1 news item, prose tightened by hand | yes |
+| politics | 159K | 1 duplicate docket, dropped | no |
+
+~308K agent tokens for 1 news item.
+
+## 2026-12-23: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Odd day: news, deals, vendors, politics (2 at a time under the agent cap). The watcher's one in-band lead was BWXT's Lynchburg
+TRISO expansion (WNN and POWER, 12-23); the news lane filed it and the main session read POWER in Playwright, cached both pages and
+rewrote why_it_matters (the lane had written "adds no fuel supply before 2028", which the page does not say). Deals confirmed
+canada-src (SRC's own FAQ). The vendors lane doubted Valar's "10 kWt output on June 22"; the row's cached ANS source says exactly
+that, so no check. Politics found nothing new. Gates: verify_quotes MISMATCH 0, full test suite exit 0 (158 tests), uat_paths mean
+1.69 (baseline 1.69, 0 swipes). PR #49 is 2 days old, so no merge.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 157K | 1 news item (BWXT TRISO), prose edited | yes |
+| deals | 153K | 1 confirmation | marginal |
+| vendors | 145K | 0 records | no |
+| politics | 129K | 0 records | no |
+
+~584K agent tokens for 1 news item.
