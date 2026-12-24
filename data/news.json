@@ -1,19 +1,19 @@
 {
   "_meta": {
-    "captured": "2026-12-20",
+    "captured": "2026-12-23",
     "what_this_is": "Dated events in the microreactor market, newest first. Each row says which instrument the event rests on.",
-    "binding_note": "70 of 134 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 64 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
-    "window": "2026-01-05 to 2026-12-17",
+    "binding_note": "71 of 137 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 66 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
+    "window": "2026-01-05 to 2026-12-22",
     "refresh": "New items come from watching six trade and government news feeds and SEC filings. Each one is read against its source document before it goes up, because a headline alone cannot tell a selection from a signed contract."
   },
   "categories": [
     {
       "id": "regulatory",
-      "count": 28
+      "count": 29
     },
     {
       "id": "fuel",
-      "count": 26
+      "count": 27
     },
     {
       "id": "contract",
@@ -25,7 +25,7 @@
     },
     {
       "id": "financing",
-      "count": 14
+      "count": 15
     },
     {
       "id": "criticality",
@@ -49,6 +49,88 @@
     }
   ],
   "items": [
+    {
+      "id": "bwxt-triso-lynchburg-quadruple-2026-12-22",
+      "date": "2026-12-22",
+      "headline": "BWXT plans to nearly quadruple TRISO fuel output at Lynchburg by 2030",
+      "companies": [
+        "BWXT"
+      ],
+      "category": "fuel",
+      "what_happened": "BWX Technologies said on December 22, 2026 that it will nearly quadruple TRISO fuel production at its Lynchburg, Virginia plant. The expansion adds new coating furnaces, which POWER reports will enter service in 2028. BWXT will invest $25 million to expand capacity incrementally over several years, and the company did not give current or projected annual output.",
+      "why_it_matters": "TRISO fuel supply sets how fast TRISO-fuelled microreactors can be fuelled. The Lynchburg line made the Project Pele core and Antares's demonstration fuel, and POWER reports it is also set to fuel BWXT's 20 MWe BANR at Fort Campbell under the Army's Janus program.",
+      "binding": false,
+      "binding_note": "An announced investment plan; no customer contract or completed build is reported. BWXT says the new coating furnaces enter service in 2028 and it targets a fourfold increase by 2030.",
+      "sources": [
+        {
+          "label": "World Nuclear News: BWXT to 'nearly quadruple' TRISO capacity at Virginia plant (2026-12-23)",
+          "url": "https://www.world-nuclear-news.org/articles/bwxt-to-quadruple-triso-capacity-at-virginia-plant",
+          "quote": "The expansion will include the addition of new coating furnaces, supporting equipment and facility improvements",
+          "status": "fetched"
+        },
+        {
+          "label": "POWER Magazine: BWXT to Nearly Quadruple TRISO Nuclear Fuel Manufacturing Capacity in Lynchburg (2026-12-23)",
+          "url": "https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/",
+          "quote": "The Lynchburg facility is also set to supply fuel for the U.S. Army’s Janus microreactor program",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "doe-part-835-occupational-radiation-proposed-2026-12-21",
+      "date": "2026-12-21",
+      "headline": "DOE proposes to drop the ALARA rule for radiation at its sites, including pilot reactors",
+      "companies": [
+        "U.S. Department of Energy"
+      ],
+      "category": "regulatory",
+      "what_happened": "DOE published a proposed rule on December 21, 2026 that would remove the \"as low as reasonably achievable\" (ALARA) principle from 10 CFR part 835, its worker radiation protection rules, and loosen the shielding design requirements for new facilities. It covers companies in the Reactor Pilot Program and the Nuclear Energy Launch Pad that are under DOE contract or control. DOE also asks whether its public dose limit of 100 mrem a year should rise, without proposing a number. Comments are due January 20, 2027.",
+      "why_it_matters": "DOE estimates the change would save about $1 million, once, on the design and construction of each new microreactor under its authority, from less shielding and other dose-limiting features. That applies to reactors DOE authorizes; a unit licensed by the NRC follows the NRC's own radiation rules.",
+      "binding": false,
+      "binding_note": "A proposed rule. Nothing changes until DOE issues a final one; comments close January 20, 2027.",
+      "sources": [
+        {
+          "label": "Federal Register, 91 FR 83997 — DOE, Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing (proposed rule, 2026-12-21)",
+          "url": "https://www.federalregister.gov/documents/full_text/text/2026/12/21/2026-25906.txt",
+          "quote": "estimated at $1 million in one-time savings per new microreactor",
+          "status": "fetched"
+        },
+        {
+          "label": "U.S. Department of Energy — Energy Department Moves to Strengthen Radiation Safety Standards (2026-12-17)",
+          "url": "https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
+          "quote": "Comments will be accepted for 30 days after publication in the Federal Register.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "deep-fission-atm-sales-agreement-2026-12-18",
+      "date": "2026-12-18",
+      "headline": "Deep Fission signs up to $100M stock sales agreement",
+      "companies": [
+        "Deep Fission"
+      ],
+      "category": "financing",
+      "what_happened": "On December 18, 2026, Deep Fission entered into a sales agreement with R.F. Lafferty & Co. under which it may sell up to $100 million of common stock through an at-the-market offering, set out in a prospectus supplement filed with the SEC the same day.",
+      "why_it_matters": "The $100 million is a ceiling, not cash raised: sales, if any, happen over time, and the sales agent is not required to sell any set number or dollar amount of shares. The filing targets each Gravity Reactor at up to 15 MWe.",
+      "binding": true,
+      "binding_note": "An executed sales agreement and a filed 424B5 prospectus supplement. Sales are at the company's discretion and the sales agent is not required to sell any set amount, so none of the $100 million is guaranteed to be raised; no sales under it appear in the sources reviewed.",
+      "sources": [
+        {
+          "label": "Deep Fission, Inc. — Prospectus supplement (Form 424B5), dated December 18, 2026 (SEC EDGAR)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001918102/000110465926138893/tm2628600-6_424b5.htm",
+          "quote": "we may offer and sell shares of our common stock having an aggregate offering price of up to $100,000,000",
+          "status": "fetched"
+        },
+        {
+          "label": "Orrick — Deep Fission Signs Agreement for Up to $100M At-the-Market Offering (December 18, 2026)",
+          "url": "https://www.orrick.com/en/News/2026/12/Deep-Fission-Signs-Agreement-for-Up-to-100M-At-the-Market-Offering",
+          "quote": "under which Deep Fission may sell up to $100 million of common stock",
+          "status": "fetched"
+        }
+      ],
+      "review": "Main session 2026-12-22: read the 424B5 in full (curl, generic SEC UA). Lafferty, the 2026-12-18 dates, the agent's no-obligation term and the 15 MWe target are all on the page; rewrote why_it_matters from the filing."
+    },
     {
       "id": "valar-unrestricted-operations-ward250-2026-12-17",
       "date": "2026-12-17",
