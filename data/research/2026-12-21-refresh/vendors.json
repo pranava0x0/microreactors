@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "captured": "2026-12-21",
+    "agent": "vendors",
+    "scope": "Vendors tab: Type G checks on shipped vendor rows (bwxt-banr, general-atomics-ga-tes, aalo-x, oklo-aurora) and Type N items for vendor milestones dated after 2026-12-17 that skip/news.json lacks, including the 1-20 MWe vendors not in the table. Radiant, Antares, Valar Ward 250 and eVinci excluded per task.",
+    "angles_run": [
+      "generic microreactor milestones 2026-12-18 to 2026-12-21",
+      "Aalo Atomics December 2026 news and 2027 demo-plant timing",
+      "Oklo Aurora-INL December 2026 news",
+      "Deployable Energy, Last Energy, Natura, Steady Energy December 2026",
+      "Terra Innovatum, Blue Energy, NANO Nuclear December 2026",
+      "BWXT BANR Fort Campbell timing (fetched Cardinal News 2026-08-26)",
+      "General Atomics GA-TES Fort Hood Janus",
+      "Oklo Overview Fact Sheet (fetch failed: file too large)",
+      "Aalo aalo.com critical test reactor post (fetched, no 2027 date present)"
+    ],
+    "absences": [
+      "No vendor milestone dated 2026-12-18 to 2026-12-21 found for any 1-20 MWe vendor in the task list (Deployable Energy, NANO, Last Energy, Aalo, Valar, Natura, Blue Energy, Terra Innovatum, Steady Energy); searches returned no dated items in the window.",
+      "Oklo Overview Fact Sheet PDF could not be fetched (10 MB limit), so oklo-aurora's 2028-2029 first-delivery range was not checked against a primary page; the fact sheet's 2028 target was seen only in a search summary.",
+      "No Steady Energy results found at all.",
+      "BWXT BANR: Cardinal News (2026-08-26) confirms 2028 groundbreaking and early-2030s operation, consistent with the shipped row; no check written because the page is older than 60 days and the shipped text is not outdated.",
+      "Aalo-X 2027 construction and licensing: the aalo.com page has no year; the claim is a settled reading (POWER July 2026), so no check written.",
+      "General Atomics GA-TES: sources give no construction or operation date for Fort Hood; nothing to correct.",
+      "Budget: about 11 web searches and 4 fetches used. A 2026-12-18 DOE item on MARVEL was seen in search results; MARVEL is a DOE reactor, not a vendor row, so it is left to the news lane."
+    ]
+  },
+  "checks": [],
+  "items": []
+}

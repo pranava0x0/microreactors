@@ -440,3 +440,29 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   wrote "the three R1 units it is to build at Fort Bragg" into why_it_matters from memory of the shipped Janus row: neither cited
   page says it. Prose that restates a fact from another shipped row needs that row's source on this item, or it goes.
   When news ships a vendor's funding round, add it as a milestone on the vendor row in the same run.
+
+- **2026-12-21: an agent that reads a rule's abstract will report the rule's scope as unknown.** The politics lane wrote that DOE's
+  part 835 proposal "does not say" whether it covers reactor testing; the full text names the Reactor Pilot Program and the Launch Pad
+  and prices the saving at $1 million per new microreactor. For any Federal Register item, read `raw_text_url` from
+  `/api/v1/documents/<doc>.json` (curl, no blocking) and grep it for the site's own terms before accepting "unconfirmed".
+  Also, a follow-up write-up of a shipped event can still correct a spec: ANS and POWER's MARVEL articles gave about 10 kWe where
+  the segments row had 20 kWe. Read the output figures on every follow-up article, even when the event is on the do-not-file list.
+
+- **2026-12-22: an SEC filing on the watcher's dark leg still reaches the news lane through a law firm's deal note.** With EDGAR search
+  403ing the watcher (10-27 note), Deep Fission's 12-18 at-the-market agreement surfaced via Orrick's deal announcement, and the 424B5
+  itself curled cleanly with a generic `@example.org` UA (11-08 note) and cached with `--from-file`. `check_pass_numbers.py` could not
+  read the SEC copy, so a figure written only in the filing's form ("$100,000,000") read UNSUPPORTED; write the figure the way a
+  readable source does ("$100 million"). Same day, the politics lane re-filed the shipped Appalachian Power docket under a new id
+  (the 12-02 failure): grep the source URL in `data/dockets.json`, not only the id.
+
+- **2026-12-23: an agent's "this adds nothing before <date>" is an inference dressed as a fact.** The news lane wrote that BWXT's TRISO
+  expansion "adds no fuel supply before" 2028 because the new furnaces enter service then; POWER says the $25 million is spent
+  "incrementally over several years", and BWXT had already funded a doubling in August. Read any "not until"/"no ... before" in
+  agent prose against the page, the same as a "since <date>" (12-17 note). Also, a vendors-lane "unsupported" on a dated figure
+  (Valar 10 kWt on June 22) was answered by grepping `data/cache` for the figure: the row's own ANS source carries it (11-22 note).
+
+- **2026-12-23 (merge review of PR #49): two errors every gate passed.** The BWXT row carried the articles' date (12-23); POWER's
+  second paragraph says the expansion was "announced on Dec. 22", and the contract asks for the event's date. Read the page for
+  "announced on" before taking the byline date. Deep Fission's signed at-the-market agreement shipped `binding: false` while Oklo's
+  (`oklo-atm-refresh-1b-2026-09-11`), the same instrument, is `true`: before setting `binding`, grep `data/news.json` for the
+  same instrument and match it. The no-obligation term goes in `binding_note`.

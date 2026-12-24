@@ -1,0 +1,56 @@
+{
+  "_meta": {
+    "captured": "2026-12-23",
+    "agent": "news",
+    "scope": "News tab, 1-20 MW microreactor market. Candidates from skip/candidates.json fetched first; in-band items after 2026-12-21, then a gap check over 2026-10-24 to 2026-12-21. Out of band and not filed: Kairos Omterra turbine reservation (Kairos is not a 1-20 MW design), Amazon-Vistra-X-energy Pennsylvania SMR (large SMRs), Argentina SMR proposals call (large SMRs). Found but outside the 60-day gap window and already shipped or out of scope: eVinci hot criticality test at NCERC, 2026-09-03 (not shipped; outside window, flagged for the main session).",
+    "angles_run": [
+      "candidates: BWXT TRISO Lynchburg (filed); Kairos Omterra, Amazon-Vistra-X-energy, Argentina SMR (out of band)",
+      "criticality and testing: Reactor Pilot Program, Radiant DOME, Valar, Antares, Deployable, Aalo, Oklo Groves, Westinghouse eVinci NCERC",
+      "factories and construction: Aalo-X, Last Energy PWR-5, NANO KRONOS",
+      "financing and SPAC/IPO: Deep Fission ATM, Terrestrial Energy, Standard Nuclear",
+      "fuel: HALEU allocations, TRISO deliveries, Natura MSR-1 fuel, Standard Nuclear TRISO",
+      "setbacks and cancellations: NRC Radiant R-50 license status",
+      "key hires and departures: ARC CTO appointment (out of band), general microreactor CEO/CTO search",
+      "companies swept without a new in-band hit: Oklo, Holtec, General Atomics, Natura, Blue Energy, Terrestrial Energy"
+    ],
+    "absences": [
+      "Radiant R-50 Part 70 license (docket 70-7045): NRC target date 2026-12-18; no decision, approval or delay found in search results or the NRC/Federal Register pages reachable. Not a completed action, so not filed.",
+      "NANO Nuclear / University of Illinois completion of NRC technical audit meetings on KRONOS (press release reported as dated 2026-12-03): company and aggregator pages returned HTTP 403 to WebFetch; only a search-summary headline was seen. Not filed because no fetched page carries the date or text.",
+      "BWXT primary release on bwxt.com or investors.bwxt.com for the Lynchburg expansion: not found in search. Figures rely on WNN and POWER articles dated 2026-12-23.",
+      "Oklo: no Aurora-INL or Groves news dated after 2026-12-17 found; the 2026-12-17 Lightbridge MOU expansion is not tied to a 1-20 MW reactor and was not filed.",
+      "Aalo-X: no construction or criticality-schedule news after 2025-11 found in search; status for late 2026 unconfirmed.",
+      "Last Energy PWR-5: no criticality or fuel-load news found after its September 2026 community open house; status unconfirmed.",
+      "Deployable Energy, Blue Energy, Terrestrial Energy, Standard Nuclear, Natura Resources, Holtec, General Atomics: no December 2026 items found in search.",
+      "Valar Ward 250 DOE unrestricted-operations clearance: already shipped 2026-12-17; the search did not confirm the exact announcement date beyond POWER's coverage."
+    ]
+  },
+  "items": [
+    {
+      "id": "bwxt-triso-lynchburg-quadruple-2026-12-22",
+      "date": "2026-12-22",
+      "headline": "BWXT plans to nearly quadruple TRISO fuel output at Lynchburg by 2030",
+      "companies": [
+        "BWXT"
+      ],
+      "category": "fuel",
+      "what_happened": "BWX Technologies said on December 22, 2026 that it will nearly quadruple TRISO fuel production at its Lynchburg, Virginia plant. The expansion adds new coating furnaces, which POWER reports will enter service in 2028. BWXT will invest $25 million to expand capacity incrementally over several years, and the company did not give current or projected annual output.",
+      "why_it_matters": "TRISO fuel supply sets how fast TRISO-fuelled microreactors can be fuelled. The Lynchburg line made the Project Pele core and Antares's demonstration fuel, and POWER reports it is also set to fuel BWXT's 20 MWe BANR at Fort Campbell under the Army's Janus program.",
+      "binding": false,
+      "binding_note": "An announced investment plan; no customer contract or completed build is reported. BWXT says the new coating furnaces enter service in 2028 and it targets a fourfold increase by 2030.",
+      "sources": [
+        {
+          "label": "World Nuclear News: BWXT to 'nearly quadruple' TRISO capacity at Virginia plant (2026-12-23)",
+          "url": "https://www.world-nuclear-news.org/articles/bwxt-to-quadruple-triso-capacity-at-virginia-plant",
+          "quote": "The expansion will include the addition of new coating furnaces, supporting equipment and facility improvements",
+          "status": "fetched"
+        },
+        {
+          "label": "POWER Magazine: BWXT to Nearly Quadruple TRISO Nuclear Fuel Manufacturing Capacity in Lynchburg (2026-12-23)",
+          "url": "https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/",
+          "quote": "The Lynchburg facility is also set to supply fuel for the U.S. Army’s Janus microreactor program",
+          "status": "fetched"
+        }
+      ]
+    }
+  ]
+}
