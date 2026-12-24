@@ -466,3 +466,9 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   "announced on" before taking the byline date. Deep Fission's signed at-the-market agreement shipped `binding: false` while Oklo's
   (`oklo-atm-refresh-1b-2026-09-11`), the same instrument, is `true`: before setting `binding`, grep `data/news.json` for the
   same instrument and match it. The no-obligation term goes in `binding_note`.
+
+- **2026-12-24: a proposed rule's scope in a shipped row can come from the press, not the rule.** The licensing row said Part 57 was
+  "for reactors of 100 MWe or less"; the Federal Register text defines eligibility by a dose value and a fuel cap, "Rather than
+  defining these reactors in terms of thermal power level". The MWe figure was the chairman's intent in coverage. For any rule a row
+  describes, check thresholds against the govinfo HTML (curl-readable, caches cleanly). Also, an MOU's "proposed" status can be
+  stale by its own terms: the Blockfusion-NANO MOU set a 23-month framework from 2024-07-30. Read an MOU's term before filing it as live.

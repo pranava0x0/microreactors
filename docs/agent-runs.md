@@ -1113,3 +1113,26 @@ that, so no check. Politics found nothing new. Gates: verify_quotes MISMATCH 0, 
 | politics | 129K | 0 records | no |
 
 ~584K agent tokens for 1 news item.
+
+## 2026-12-24: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Even day: all seven lanes, 2 at a time under the agent cap. PR #49 merged 12-23, so this run opened `refresh/2026-12-24`;
+check_deploy exit 0 before starting. Watcher (3 leads: Kairos-Omterra, Vistra-Amazon-X-energy) and main-session searches found no
+in-band event. Politics found the licensing row's Part 57 line said "for reactors of 100 MWe or less"; the Federal Register text
+sets eligibility by a dose value and a fuel cap and says it is not defining reactors by power level, so the main session applied the
+correction by hand (integrate drops `unsupported`) and added the FR page as the row's first fetched source. Applications filed 3
+rows: Tillman-NANO KRONOS framework shipped (compute-industry); a 2024 Blockfusion MOU whose 23-month term had lapsed and a 50 MWth
+Steady Energy MOU were held. Costs confirmed 2 rows. Gates: verify_quotes MISMATCH 0, full test suite exit 0 (158 tests), uat_paths
+mean 1.69 (baseline 1.69, 0 swipes). PR is new, so no merge.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 146K | 0 records | no |
+| deals | 136K | 0 records | no |
+| vendors | 143K | 0 records | no |
+| politics | 179K | 1 correction (Part 57 scope) | yes |
+| applications | 173K | 1 application shipped, 2 held | yes |
+| costs | 143K | 2 confirmations | marginal |
+| ideas | 136K | 0 records | no |
+
+~1.06M agent tokens for 1 correction and 1 application.

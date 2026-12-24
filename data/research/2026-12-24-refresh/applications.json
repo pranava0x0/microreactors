@@ -1,0 +1,97 @@
+{
+ "_meta": {
+  "captured": "2026-12-24",
+  "agent": "applications",
+  "scope": "Applications tab: Type G checks on shipped segments and deployment sites (none filed; shipped rows checked were consistent with current reporting), Type S new named applications in segments the tab covers thinly (data centers behind the meter, district heat, mining, hydrogen, desalination, hospitals, disaster recovery, Canadian north, Alaska), Type E regions (none filed).",
+  "angles_run": [
+   "lunar fission surface power: NASA and DOE 2026 status, LR-1 SPARC request for proposals, eVinci LunaGrid",
+   "university reactors: Texas A&M RELLIS (Last Energy PWR-5, Aalo), Penn State, UIUC",
+   "district heat: Steady Energy Helsinki (Helen) and the Korea District Heating Corporation MOU",
+   "data centers behind the meter: Aalo-Crusoe INL, Last Energy ERCOT, NANO Nuclear MOUs (Blockfusion, Digihost, Tillman), Uvation, GridMarket",
+   "mines: microreactor MOUs for remote mines (Canada, Australia, Greenland)",
+   "hydrogen and ammonia: microreactor MWe projects",
+   "desalination: Natura and NGL produced-water deal, utility desalination",
+   "hospitals and disaster recovery: military and civilian microreactor deals",
+   "Canadian north: Yukon, NWT, Nunavut microreactor and mine power",
+   "Alaska: Eielson pilot, village microreactor agreements",
+   "ports: Last Energy and DP World London Gateway",
+   "regions: Faroe Islands electricity price and generation mix (no current kWh tariff found)",
+   "non-US industrial heat MOUs (Japan, Europe, Saudi Arabia, Canada)"
+  ],
+  "absences": [
+   "Type G: no check filed. Aalo-X criticality on 2026-07-04 (ANS, 2026-07-06) was a zero-power critical test reactor, a full-scale version of the planned 10 MWe Aalo-X, so it does not contradict the shipped aalo-crusoe-inl-data-center timeline. NASA LR-1 SPARC RFP (posted 2026-11-20) matches the shipped nasa-doe-fsp-lunar 2030 launch-ready target but I did not fetch the NASA page. Last Energy London Gateway: ONR licensing timetable to late 2027 is consistent with the shipped 2030 operations aim. No 2026 update found for the Westinghouse-Astrobotic LunaGrid 2028 target (still a 2023 statement).",
+   "Digihost (NANO Nuclear MOU, 2024-12-18, non-binding) not filed: the fetched article names a 60 MW host plant and gives no microreactor MWe figure.",
+   "Coffee Gold mine (Yukon, about 5 million litres of diesel a year, search summary only) has no microreactor project attached; not filed.",
+   "Hydrogen and ammonia: no microreactor MWe project found. The Terrestrial Energy and KBR study gives no capacity figure or date.",
+   "Hospitals: no microreactor agreement found.",
+   "Desalination: no utility-scale microreactor deal found beyond the shipped Natura and NGL record.",
+   "Mines: no 2026 binding or named remote-mine microreactor agreement found. The Prodigy and Des Nedhe MOU is already shipped.",
+   "Alaska villages: no 2026 microreactor agreement with a named village found. Search summaries say most AVEC communities run about 1 MW diesel plants; not fetched, so not filed.",
+   "Regions: Faroe Islands not filed. No current (2025 or later) kWh tariff or generation-cost figure found in fetched or search material.",
+   "Military loads (Radiant Buckley, Janus, Xenith ANPI) are context only and not filed as applications.",
+   "Tillman framework: the 2H 2027 KRONOS groundbreaking target appears only in a search summary, so it is not in the record."
+  ]
+ },
+ "applications": [
+  {
+   "id": "blockfusion-niagara-zeus-mou",
+   "segment": "data centers behind the meter",
+   "name": "Blockfusion data center, Niagara Falls, NY (NANO Nuclear ZEUS MOU)",
+   "status": "proposed",
+   "power_class": "1 to 2 MWe per ZEUS unit",
+   "timeline": "Non-binding MOU dated 2024-07-30; the release gives no construction date",
+   "vendor": "NANO Nuclear Energy (ZEUS)",
+   "what_it_says": "NANO Nuclear will lead the technical assessment of advanced power supply systems for Blockfusion's datacenter in Niagara Falls, NY. The ZEUS design is a container-sized unit. The MOU is non-binding and non-exclusive. The fetched release gives no load figure and no price.",
+   "microreactor_read": "A 1-2 MWe unit is at the bottom of the 1-20 MW band, so it fits only as a pilot-scale block. The load it would serve is not published, and no site-size or price data is given.",
+   "sources": [
+    {
+     "label": "NANO Nuclear Energy: press release on the Blockfusion MOU (2024-07-30)",
+     "url": "https://nanonuclearenergy.com/nano-nuclear-energy-and-blockfusion-sign-memorandum-of-understanding-to-explore-advanced-microreactor-solutions-for-power-remote-artificial-intelligence-datacenters/",
+     "quote": "features a power conversion unit capable of generating 1 to 2 MW of electricity",
+     "status": "fetched"
+    }
+   ],
+   "review": "Held: the 2024-07-30 MOU set a twenty-three-month collaboration framework, which ran out around mid-2026, and no later page shows definitive agreements, so 'proposed' would overstate a lapsed MOU."
+  },
+  {
+   "id": "tillman-digital-gateway-nano-framework",
+   "segment": "data centers behind the meter",
+   "name": "Tillman Digital Gateway AI industrial zones (NANO Nuclear KRONOS framework)",
+   "status": "proposed",
+   "power_class": "15 MWe per KRONOS MMR unit; framework target 2 GW or more by the mid-2030s",
+   "timeline": "Non-binding framework dated 2026-08-24; site, licensing and financing agreements still to come",
+   "vendor": "NANO Nuclear Energy",
+   "what_it_says": "NANO Nuclear and Tillman Global Holdings signed a non-binding Strategic Commercial Framework naming NANO as Tillman's preferred nuclear technology provider for its planned US AI industrial zones. The reactor is the KRONOS MMR, a 15 MWe high-temperature gas-cooled design. The parties are targeting 2 GW or more of advanced nuclear capacity by the mid-2030s and 6 GW or more by 2040, subject to definitive agreements, customer commitments, financing and approvals. Tillman also gets warrants to buy up to $100 million of NANO stock, most of them vesting only on future binding reactor purchase commitments.",
+   "microreactor_read": "A 15 MWe unit sits inside the 1-20 MW band, so a gigawatt campus means stacking well over a hundred units. The 2 GW and 6 GW figures are targets, not orders; no site, load or price is named, and the warrants pay out only if binding orders follow.",
+   "sources": [
+    {
+     "label": "NANO Nuclear Energy: press release on the Tillman Global non-binding framework (2026-08-24)",
+     "url": "https://nanonuclearenergy.com/?p=117767",
+     "quote": "announced the signing of a non-binding Strategic Commercial Framework with Tillman Global Holdings",
+     "status": "fetched"
+    }
+   ],
+   "group": "compute-industry"
+  },
+  {
+   "id": "steady-energy-kdhc-korea-mou",
+   "segment": "district heating",
+   "name": "Korea District Heating Corporation and Steady Energy (LDR-50 MOU)",
+   "status": "proposed",
+   "power_class": "50 MWth per LDR-50 reactor (heat only)",
+   "timeline": "MOU reported 2025-12-08 (article date; signing date not stated); aim to begin construction of the first plant in 2029",
+   "vendor": "Steady Energy (LDR-50)",
+   "what_it_says": "Korea District Heating Corporation, South Korea's largest district heating company, and Steady Energy signed a memorandum of understanding on small modular reactors for district heat. The LDR-50 has a thermal output of 50 MW. The article describes no binding commitment, load, price or site.",
+   "microreactor_read": "At 50 MWth and heat-only, the LDR-50 is above the 1-20 MW band. No smaller heat unit is named for this MOU, so it does not fit a 1-20 MW heat buyer as described.",
+   "sources": [
+    {
+     "label": "World Nuclear News: Korean interest in Finnish heating SMR (2025-12-08)",
+     "url": "https://world-nuclear-news.org/articles/korean-interest-in-finnish-heating-smr",
+     "quote": "thermal output of 50 MW",
+     "status": "fetched"
+    }
+   ],
+   "review": "Held: LDR-50 is 50 MWth, above the 1-20 MW band (the record's own read)."
+  }
+ ]
+}
