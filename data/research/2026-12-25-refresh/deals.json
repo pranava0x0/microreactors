@@ -1,0 +1,82 @@
+{
+ "_meta": {
+  "captured": "2026-12-25",
+  "agent": "deals",
+  "scope": "Type G checks on shipped opportunities rows (Army Janus, ANPI, DOE Reactor Pilot, Equinix-Radiant, Oklo-Switch, NANO, Last Energy; canada-src excluded) and new buyer deals dated after 2026-12-22 absent from skip/news.json",
+  "angles_run": [
+   "janus-award-vendor-site-pairings",
+   "anpi-selections-buckley-malmstrom-jbsa",
+   "anpi-eielson-status",
+   "doe-reactor-pilot-criticality-count",
+   "oklo-switch-2026-status",
+   "nano-supermicro-mou",
+   "last-energy-thames-freeport",
+   "new-deals-radiant-valar-aalo-deployable-westinghouse-antares-nano-oklo",
+   "new-deals-data-center-smr-ppa-dec-2026",
+   "gridmarket-deployable-date"
+  ],
+  "absences": [
+   "No buyer deal dated 2026-12-22 or later found for Radiant, Valar, Aalo, Deployable Energy, Westinghouse eVinci, Antares, NANO Nuclear or Oklo; items left empty.",
+   "Out of window or out of band, not filed: Vistra/X-energy/Amazon 960 MW Beaver Valley (dated 2026-12-21, 960 MW); X-energy/Tract 960 MW (2026-12-16); Texas Advanced Nuclear Development Fund grant to Aalo of up to $7.87M (2026-12-11, Fundz aggregator only); GridMarket/Deployable Energy partnership (2026-07-07).",
+   "Eielson: search summary says the NOITA was rescinded and reissued per the June 2026 Eielson newsletter; the newsletter (AF_CAMP Newsletter 18JUN2026) and the DAF Microreactor FAQs (MAR 2026) both returned HTTP 403, so no check was written. The shipped row is not contradicted by any fetched page.",
+   "Janus: the shipped status wording 'the Army says it is negotiating' was not verified. The fetched army.mil 2026-08-26 release describes the awards as 'awarding up to a combined $2.2 billion'; the check covers only the vendor field.",
+   "JBSA (anpi-jbsa): the Antares Business Wire release (2026-04-22) returned HTTP 403 and the shipped source antaresindustries.com/updates/anpi-jbsa returned HTTP 404, so the 2028 figure's origin is unread. The DAF next-steps release (af.mil 4465439) returned HTTP 403.",
+   "Oklo-Switch: no 2026 update found; the only dated coverage is the December 2024 Master Power Agreement. No check written.",
+   "Last Energy uk-lastenergy: no 2026 update found for the DP World London Gateway plan. Last Energy's 34 PWR-20 PPAs (Poland KSSE and UK) are dated 2023-03-22 and are out of window.",
+   "DOE Reactor Pilot Program: six criticalities confirmed by energy.gov search snippets (not fetched); the shipped 'six critical' matches and was corrected 2026-12-19, so no check written."
+  ]
+ },
+ "checks": [
+  {
+   "id": "check-janus-1",
+   "target": "janus",
+   "file": "opportunities",
+   "claim": "Antares (Fort Bragg), Radiant (Benning), BWXT (Campbell), General Atomics (Hood), Westinghouse (Drum); four of the nine sites are still unassigned",
+   "verdict": "confirmed",
+   "evidence": "Army release dated 2026-08-26 pairs five vendors with five installations: Antares Nuclear with Fort Bragg, BWXT Advanced Technologies with Fort Campbell, General Atomics Electromagnetic Systems with Fort Hood, Radiant Industries with Fort Benning, and Westinghouse Government Services with Fort Drum. The release names five sites and says more Army and other-service sites will be announced later, which is consistent with four of the nine candidate sites remaining unassigned.",
+   "sources": [
+    {
+     "label": "U.S. Army — Army reaches agreement with private industry for nuclear micro-reactors (2026-08-26)",
+     "url": "https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors",
+     "quote": "Radiant Industries, Inc. – Fort Benning, Georgia",
+     "status": "fetched"
+    }
+   ]
+  },
+  {
+   "id": "check-anpi-jbsa-1",
+   "target": "anpi-jbsa",
+   "file": "opportunities",
+   "claim": "Deployment targeted 2028 or earlier; ANPI goal ≥1 reactor operating by 2030",
+   "verdict": "confirmed",
+   "evidence": "KSAT report dated 2026-04-22 quotes Antares's head of federal strategy and policy giving a base-specific target of 2029 for powering assets on Joint Base San Antonio. The only base-specific year in any fetched source is 2029. The Antares release that the row cites could not be read (HTTP 403), so the 2028 figure's origin is unverified. The ANPI program-wide goal of an advanced reactor operating on at least one Air Force installation before 2030 is confirmed.",
+   "sources": [
+    {
+     "label": "KSAT — Air Force selects JBSA as potential site for nuclear microreactor (2026-04-22)",
+     "url": "https://www.ksat.com/news/local/2026/04/23/air-force-selects-jbsa-as-potential-site-for-nuclear-microreactor/",
+     "quote": "to get something that's powering assets on the base in 2029,",
+     "status": "fetched"
+    }
+   ],
+   "agent_verdict": "wrong",
+   "review": "Overruled 2026-12-25 (main session). Antares's own statement, quoted in POWER 2026-04-23 (cached), says R1 systems at JBSA are 'targeted for deployment by 2028 or earlier'; KSAT's 2029 is a different spokesperson quote on powering base assets. Both plans are on record, so the shipped 2028 is supported; the POWER page is added to the row's sources."
+  },
+  {
+   "id": "check-nano-supermicro-1",
+   "target": "nano-supermicro",
+   "file": "opportunities",
+   "claim": "MOU signed May 2026",
+   "verdict": "confirmed",
+   "evidence": "NANO Nuclear release dated 2026-05-06 announces a strategic MOU with Supermicro. The release says the MOU is non-binding and names NANO Nuclear's KRONOS MMR Energy System as the reactor offered. The shipped source is an aggregator (smrintel); the NANO release is the primary document.",
+   "sources": [
+    {
+     "label": "NANO Nuclear — NANO Nuclear Signs Strategic MOU with Supermicro (2026-05-06)",
+     "url": "https://nanonuclearenergy.com/nano-nuclear-signs-strategic-mou-with-supermicro-to-power-the-next-generation-of-ai-data-centers-with-advanced-nuclear-energy/",
+     "quote": "While the MOU is non-binding,",
+     "status": "fetched"
+    }
+   ]
+  }
+ ],
+ "items": []
+}

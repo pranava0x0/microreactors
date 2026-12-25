@@ -472,3 +472,10 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   defining these reactors in terms of thermal power level". The MWe figure was the chairman's intent in coverage. For any rule a row
   describes, check thresholds against the govinfo HTML (curl-readable, caches cleanly). Also, an MOU's "proposed" status can be
   stale by its own terms: the Blockfusion-NANO MOU set a 23-month framework from 2024-07-30. Read an MOU's term before filing it as live.
+
+- **2026-12-25: a federal law signed three weeks ago surfaced only as a politics-lane absence.** BAAJA (H.R. 2347, signed 12-03) ends
+  the NRC's mandatory uncontested hearings, yet no run since 12-03 filed it: the watcher and microreactor-keyword searches never
+  match a permitting bill, and the lane dismissed it as "before the window" with "signing status conflicting". The White House's
+  "Congressional Bill ... Signed into Law" notice (curl-readable) settles a signing date in one fetch. Search the week's enacted
+  bills by "nuclear licensing" as well as "microreactor". Same day, the deals lane called JBSA's 2028 wrong on a KSAT 2029 quote;
+  Antares's own "by 2028 or earlier" was already in `data/cache` (the 11-22 grep-the-cache note again).
