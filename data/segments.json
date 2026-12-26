@@ -425,11 +425,11 @@
    "name": "University of Illinois Urbana-Champaign and Nano Nuclear Kronos MMR",
    "status": "proposed",
    "power_class": "up to 15 MWe (45 MWt) per unit",
-   "timeline": "construction permit application dated 2026-03-27; NRC docketed it 2026-05-18; project first announced 2021",
+   "timeline": "construction permit application dated 2026-03-27; NRC docketed it 2026-05-18; NRC finished the draft safety evaluation in December 2026 and targets the final safety evaluation for May 2027; project first announced 2021",
    "sponsor": "University of Illinois Urbana-Champaign",
    "vendor": "Nano Nuclear Energy",
    "what_it_says": "UIUC and Nano Nuclear submitted a construction permit application to the NRC for a Kronos micro modular reactor on 31 March 2026, the first step of two-part Part 50 licensing for a research and test reactor. Each Kronos unit is designed for up to 15 MWe (45 MWt), and the 2021 plan was to re-power part of the coal-fired Abbott power station with it.",
-   "microreactor_read": "15 MWe is inside the 1-20 MW band and the host is a campus with a coal plant to displace. It would be licensed as a research and test reactor (the construction permit application filed on 31 March 2026 is under NRC review), so campus power is secondary to training and research, and no power price is published.",
+   "microreactor_read": "15 MWe is inside the 1-20 MW band and the host is a campus with a coal plant to displace. It would be licensed as a research and test reactor (the construction permit application filed on 31 March 2026 is under NRC review, with the final safety evaluation targeted for May 2027), so campus power is secondary to training and research, and no power price is published.",
    "sources": [
     {
      "label": "American Nuclear Society — UIUC submits MMR construction permit application (2026)",
@@ -465,6 +465,12 @@
      "label": "Grainger College of Engineering — NRC application story (2026)",
      "url": "https://grainger.illinois.edu/news/stories/NRC-application",
      "quote": "The application consists of hundreds of pages, including a safety analysis report",
+     "status": "fetched"
+    },
+    {
+     "label": "NANO Nuclear release (GlobeNewswire, text on StockTitan): U.S. Nuclear Regulatory Commission Accelerates Safety Review Schedule for University of Illinois Urbana-Champaign's Construction Permit Application for NANO Nuclear's KRONOS MMR (2026-12-23)",
+     "url": "https://www.stocktitan.net/news/NNE/u-s-nuclear-regulatory-commission-accelerates-safety-review-schedule-931a5jg6acy2.html",
+     "quote": "The NRC completed its draft SE milestone in December 2026, approximately two months ahead of the originally scheduled February 2027 milestone.",
      "status": "fetched"
     }
    ],
@@ -970,6 +976,26 @@
    ],
    "group": "ports-sites",
    "review": "Main session 2026-12-18: WNN page fetched by curl; the 10 MWe, 15,000 homes, non-binding and hundreds-of-megawatts statements are all on it. Segment and group set to the shipped ports row."
+  },
+  {
+   "id": "tillman-digital-gateway-nano-framework",
+   "segment": "data centers behind the meter",
+   "name": "Tillman Digital Gateway AI industrial zones (NANO Nuclear KRONOS framework)",
+   "status": "proposed",
+   "power_class": "15 MWe per KRONOS MMR unit; framework target 2 GW or more by the mid-2030s",
+   "timeline": "Non-binding framework dated 2026-08-24; site, licensing and financing agreements still to come",
+   "vendor": "NANO Nuclear Energy",
+   "what_it_says": "NANO Nuclear and Tillman Global Holdings signed a non-binding Strategic Commercial Framework naming NANO as Tillman's preferred nuclear technology provider for its planned US AI industrial zones. The reactor is the KRONOS MMR, a 15 MWe high-temperature gas-cooled design. The parties are targeting 2 GW or more of advanced nuclear capacity by the mid-2030s and 6 GW or more by 2040, subject to definitive agreements, customer commitments, financing and approvals. Tillman also gets warrants to buy up to $100 million of NANO stock, most of them vesting only on future binding reactor purchase commitments.",
+   "microreactor_read": "A 15 MWe unit sits inside the 1-20 MW band, so a gigawatt campus means stacking well over a hundred units. The 2 GW and 6 GW figures are targets, not orders; no site, load or price is named, and the warrants pay out only if binding orders follow.",
+   "sources": [
+    {
+     "label": "NANO Nuclear Energy: press release on the Tillman Global non-binding framework (2026-08-24)",
+     "url": "https://nanonuclearenergy.com/?p=117767",
+     "quote": "announced the signing of a non-binding Strategic Commercial Framework with Tillman Global Holdings",
+     "status": "fetched"
+    }
+   ],
+   "group": "compute-industry"
   }
  ]
 }

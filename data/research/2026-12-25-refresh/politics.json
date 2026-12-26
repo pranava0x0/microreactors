@@ -1,0 +1,78 @@
+{
+ "_meta": {
+  "captured": "2026-12-25",
+  "agent": "politics",
+  "scope": "Rules and deal design tab: politics and regulation. Type G checks on policy.json rows outside licensing; Type F dockets not in skip/dockets.json; Type N policy/regulatory items after 2026-12-22.",
+  "angles_run": [
+   "FY27 NDAA nuclear and microreactor provisions",
+   "state microreactor bills signed December 2026",
+   "California SB 978 backup diesel status",
+   "state PUC / IRP / RFP filings naming SMRs or microreactors, last 90 days",
+   "Texas Backup Power Package Program rule (16 TAC 25.513) status and technology list",
+   "Louisiana PSC nuclear tariff (Skrmetta)",
+   "Kentucky PSC 2025-00186",
+   "FY27 Energy and Water appropriations, DOE Office of Nuclear Energy",
+   "Army Janus policy, December 2026",
+   "White House nuclear executive orders, December 2026",
+   "DOE Reactor Pilot Program authorization, December 2026",
+   "Congress microreactor/SMR bills, December 2026",
+   "NRC commission approvals, December 2026",
+   "NRC Part 57 final rule status (read-only, licensing group not checked)",
+   "NJ BPU Power NJ Act expression-of-interest process",
+   "Federal permitting law (BAAJA) nuclear licensing title",
+   "CNSC microreactor licence decisions, December 2026"
+  ],
+  "absences": [
+   "No policy or regulatory event dated after 2026-12-22 found in any angle. Searches returned only earlier 2026 items or the NRC 2026 year-end summary (2026-12-23), which is a summary and not an event.",
+   "FY27 NDAA (H.R. 8800 / S. 4784): only committee-stage sources found (House committee June 2026; SASC summary). No final passage or conference text found, so no item.",
+   "FY27 Energy and Water appropriations: latest sources are June 2026 (CRS R48944 updated 2026-06-23). No enactment found.",
+   "Army Janus: latest coverage found is September 2026. No December 2026 policy announcement found.",
+   "White House nuclear executive order dated December 2026: none found. Results covered the May 2025 orders and 2026 follow-ups.",
+   "DOE Reactor Pilot Program: only the Radiant DOME criticality release (2026-12-16) surfaced, already shipped. No separate December authorization found.",
+   "Congress: no microreactor or SMR bill introduced in December 2026 found. House-passed nuclear bills H.R. 9612 and H.R. 3978 are dated November 2026, before the window.",
+   "NRC commission approvals: no advanced-reactor approval dated December 2026 found. The 2026 year-end release (2026-12-23) is a summary.",
+   "NRC Part 57 final rule: not found as final. An ANS item dated 2026-10-22 still describes it as proposed, and the newest source checked was early December 2026. Licensing group excluded from checks per task.",
+   "CNSC: no microreactor licence decision dated December 2026 found. Global First Power MMR project page lists status as paused, with the hearing and licence date to be confirmed.",
+   "California SB 978: leginfo.legislature.ca.gov and calmatters.digitaldemocracy.org both returned HTTP 403 to WebFetch. The only status record is a tracker snippet (last action 2026-05-14, held in committee). The Governor's 2026-09-22 data-center signing release (fetched) does not name SB 978 or mention diesel or backup generators. Status unverified, so no check written.",
+   "Texas TBPP (policy row 'Texas Backup Power Package Program excludes nuclear'): a fetched secondary summary (scttx.com, dated 2026-05-07) says systems must include gas or propane generation, battery storage and solar, and does not name nuclear. This is consistent with the shipped text. It is not a primary PUC page and is older than 60 days, so no confirmed check was written. The adopted 16 TAC 25.513 text was not reached.",
+   "Louisiana PSC 'nuclear tariff' (20-cent monthly fee proposed by Commissioner Skrmetta): proposed 2026-08-13, vote deferred to 2026-09-16. Outcome not found. No docket number found, and the proposal falls outside the 90-day window.",
+   "Kentucky PSC Case 2025-00186: docket shows an order dated 2026-04-24 and a later filing deadline of 2027-01-14. The April 24 order text was not retrieved, and the order predates the 90-day window.",
+   "Duke Energy Carolinas 2026 Resource Plan (filed 2026-08-24, outside the 90-day window): NCUC order expected by 2026-12-31 per a trade-press summary. Not yet decided as of the search. Not in skip/dockets.json.",
+   "NJ BPU Power NJ Act expression-of-interest: draft guidance released 2026-11-09 (in window), comment period closed 2026-12-04, Board decision slated January 2027. Release names only 'advanced nuclear' and does not name SMRs or microreactors (fetched), so it does not meet the Type F naming test and was not filed.",
+   "BAAJA federal permitting bill, nuclear title (Sections 1501-1504): Orrick (fetched, dated 2026-12-03) says Congress passed it on December 1. Signing status is reported inconsistently across secondary sources and was not verified against a primary source. The article body does not name SMRs or microreactors, and the date is before the window, so no item or docket was written. Candidate for the main session to verify.",
+   "DOE ALARA proposal dated 2026-12-22 (ANS snippet only, not fetched): same day as the newest shipped item and outside the strict after-2026-12-22 window. Not filed."
+  ]
+ },
+ "checks": [],
+ "dockets": [],
+ "items": [
+  {
+   "id": "baaja-nrc-uncontested-hearings-law-2026-12-03",
+   "date": "2026-12-03",
+   "headline": "New permitting law lets the NRC skip uncontested licensing hearings",
+   "companies": [
+    "U.S. Nuclear Regulatory Commission",
+    "U.S. Department of Energy"
+   ],
+   "category": "policy",
+   "what_happened": "The President signed H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), on December 3, 2026. Section 1501 amends Section 189(a) of the Atomic Energy Act so the NRC can issue covered construction permits, operating licenses, combined licenses and amendments after a 30-day public notice period without a hearing, if no affected person has asked for one. The law also adds public disclosure and congressional reporting requirements for DOE's authorizations of facilities in its nuclear demonstration initiatives.",
+   "why_it_matters": "For a microreactor licensed by the NRC, an uncontested construction permit or operating license no longer waits on a mandatory hearing. Reactors that DOE authorizes, such as those in the Reactor Pilot Program, face new disclosure and reporting requirements instead.",
+   "binding": true,
+   "binding_note": "Enacted law (H.R. 2347, signed 2026-12-03). The NRC's own procedures for the change are not yet reported.",
+   "sources": [
+    {
+     "label": "The White House: Congressional Bill H.R. 2347 Signed into Law (2026-12-03)",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+     "quote": "On Thursday, December 3, 2026, the President signed into law",
+     "status": "fetched"
+    },
+    {
+     "label": "Orrick: BAAJA: Sweeping Federal Permitting Reform Includes Key Changes to Nuclear Licensing (2026-12-03)",
+     "url": "https://www.orrick.com/en/Insights/2026/12/BAAJA-Sweeping-Federal-Permitting-Reform-Includes-Key-Changes-to-Nuclear-Licensing",
+     "quote": "following a 30-day public notice period without conducting a hearing if no affected person has requested one",
+     "status": "fetched"
+    }
+   ]
+  }
+ ]
+}

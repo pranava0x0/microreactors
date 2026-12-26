@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "captured": "2026-12-26",
+    "agent": "vendors",
+    "scope": "Vendors tab: Type G checks on shipped vendor rows (antares, radiant, evinci, bwxt-banr, general-atomics-ga-tes, aalo-x, oklo-aurora; valar-ward250 skipped, checked 12-23) and Type N items for vendor milestones dated after 2026-12-22 missing from skip/news.json.",
+    "angles_run": [
+      "Radiant Kaleidos DOME fuel loading and criticality status",
+      "Radiant full-power testing and DOE approval",
+      "Antares R1 / Mark-1 news",
+      "Aalo-X status and 2027 power operation",
+      "Last Energy PWR-5 readiness review and criticality",
+      "Deployable Energy Unity DOME selection",
+      "Natura MSR-1 Abilene status",
+      "NANO Nuclear ZEUS status",
+      "Westinghouse eVinci DOME and Janus Fort Drum",
+      "Janus program award and Fort Benning agreement",
+      "Oklo Aurora INL construction and Q3 2026 update",
+      "Steady Energy, Terra Innovatum, Blue Energy milestones",
+      "Fetched POWER Janus Five article for BWXT Fort Campbell and GA Fort Hood timing",
+      "Fetched DOE Office of Nuclear Energy Radiant criticality release (2026-12-16)"
+    ],
+    "absences": [
+      "No vendor milestone dated after 2026-12-22 found for any shipped vendor or for the unlisted 1-20 MWe designs (Deployable Energy, NANO KRONOS/ZEUS, Last Energy, Natura, Blue Energy, Terra Innovatum, Steady Energy). Searches returned items dated up to 2026-12-16 only.",
+      "Radiant full-power run and 150-hour campaign: no date published by DOE (fetched 2026-12-16 release) or by Radiant. Radiant's own news page returned HTTP 403, so Radiant's newest release could not be read directly.",
+      "Last Energy PWR-5: DOE documented safety analysis approved 2026-10-07; readiness review outcome not found. Not a shipped vendor row, and no dated post-12-22 event found.",
+      "Natura MSR-1: no news after September 2026 found; startup date conflicts (2026 per company statements, 2028 per Fortune July 2026). Not a shipped vendor row.",
+      "NANO ZEUS: newest item found is from March 2025; no current licensing or build status found.",
+      "Janus Fort Drum (eVinci) and Fort Hood (GA-EMS): no schedule or contract value published, consistent with shipped rows.",
+      "Aalo-X: newest source found is March 2026; no 2027 power-operation update found. Shipped row treated as settled per skip/recently-checked.md.",
+      "Oklo Aurora: Q3 2026 update (2026-11-06) gives startup 2028-2029, matching the shipped row. Not written as a check because the source was seen only in a search summary, not a fetched page."
+    ]
+  },
+  "checks": [],
+  "items": []
+}

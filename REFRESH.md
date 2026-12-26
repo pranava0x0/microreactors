@@ -466,3 +466,23 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   "announced on" before taking the byline date. Deep Fission's signed at-the-market agreement shipped `binding: false` while Oklo's
   (`oklo-atm-refresh-1b-2026-09-11`), the same instrument, is `true`: before setting `binding`, grep `data/news.json` for the
   same instrument and match it. The no-obligation term goes in `binding_note`.
+
+- **2026-12-24: a proposed rule's scope in a shipped row can come from the press, not the rule.** The licensing row said Part 57 was
+  "for reactors of 100 MWe or less"; the Federal Register text defines eligibility by a dose value and a fuel cap, "Rather than
+  defining these reactors in terms of thermal power level". The MWe figure was the chairman's intent in coverage. For any rule a row
+  describes, check thresholds against the govinfo HTML (curl-readable, caches cleanly). Also, an MOU's "proposed" status can be
+  stale by its own terms: the Blockfusion-NANO MOU set a 23-month framework from 2024-07-30. Read an MOU's term before filing it as live.
+
+- **2026-12-25: a federal law signed three weeks ago surfaced only as a politics-lane absence.** BAAJA (H.R. 2347, signed 12-03) ends
+  the NRC's mandatory uncontested hearings, yet no run since 12-03 filed it: the watcher and microreactor-keyword searches never
+  match a permitting bill, and the lane dismissed it as "before the window" with "signing status conflicting". The White House's
+  "Congressional Bill ... Signed into Law" notice (curl-readable) settles a signing date in one fetch. Search the week's enacted
+  bills by "nuclear licensing" as well as "microreactor". Same day, the deals lane called JBSA's 2028 wrong on a KSAT 2029 quote;
+  Antares's own "by 2028 or earlier" was already in `data/cache` (the 11-22 grep-the-cache note again).
+
+- **2026-12-26: a StockTitan page opens with an AI summary whose sentences read like the release.** The news lane quoted "The NRC
+  completed the draft safety evaluation in December 2026, about two months ahead of its February 2027 milestone" as `fetched`; that
+  sentence is StockTitan's "Rhea-AI" summary, while the GlobeNewswire release further down the same page says "completed its draft
+  SE milestone ... approximately two months ahead of the originally scheduled". Curl gets 9 bytes; Playwright gets the full page.
+  On a StockTitan source, quote from the text after "(GLOBE NEWSWIRE) --", never the summary block. Same day, the politics lane
+  checked `licensing` although its check step said "Do NOT check `licensing`" (the 12-11 fix held for two weeks, then failed once).

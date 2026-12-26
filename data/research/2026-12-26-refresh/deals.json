@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "captured": "2026-12-26",
+    "agent": "deals",
+    "scope": "Deals tab: Type G checks on shipped opportunities rows (not janus, anpi-jbsa, nano-supermicro, canada-src, not on recently-checked list settled readings); Type N items for buyer deals dated after 2026-12-22 absent from skip/news.json.",
+    "angles_run": [
+      "Eielson NOITA / NRC licensing status (search + fetch of DAF FAQ PDF, returned 403)",
+      "Buckley ANPI Radiant status (search; press-release fetch returned 403)",
+      "Malmstrom ANPI Westinghouse status (search)",
+      "DOE Reactor Pilot Program criticality count (search + fetch of DOE pilot page)",
+      "Aalo-X criticality date (fetch of DOE release dated 2026-07-06)",
+      "Equinix-Radiant preorder 2026 update (search)",
+      "Switch-Oklo 12 GW master agreement 2026 update (search)",
+      "Last Energy London Gateway / UK PDR (search + fetch of ONR summary)",
+      "Generic microreactor PPA / MOU / LOI / site selection, dated Dec 2026 (4 searches)",
+      "Oklo, Radiant, Aalo, Deployable, Valar, NANO, Westinghouse, Antares, Last Energy customer or site deals Dec 2026 (searches)",
+      "Oklo-Centrus HALEU contracts date (fetch of WNN; already shipped 2026-11-13)"
+    ],
+    "absences": [
+      "No in-band buyer deal (named buyer, site, vendor, dated 2026-12-23 or later) found in any search: Dec 2026 hits were out of band (Vistra-X-energy-Amazon 960 MW Beaver Valley JDA, 12-21; X-energy-Tract 960 MW JDAs, 12-16), dated before the band (NuScale-Missouri S&T MOU, 12-04, already shipped), or shipped (BWXT, Radiant, Antares, Deep Fission).",
+      "Eielson: fetches of the DAF microreactor FAQ PDF (Mar 2026) and the af.mil ANPI next-steps release returned HTTP 403, so the status of the Eielson NOITA, NRC licence and NEPA start could not be confirmed from a fetched page. Search summaries only (June 2026 AF CAMP newsletter, which says NEPA initiation anticipated Summer 2026).",
+      "Buckley: Radiant's Air Force press release (accessnewswire) returned HTTP 403. Search summaries only; no independent 2026 progress reporting found.",
+      "Equinix-Radiant: no 2026 update found; only the Aug 2025 preorder release. Settled reading left unchanged.",
+      "Oklo-Switch: no 2026 update found; the Dec 2024 non-binding master agreement wording is unchanged in search summaries. Did not fetch the Dec 2024 release.",
+      "Last Energy: ONR summary fetched and states 'The PDR was completed in June 2025' and that the review covered the PWR-20 concept, not a site. Not written as a check because the quote could not be confirmed verbatim from the model-summarised fetch. NEI gives July for the PDR date; Last Energy release gives June 2025.",
+      "doe-pilot Aalo-X: DOE release dated 2026-07-06 says criticality came 'Early Saturday' (2026-07-04) and exceeded the July 4th goal; it does not give the 12:20am time shipped in the row. Date consistent; time unverified. Not written as a check.",
+      "DOE Reactor Pilot Program page names five reactors plus Radiant (no count given on the page for Radiant); the 'sixth' count for Radiant is settled per recently-checked.md and was not re-checked."
+    ]
+  },
+  "checks": [],
+  "items": []
+}
