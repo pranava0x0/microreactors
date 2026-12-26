@@ -479,3 +479,10 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   "Congressional Bill ... Signed into Law" notice (curl-readable) settles a signing date in one fetch. Search the week's enacted
   bills by "nuclear licensing" as well as "microreactor". Same day, the deals lane called JBSA's 2028 wrong on a KSAT 2029 quote;
   Antares's own "by 2028 or earlier" was already in `data/cache` (the 11-22 grep-the-cache note again).
+
+- **2026-12-26: a StockTitan page opens with an AI summary whose sentences read like the release.** The news lane quoted "The NRC
+  completed the draft safety evaluation in December 2026, about two months ahead of its February 2027 milestone" as `fetched`; that
+  sentence is StockTitan's "Rhea-AI" summary, while the GlobeNewswire release further down the same page says "completed its draft
+  SE milestone ... approximately two months ahead of the originally scheduled". Curl gets 9 bytes; Playwright gets the full page.
+  On a StockTitan source, quote from the text after "(GLOBE NEWSWIRE) --", never the summary block. Same day, the politics lane
+  checked `licensing` although its check step said "Do NOT check `licensing`" (the 12-11 fix held for two weeks, then failed once).

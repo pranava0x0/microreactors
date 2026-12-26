@@ -1156,3 +1156,24 @@ uat_paths mean 1.69 (baseline 1.69, 0 swipes).
 | vendors | 135K | 0 records | no |
 
 ~604K agent tokens for 1 news item (main-session sourced from an absence) and 1 added source.
+
+## 2026-12-26: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Even day, but a Saturday (Boxing Day): news, politics, deals, vendors only; applications, costs and ideas skipped per the
+2026-11-14 weekend and 2026-12-06 notes. check_deploy exit 0 before starting; PR #50 is 2 days old, so no merge. Watcher (3 leads,
+all out of band), two main-session searches and the Federal Register API found no in-band event. The news lane found NANO's
+2026-12-23 release (NRC finished the KRONOS draft safety evaluation early; final safety evaluation now targeted for May 2027), but
+its quote was StockTitan's AI summary, not the release: the main session read the release text on the same page in Playwright,
+replaced the quote with the release's own sentence, added the draft environmental review's slip to March 2027, cached the page, and
+carried the milestone to the uiuc-kronos-mmr segment and uiuc-kronos site rows. The politics lane's only check was on `licensing`,
+which its prompt excluded; removed. Gates: verify_quotes MISMATCH 0, full test suite exit 0 (158 tests), uat_paths mean 1.69
+(baseline 1.69, 0 swipes).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 143K | 1 news item (quote replaced by main session) | yes |
+| politics | 134K | 1 check, on an excluded row; removed | no |
+| deals | 142K | 0 records | no |
+| vendors | 142K | 0 records | no |
+
+~561K agent tokens for 1 news item and 2 row updates.
