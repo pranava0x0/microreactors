@@ -1,0 +1,56 @@
+{
+ "_meta": {
+  "captured": "2026-12-26",
+  "agent": "news",
+  "scope": "News tab: 1-20 MW microreactor market events dated after 2026-12-22 (then the prior 60 days). Starts from skip/candidates.json (RSS/SEC watcher, since 2026-12-22), then company, DOE/INL and fuel sweeps. Skips skip/news.json ids and the events in recently-checked.md.",
+  "angles_run": [
+   "RSS candidates: Kairos/Omterra turbine capacity (WNN, POWER 12-23) judged out of band (Hermes 2 is a large plant); Vistra-Amazon 960 MW X-energy Pennsylvania (Utility Dive 12-23) judged out of band; neither fetched",
+   "general microreactor news late December 2026 (search)",
+   "Oklo, Aalo, Westinghouse eVinci December 2026 (search)",
+   "NANO Nuclear December 2026 (search, then fetch of GlobeNewswire release via StockTitan)",
+   "Last Energy PWR-5 December 2026 (search)",
+   "Aalo Atomics Aalo-X December 2026 (search)",
+   "Valar, Deployable Energy, Natura December 2026 (search)",
+   "Kairos, Terrestrial, Holtec December 2026 (search)",
+   "Deep Fission, Antares, Radiant week of 12-21 (search)",
+   "DOE Reactor Pilot Program next criticality, INL DOME and LOTUS (search)",
+   "HALEU delivery and microreactor fuel shipment December 2026 (search)",
+   "Radiant R-50 Oak Ridge Part 70 license decision (search)",
+   "Oklo Zeno Power americium-241 agreement, 2026-12-07 (fetch; in the prior-60-day window, not filed, see absences)",
+   "Westinghouse eVinci late December 2026 (search)"
+  ],
+  "absences": [
+   "Only one in-band event dated after 2026-12-22 was found and verified (NANO Nuclear KRONOS draft safety evaluation, 2026-12-23). The target of up to 12 items was not met because searches surfaced no further dated December 2026 microreactor events; the search index returned mostly ANS listings dated to about 12-18.",
+   "Not filed: Oklo-Zeno Power americium-241 supply agreements (announced 2026-12-07). Am-241 is space radioisotope-battery fuel, not a 1-20 MW reactor item; the fetch gave no quantities.",
+   "Not filed: Kairos Power Omterra turbine capacity for Hermes 2 (WNN and POWER 12-23) and Vistra-Amazon 960 MW X-energy Pennsylvania (Utility Dive 12-23). Both are outside the 1-20 MW band and were not fetched.",
+   "No NRC decision on Radiant's R-50 Part 70 license (docket 70-7045) found. The May 2026 ANS item says the review was accepted with an eight-month target; the NRC docket page was not fetchable.",
+   "No December 2026 item found for Westinghouse eVinci (last items September 2026), Aalo-X (last item March 2026, criticality status unverified), Last Energy PWR-5 (last items mid-2026, criticality status unverified), Deployable Energy, Natura Resources, Holtec SMR-160 or Terrestrial Energy.",
+   "No HALEU or TRISO delivery dated December 2026 found; latest HALEU items are July 2026 DOE allocations and the November MARVEL fuel delivery.",
+   "Blocked or unfetchable: NANO Nuclear's own IR pages (finviz and Morningstar copies returned 404 or 403), NRC press releases (403 to non-browser clients per candidates.json), Radiant and Oklo newsrooms (403), ANS Nuclear Newswire RSS (404 per candidates.json).",
+   "Fetch rule applied: WebFetch returns a model summary, so the quotes below are marked fetched only where the fetched text carried those words; the main session re-verifies them against raw bytes."
+  ]
+ },
+ "items": [
+  {
+   "id": "nano-kronos-draft-safety-evaluation-2026-12-23",
+   "date": "2026-12-23",
+   "headline": "NRC finishes draft safety review of NANO's KRONOS microreactor early",
+   "companies": [
+    "NANO Nuclear Energy"
+   ],
+   "category": "regulatory",
+   "what_happened": "NANO Nuclear said on December 23 that the University of Illinois Urbana-Champaign received an NRC review status letter for its KRONOS MMR construction permit application: the NRC completed its draft safety evaluation in December 2026, about two months ahead of the February 2027 milestone, and now targets the final safety evaluation for May 2027, four months earlier than September 2027. The draft environmental review moved from February to March 2027; the final environmental review stays at May 2027.",
+   "why_it_matters": "A construction permit is the NRC gate before the university can start building. NANO says the new schedule could allow a permit as early as late Q2 or Q3 2027, but these are NRC staff targets and the environmental review and the remaining regulatory proceedings are still to come.",
+   "binding": true,
+   "binding_note": "An NRC review step is complete, but the release says completing the draft and the revised schedule 'do not constitute a final safety determination or a construction permit decision.'",
+   "sources": [
+    {
+     "label": "NANO Nuclear release (GlobeNewswire, text on StockTitan): U.S. Nuclear Regulatory Commission Accelerates Safety Review Schedule for University of Illinois Urbana-Champaign's Construction Permit Application for NANO Nuclear's KRONOS MMR (2026-12-23)",
+     "url": "https://www.stocktitan.net/news/NNE/u-s-nuclear-regulatory-commission-accelerates-safety-review-schedule-931a5jg6acy2.html",
+     "quote": "The NRC completed its draft SE milestone in December 2026, approximately two months ahead of the originally scheduled February 2027 milestone.",
+     "status": "fetched"
+    }
+   ]
+  }
+ ]
+}
