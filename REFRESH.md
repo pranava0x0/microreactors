@@ -486,3 +486,10 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   SE milestone ... approximately two months ahead of the originally scheduled". Curl gets 9 bytes; Playwright gets the full page.
   On a StockTitan source, quote from the text after "(GLOBE NEWSWIRE) --", never the summary block. Same day, the politics lane
   checked `licensing` although its check step said "Do NOT check `licensing`" (the 12-11 fix held for two weeks, then failed once).
+
+- **2026-12-27: the White House briefings index answers "was it signed?" for every bill in one fetch.** The politics lane left the
+  FY2027 NDAA (a transportable-microreactor provision) as "status unknown" after search results showed only the FY2026 signing.
+  `curl -A "Mozilla/5.0" https://www.whitehouse.gov/briefings-statements/` lists each month's "Congressional Bill ... Signed into
+  Law" links; December 2026 has only H.R. 11270 (farm bill), so the NDAA is not law. Check that index before treating any bill as
+  enacted or pending. Same day, the merge review found the segments intro at "35 named projects" after the 12-24 Tillman row made
+  36 (the 12-04/12-08 count-rot note, a third time): re-count `_meta.what_this_is` in the run that adds the row.

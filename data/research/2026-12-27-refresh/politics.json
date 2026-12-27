@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "captured": "2026-12-27",
+    "agent": "politics",
+    "scope": "Rules and deal design tab: politics and regulation. Type G checks on non-licensing policy.json rows (licensing group and ferc-el25-49 excluded per task); Type F dockets not in skip/dockets.json filed or decided since about 2026-09-28; Type N policy/regulatory items dated after 2026-12-23.",
+    "angles_run": [
+      "CA SB 978 status (diesel backup row) - search, leginfo/legiscan/calmatters fetches blocked (403)",
+      "Texas Backup Power Package Program 16 TAC 25.513 (diesel row) - search, Texas Register fetches returned redirect/404; EnergyChoiceMatters 2026-05-08 fetched but excerpt truncated",
+      "FY2027 NDAA nuclear and microreactor provisions - search (House H.R. 8800 committee text, final text released 2026-12-09)",
+      "FY2027 Energy and Water appropriations, Office of Nuclear Energy - search (committee-stage bills only)",
+      "NRC Commission votes December 2026 - search (no vote found; 2026-12-23 year-end release is on the boundary, not an item)",
+      "State PUC/IRP dockets naming SMRs or microreactors, late 2026 - search (Indiana Maple Creek II petition filed 2025-12-19; Missouri, Utah, Nevada, Santee Cooper results not SMR-specific)",
+      "Indiana IURC SMR petitions - search",
+      "Governor signings of SMR or microreactor laws, December 2026 - search (Pennsylvania Act 37 of 2026 is a July signing, out of window)",
+      "DoW / Army / Air Force microreactor policy, December 2026 - search (Janus coverage dated 2025-26 only)",
+      "Congressional microreactor bills introduced December 2026 - search (H.R. 11449 and H.R. 11467 are nuclear-adjacent, not microreactor-specific)",
+      "Federal Register microreactor and NRC/DOE nuclear notices, December 2026 - search (nothing dated in window found)",
+      "Texas Advanced Nuclear Energy Office awards, December 2026 - search (TANDF first-round awards already shipped 2026-12-13; settled, not re-filed)"
+    ],
+    "absences": [
+      "No Type G check written. SB 978 (skip/policy.json diesel row 'California's diesel rules leave nuclear off the eligible list'): the shipped 'held in Senate Appropriations since May 14, 2026' status could not be read from leginfo.legislature.ca.gov (HTTP 403), legiscan.com (HTTP 403) or calmatters.digitaldemocracy.org (HTTP 403). Search snippets only (LegiScan listing a May 14, 2026 hold) are not a fetched page, so no verdict.",
+      "No Type G check written. Texas Backup Power Package row ('fixes the technology mix to natural gas or propane generation, battery storage and solar. Nuclear is not an eligible source'): the Texas Register adopted-rules page for 16 TAC 25.513 redirected and then returned no rule text. The EnergyChoiceMatters 2026-05-08 article fetched says 'The systems must include a combination of natural gas or propane generation, battery storage, and solar generation' with the sentence continuing beyond the excerpt, and does not mention nuclear or the adoption date. Cannot confirm the 'nuclear is not an eligible source' reading verbatim.",
+      "Final FY2027 NDAA status unknown. The House bill (H.R. 8800) carries a Harrigan amendment calling for a transportable microreactor program in the Indo-Pacific Command (committee text, mid-2026). Final text was released 2026-12-09 per a search snippet; no final passage or signing found in window.",
+      "FY2027 Energy and Water appropriations: no enacted or conference bill found. Only the request and House and Senate committee-stage bills (CRS update dated 2026-06-23).",
+      "No NRC Commission vote or approval dated 2026-12-24 to 2026-12-27 found. The NRC year-end release dated 2026-12-23 is on the boundary and not counted as an item.",
+      "No new Type F dockets found. Searched Indiana (IURC Maple Creek Energy II petition, filed 2025-12-19, outside the 90-day window), Missouri, Utah, Nevada, Kentucky and Santee Cooper; none names an SMR or microreactor filing dated 2026-09-28 or later. Utility-side SMR filings in the results were federal NRC permits, not state commission dockets.",
+      "No governor signing of an SMR or microreactor law dated December 2026 found. Pennsylvania Act 37 of 2026 (House Bill 2017, SMR and micro reactor definitions) is a July 2026 signing, so out of window. West Virginia HB 4491 (introduced 2026-01-19) has no passage record found.",
+      "No Department of War, Army or Air Force microreactor policy memo dated December 2026 found. Janus program coverage in results is from 2025 and spring 2026.",
+      "No congressional microreactor-specific bill introduced in December 2026 found. Nuclear bills found: H.R. 11449 (CTEP reauthorization and Russian nuclear energy, introduced 2026-12-15) and H.R. 11467 (nuclear workforce, introduced 2026-12-16). Neither is microreactor-focused.",
+      "No Federal Register notice dated December 2026 on microreactors found. Results were from February to October 2026 (Part 57 proposed 2026-05-01, still not final per October 2026 coverage; DOE/DoD-authorized-design final rule 2026-10-22).",
+      "Not checked: Price-Anderson and 45Y/48E credits. Neither appears as a row in skip/policy.json; the arguments file mentions Price-Anderson only. Part 57 and the DOE pilot track sit in the licensing group, which the task excluded.",
+      "Search budget: 18 web searches and 7 fetches used of about 25 and 20. Most primary legislative and regulatory sites (leginfo, legiscan, calmatters, Texas Register) returned HTTP 403, 404 or redirects, which limited verification."
+    ]
+  },
+  "checks": [],
+  "dockets": [],
+  "items": []
+}

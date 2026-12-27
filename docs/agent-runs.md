@@ -1177,3 +1177,20 @@ which its prompt excluded; removed. Gates: verify_quotes MISMATCH 0, full test s
 | vendors | 142K | 0 records | no |
 
 ~561K agent tokens for 1 news item and 2 row updates.
+
+## 2026-12-27: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Odd day, a Sunday after Christmas: news and politics only. The watcher (3 leads, all out of band), two main-session searches
+and the Federal Register API all came back empty, so the 2026-12-01 quiet-day note applies. check_deploy exit 0 before
+starting. Both lanes filed 0 records. The politics lane's absences named the FY2027 NDAA's transportable-microreactor
+provision; the White House briefings index (curl-readable) shows December's only bill signing is H.R. 11270 (farm bill,
+12-23), so the NDAA is not law yet. Merge-gate review of PR #50 (3 days old) found one defect: the segments intro still said
+"35 named projects" after the 12-24 Tillman row made 36. Fixed. Gates: verify_quotes MISMATCH 0, full test suite exit 0
+(158 tests), uat_paths mean 1.69 (baseline 1.69, 0 swipes).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 159K | 0 records | no |
+| politics | 151K | 0 records | no |
+
+~310K agent tokens for 0 records; the review fix came from the main session.
