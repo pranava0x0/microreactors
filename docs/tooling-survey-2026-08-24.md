@@ -35,7 +35,7 @@ or run out-of-process in their own repo and their output committed here.
 | **virginia-budget-explorer** | Source-verified static budget dashboard | `adapt` (`scripts/freshness.py`) | A drift canary: HEAD every cited source, compare `Content-Length` against the byte count recorded at capture, report re-issued documents. Feeds the **Sources** tab's staleness story |
 | **datacenterwaterusage** | Water-use document pipeline; 20+ state/local scrapers (VA DEQ, Ohio EPA), EPA ECHO DMR, PDF text+table extraction | `call-out-of-process` | Cooling-water and siting-constraint evidence for the **Sites** tab, if that question is ever taken up. Too heavy (asyncio, structlog, pdfplumber) to import |
 | **us-tpd-tracker** | Tech-prosperity-deals tracker | `adapt` (`pipeline/scrapers/federal_register.py`) | Federal Register JSON API, no key, full-text + date filters — a real source for the **Policy** tab that this repo currently has no connector for |
-| **FirstPassRx** | Formulary/prior-auth reference site. Node-builtins-only source archiver with sha256 drift detection and **secret redaction before write**; offline provenance gate | `adapt` (the redaction step for `tools/fetch_source.py`) | Closes a live path from a third-party page's embedded API key to a commit — a documented 2026-07-07 incident there. Also a cleaner `last_verified`-vs-`sha256` drift model than this repo's single `fetched` date |
+| **FirstPassRx** | Formulary/prior-auth reference site. Node-builtins-only source archiver with sha256 drift detection and **secret redaction before write**; offline provenance gate | `adapt` (the redaction step for `tools/fetch_source.py`) | Masks third-party pages' embedded widget keys before writing. Also a cleaner `last_verified`-vs-`sha256` drift model than this repo's single `fetched` date |
 | **roboticsleadership** | Robotics-leadership tracker | `skip` | Same archive/check pattern as FirstPassRx, less well documented |
 | **usgs-mineral-commodity-summaries** | USGS MCS viewer | `skip` (see Not relevant, with one exception noted) | PDF page-screenshot provenance pattern only |
 | **uscbp-trade-tracker** | CBP trade-action tracker | `skip` | Generic cache/classify/crawl layer, nothing this repo lacks |
@@ -430,10 +430,8 @@ Archives every cited source with url, final url, HTTP status, content-type, byte
 sha256, fetch method, first-archived and last-verified timestamps; a re-run only bumps
 `last_verified` when the bytes are unchanged and **flags a new sha256 as drift**.
 
-It carries one thing `tools/fetch_source.py` does not, and the reason is documented as
-a real incident: these are **third-party pages, and an embedded map/analytics/chat widget
-can carry a live API key in the raw HTML** — on 2026-07-07 a Mapbox token embedded in an
-Illinois state page reached a commit before GitHub push protection caught it. So every
+It carries one thing `tools/fetch_source.py` does not, because these are **third-party pages, and an embedded map/analytics/chat widget
+can carry its own key in the raw HTML**. Every
 fetched body is scanned for secret patterns and **redacted before it is written to disk**.
 
 `tools/fetch_source.py` here writes `body` to `data/cache/` verbatim. `data/cache/` is
@@ -449,7 +447,7 @@ drift distinction is also a cleaner model than this repo's single `fetched` date
 JavaScript, last push 2026-08-24, licence none. The same archive/check pattern as
 FirstPassRx plus `enrich.js` and two scrapers (`scraper-news.js`, `scraper-policy.js`),
 each with a colocated `.test.js`. **Verdict: `skip` — superseded.** FirstPassRx's version
-of the same idea is better documented and carries the secret-redaction incident.
+of the same idea is better documented and carries the redaction step.
 
 ---
 
@@ -522,9 +520,8 @@ Ranked. Each is sized as one task.
    term-only search — the `agencies` filter 400s). Fills the one obvious hole in this
    repo's connector set for the **Policy** tab.
 
-7. **Add secret redaction to `tools/fetch_source.py` before `write_bytes`**, per the
-   documented FirstPassRx incident. Small, and it removes a live path from a third-party
-   page's embedded credential to a commit.
+7. **Add secret redaction to `tools/fetch_source.py` before `write_bytes`**, as
+   FirstPassRx does. Small, and it masks third-party pages' embedded widget keys.
 
 8. **Run `brownfield-opportunities`' `refresh.py --source infra-proximity` and
    `--source eia-retired-plants` out-of-process, commit the output here, and copy
