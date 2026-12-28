@@ -409,7 +409,7 @@ one may simply have no live equivalent now that the project is off.
 ## 2026-10-27: refresh
 
 - **Open · tooling · SEC EDGAR 403.** `tools/news_watch.py` sends the GitHub noreply address
-  as its SEC contact after the history rewrite; efts.sec.gov answers 403 for that domain
+  as its SEC contact; efts.sec.gov answers 403 for that domain
   (a generic contact gets 200). The SEC leg of the watcher is dark until `SEC_CONTACT_EMAIL`
   (PR #29) is set to a real mailbox. Root cause: **code bug** (contact domain rejected).
 - **Fixed · UI · #home deep link landed 528px down on phones.** The Home section is the one

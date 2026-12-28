@@ -101,8 +101,7 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   run had verified. Before a manual run, check `gh pr list --search head:refresh/` and the
   sessions list; a routine that finds an uncommitted pass dir it did not create should stop.
   `refresh_integrate.py` re-runs now append to `refresh-<date>.json` instead of overwriting it.
-- **2026-10-27: SEC EDGAR full-text search 403s the GitHub noreply address.** After the history
-  rewrite that removed the personal email, `news_watch.py` sends
+- **2026-10-27: SEC EDGAR full-text search 403s the GitHub noreply address.** `news_watch.py` sends
   `2497510+pranava0x0@users.noreply.github.com` and efts.sec.gov answers 403 (a generic
   `@example.org` contact gets 200, so it is the domain, not the tool). The SEC leg is dark until
   the contact is read from `SEC_CONTACT_EMAIL` (open PR #29) and that variable is set to a real
