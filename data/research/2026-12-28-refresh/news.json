@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "captured": "2026-12-28",
+    "agent": "news",
+    "scope": "News tab: 1-20 MW microreactor events dated after 2026-12-23, then any gap in the prior 60 days not already in skip/news.json. No in-band event found that meets the fetched-source rule.",
+    "angles_run": [
+      "skip/candidates.json triage (3 RSS candidates: Kairos/Omterra turbine slot, Vistra-Amazon 960 MW X-energy, Kairos Hermes 2 turbine article)",
+      "Oklo-Lightbridge MOU amendment (12-17) fetched and checked against 1-20 MW rule",
+      "Blue Energy NRC Part 1 construction permit docketing",
+      "Last Energy PWR-5 status",
+      "Deployable Energy Unity / DOME and Aalo status",
+      "Reactor Pilot Program / Launch Pad status late December",
+      "Westinghouse eVinci, Holtec, LOTUS sweep",
+      "Oklo Zeno americium isotope offtake (12-07) reviewed, out of band",
+      "Personnel and executive appointments (December 2026)",
+      "Natura, Terrestrial Energy, Standard Nuclear late-December sweep",
+      "ANS Nuclear Newswire late-December microreactor items",
+      "Setbacks and cancellations (December 2026)",
+      "HALEU and TRISO fuel deliveries (December 2026)"
+    ],
+    "absences": [
+      "No in-band (1-20 MW) event dated 2026-12-24 to 2026-12-28 found on any primary page. Every December microreactor event surfaced by search is already in skip/news.json (Radiant criticality, MARVEL, Valar Ward 250, Antares Series D, Deep Fission ATM, BWXT TRISO, DOE part 835, BAAJA).",
+      "Kairos Omterra turbine slot (candidate, WNN/POWER 12-23; POWER/NEI reported a 12-17 date) not filed: Hermes 2 is a 50 MWe unit (ANS) or 2x35 MWt (NRC 2024 permit); outside the 1-20 MW band and it changes nothing for a microreactor buyer.",
+      "Vistra-Amazon 960 MW X-energy Pennsylvania (candidate, Utility Dive 12-23) not filed: large SMR build, out of band.",
+      "Oklo-Lightbridge MOU amendment (Dec 17, 2026, per WNN): not filed. WNN says the MoU 'does not commit either company to pursue the proposed projects'; the article gives no MW rating for Groves-1 and does not tie the fuel work to a 1-20 MW reactor. Remains a main-session watch item.",
+      "Oklo-Zeno americium-241 supply for space nuclear batteries (Dec 7): isotope offtake, not a reactor sale to a 1-20 MW buyer; not filed.",
+      "Blue Energy Part 1 construction permit docketing (NRC/Federal Register public-inspection 2026-24422): single BWRX-300 at Victoria, Texas, a ~300 MWe unit, out of band; not filed. Financing caveat quoted in trade press: not more than 50 percent of construction cost committed.",
+      "Last Energy PWR-5 (Texas A&M RELLIS) criticality: no primary page found confirming it has happened as of 2026-12-28; the last sourced milestone is the May 2026 PDSA already in skip/news.json. Not filed.",
+      "Deployable Energy Unity: DOME full-power test selection (ANS 2026-10-02) and criticality are already shipped or pre-date the window. No new late-December item found.",
+      "Aalo Atomics: no dated late-December event found; company timeline (critical test reactor Q3 2026) is a projection, not a shipped event. Not filed.",
+      "Westinghouse eVinci, Holtec, Blue Energy, INL LOTUS: no December 2026 microreactor event found. Holtec items found are light-water SMRs (out of band).",
+      "Personnel: NANO Nuclear CEO appointment result turned out to be a 2022 release; ARC Clean Technology CTO (Dec 15, 2026) is an ARC-100 SMR (100 MWe class, out of band). No in-band executive change found in the window.",
+      "Terrestrial Energy Texas A&M RELLIS siting agreement is dated 2026-06-23 (ANS): outside the 60-day gap window; no MW rating given in the source.",
+      "Setbacks: Nuclearelectrica ended its NuScale partnership (Dec 9-11, 2026) for a 77 MWe Romanian project; out of band. No microreactor delay or cancellation dated in the window was found.",
+      "Fuel: no HALEU or TRISO delivery dated after 2026-12-23 found. Radiant and Project Pele fuel deliveries pre-date the window and are shipped or older.",
+      "ANS Nuclear Newswire RSS path (skip/candidates.json _meta) returns 404, and NRC, Radiant and Oklo IR pages return 403 to non-browser clients; primary-page verification for those companies was not possible this pass."
+    ]
+  },
+  "items": []
+}

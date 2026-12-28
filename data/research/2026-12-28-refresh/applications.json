@@ -1,0 +1,132 @@
+{
+ "_meta": {
+  "captured": "2026-12-28",
+  "agent": "applications",
+  "scope": "Applications tab: Type G checks on up to 8 shipped segment, deployment-site or region rows most likely to have moved (lunar, university reactors, Steady Energy, Last Energy, Canadian and Alaska north, data-center sites); Type S named buyer projects in segments the tab covers thinly (data centers behind the meter, mines, municipal utilities, hospitals, disaster recovery, hydrogen, desalination, maritime, district heat); Type E regions not in skip/regions.json not attempted.",
+  "angles_run": [
+   "Type G: Penn State eVinci (search + no fetch; row not contradicted)",
+   "Type G: Last Energy DP World London Gateway PWR-20 (search; no 2026 update found)",
+   "Type G: NASA Lunar Reactor-1 / fission surface power (search + fetch of ANS 2026-11-24)",
+   "Type G: Steady Energy LDR-50 Helen pilot (search; row not contradicted)",
+   "Type G: Aalo / Crusoe INL data center (search; row consistent)",
+   "Type G: CSMC Arctic microreactor (search; row consistent)",
+   "Type G: Oklo / Wyoming Hyperscale Aspen Mountain (search; no 2026 update)",
+   "Type G: Copper Valley Electric Valdez (search; no 2026 news, row tabled stands)",
+   "Type S: Valar Project Beehive Utah data-center campus (search + fetch of KPBS/NPR and ANS)",
+   "Type S: Los Alamos County Department of Public Utilities microreactor consideration (search + fetch of Utility Dive)",
+   "Type S: mine-site SMR deals (search + fetch of WNN Kyuchus article)",
+   "Type S: hospital microreactor power (search; none found)",
+   "Type S: hydrogen / ammonia microreactor offtake (search; none found)",
+   "Type S: disaster-recovery microreactor deployments (search; none civilian found)"
+  ],
+  "absences": [
+   "Hospitals: searched 'microreactor hospital power agreement 2026 MW'; no hospital-specific microreactor deal found. Results were military and utility deals only.",
+   "Hydrogen / ammonia: no nuclear microreactor hydrogen project with a 2026 offtake found. GH Power's Hamilton offtake (2026-09) is an aluminum-water reactor, not nuclear, so excluded.",
+   "Disaster recovery: no 2026 civilian disaster-recovery microreactor deployment found. Results were INL framing, a 2026 Pentagon/DOE airlift of a 5 MW unit to Utah (a test, not a disaster deployment), and an engrXiv preprint.",
+   "Desalination, maritime and district heat: not re-searched this pass; shipped rows (inl-marvel-desalination, hornbeck-deployable-unity-maritime-mou, steady-energy rows) were not contradicted by anything I fetched.",
+   "Military civilian loads: not separately searched; Army JANUS sites are already in deployment_sites.json.",
+   "Type E regions: none attempted. Budget went to Type G and Type S. No new region was identified with both a price and a load number.",
+   "NASA Lunar Reactor-1 award: no award found. The request for proposals deadline (2026-12-21) and issue date are from search summaries only and are not written into any record.",
+   "Valar Project Beehive: sources disagree on unit rating (NPR 25 MWe; ANS minimum 21 MWe) and aggregate (9.6 GW stated; 456 x 25 MWe would be about 11.4 GW). Not reconciled; both figures are carried as stated. The NPR-derived quotes are from a model-summarized fetch and should be re-verified against the raw page.",
+   "Los Alamos County: only one document (Utility Dive) was fetched; no county document confirms the consideration.",
+   "Seligdar Kyuchus: the WNN article date was not confirmed in the fetched text; only the mid-2028 supply start is written.",
+   "Penn State eVinci: 2026 items found (Penn State MOU; Westinghouse eVinci cold criticality at NCERC, ANS 2026-08-26) but not fetched, so not written; the shipped LOI row is not contradicted.",
+   "London Gateway (Last Energy): no 2026 update on the project found; the shipped 2030 aim is unverified for 2026 but not contradicted.",
+   "Steady Energy LDR-50: search summaries give spring 2027 pilot operations and a Business Finland loan; not fetched, so not written.",
+   "Copper Valley Electric (Valdez): no 2026 news found; the shipped tabled status stands on absence of evidence only.",
+   "Oklo / Wyoming Hyperscale (Aspen Mountain): no 2026 update found; the shipped non-binding LOI description stands.",
+   "Aalo / Crusoe: consistent with shipped row; the 2026-09 Crusoe Spark deployment at INL is unconfirmed and not written."
+  ],
+  "review": []
+ },
+ "applications": [
+  {
+   "id": "valar-project-beehive-utah",
+   "segment": "data centers",
+   "name": "Valar Atomics Project Beehive campus on public land in Utah",
+   "status": "proposed",
+   "power_class": "25-megawatt electric units (Valar); about 9.6 GW aggregate for the campus",
+   "timeline": "first reactors coming online sometime in 2028; full site could be completed by 2032; BLM still reviewing the application for completeness (filed 2026-09-30)",
+   "sponsor": "Valar Atomics",
+   "vendor": "Valar Atomics",
+   "what_it_says": "Valar Atomics has applied to the Bureau of Land Management for a data-center campus with some 456 small reactors. In aggregate the reactors would produce around 9.6 GW for the data centers. ANS estimates each unit at a minimum of 21 MWe, and it is not yet settled whether Valar would license under Part 53, Part 57, Part 50 or Part 52.",
+   "microreactor_read": "Each unit is at or just above the 1-20 MW band (21-25 MWe), so the unit size matches, but a 1-20 MW buyer would take one block of this campus, not the campus. No power price is published and the project is pre-approval.",
+   "sources": [
+    {
+     "label": "KPBS (NPR) — A startup wants to build a massive nuclear-powered data center on public land in Utah (2026-09-30)",
+     "url": "https://www.kpbs.org/news/science-technology/2026/09/30/a-startup-wants-to-build-a-massive-nuclear-powered-data-center-on-public-land-in-utah",
+     "quote": "In aggregate, the reactors would produce around 9.6 gigawatts of power for the data centers",
+     "status": "fetched"
+    },
+    {
+     "label": "American Nuclear Society — Details emerge on Valar's Utah plans (2026-10-05)",
+     "url": "https://www.ans.org/news/2026-10-05/article-8462/details-on-valars-utah-plans/",
+     "quote": "meaning each Valar reactor would be rated at a minimum of 21 MWe",
+     "status": "fetched"
+    }
+   ],
+   "review": "Held: ANS rates each unit at a minimum of 21 MWe and Valar says 25 MWe, above the 1-20 MW band, on a 9.6 GW campus."
+  },
+  {
+   "id": "los-alamos-county-microreactors",
+   "segment": "municipal utilities",
+   "name": "Los Alamos County Department of Public Utilities microreactor option",
+   "status": "proposed",
+   "power_class": "5-MW to 20-MW microreactors (under consideration, not selected)",
+   "timeline": "no decision made as of the Utility Dive coverage; state law would need to change before utilities can seriously consider nuclear",
+   "sponsor": "Los Alamos County Department of Public Utilities",
+   "what_it_says": "The county's small utility is considering 5-MW to 20-MW microreactors paired with long-duration energy storage to meet future power needs. The article reports no decision and says state law would need to change before utilities can seriously consider nuclear projects.",
+   "microreactor_read": "The 5-20 MW range sits inside the band, but this is an early consideration with no load figure, price or procurement published.",
+   "sources": [
+    {
+     "label": "Utility Dive — Utilities eye small modular nuclear reactors for reliability as hyperscaler demand grows (2026)",
+     "url": "https://utilitydive.com/news/utilities-eye-small-modular-nuclear-reactors-for-reliability-as-hyperscaler/829681",
+     "quote": "is considering 5-MW to 20-MW microreactors paired with long-duration energy storage to meet future power needs",
+     "status": "fetched"
+    }
+   ],
+   "review": "Held for a human: in band (5-20 MW) and supported by Utility Dive 2026-09-04, but a municipal utility belongs with the utilities sector tab, not a segments.json group. The 'state law would need to change' line is Reyes's statement about New Mexico, not the county's; reword if shipped."
+  },
+  {
+   "id": "seligdar-kyuchus-rithm-200n",
+   "segment": "mines",
+   "name": "Seligdar Kyuchus gold project, Russia, with Rusatom Overseas RITM-200N",
+   "status": "contracted",
+   "power_class": "at least 35 MW of nuclear-generated energy (land-based RITM-200N SMR)",
+   "timeline": "40 years of supply starting from mid-2028",
+   "sponsor": "Seligdar",
+   "vendor": "Rusatom Overseas (RITM-200N)",
+   "what_it_says": "The agreement signed by Rusatom Overseas and Seligdar supplies the Kyuchus gold project with electricity from a RITM-200N SMR for 40 years, starting from mid-2028. The terms see the mine using at least 35 MW of nuclear-generated energy.",
+   "microreactor_read": "At 35 MW or more this sits above the 1-20 MW band and is a full SMR, not a microreactor, so it does not fit the band. No price is published. It does show a mine signing a long supply term for nuclear power.",
+   "sources": [
+    {
+     "label": "World Nuclear News — Deal signed for nuclear to power Russian gold mine",
+     "url": "https://world-nuclear-news.org/Articles/Deal-signed-for-nuclear-to-power-Russian-gold-mine",
+     "quote": "The deal is for 40 years of electrical power supply from the SMR with a RITM-200N reactor, starting from mid-2028.",
+     "status": "fetched"
+    }
+   ],
+   "review": "Held: at least 35 MW from a RITM-200N SMR, above the 1-20 MW band (the record's own read)."
+  }
+ ],
+ "checks": [
+  {
+   "id": "check-nasa-doe-fsp-lunar-1",
+   "target": "nasa-doe-fsp-lunar",
+   "file": "segments",
+   "claim": "NASA directive: launch-ready by first quarter of fiscal 2030; DOE-NASA agreement 2026-01-13",
+   "verdict": "outdated",
+   "evidence": "American Nuclear Society (2026-11-24) reports NASA's current timeline for Lunar Reactor-1: \"According to NASA's timeline, the agency expects LR-1 to be launch-ready by December 2030.\" The same article gives the 20 kWe requirement. December 2030 falls after the first quarter of fiscal 2030 (October to December 2029). The earlier directive wording was not re-fetched.",
+   "correction": "NASA's 2025 directive: on the Moon by the first quarter of fiscal 2030; the 2026 LR-1 solicitation: launch-ready by December 2030; DOE-NASA agreement 2026-01-13",
+   "sources": [
+    {
+     "label": "American Nuclear Society — NASA solicits lunar reactor proposals (2026-11-24)",
+     "url": "https://www.ans.org/news/article-8617/nasa-solicits-lunar-reactor-proposals/",
+     "quote": "According to NASA's timeline, the agency expects LR-1 to be launch-ready by December 2030.",
+     "status": "fetched"
+    }
+   ],
+   "review": "Main session 2026-12-28: kept outdated. The row's 2025 NASA RFI source says 'first quarter of fiscal year 2030'; its own ANS source (2026-11-24) says 'launch-ready by December 2030'. Both dates kept with their documents; what_it_says hand-edited to match."
+  }
+ ]
+}
