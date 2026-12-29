@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "captured": "2026-12-24",
+    "agent": "deals",
+    "scope": "Deals tab: Type G checks on shipped opportunities rows not on recently-checked.md; Type N items for buyer deals dated after 2026-12-22 missing from skip/news.json.",
+    "angles_run": [
+      "Eielson ANPI Oklo NOITA status (search; Air Force pages returned 403 on fetch)",
+      "JBSA ANPI Antares selection and contract status (search)",
+      "Oklo-Switch binding PPA status 2026 (search)",
+      "Buckley ANPI Radiant status (search)",
+      "Malmstrom ANPI Westinghouse eVinci status (search)",
+      "Last Energy Thames Freeport / London Gateway status (search)",
+      "Last Energy US sites (Haskell County TX, Feb 2025 source, out of window) (search)",
+      "New buyer deals dated 2026-12-22 to 2026-12-24: microreactor PPA, MOU, LOI, site selection (search x4)",
+      "Oklo December 2026 announcements (search)",
+      "Aalo, Valar, Deployable December 2026 agreements (search)"
+    ],
+    "absences": [
+      "No Type G check written: no fetched primary page confirmed, corrected or contradicted a shipped opportunities row in this window. Air Force pages (eielson.af.mil, afmc.af.mil) returned HTTP 403 to WebFetch, so the Eielson NOITA and NEPA timing could not be fetched; the only 2026 Eielson source seen was an Air Force newsletter dated 2026-06-18 (search summary, not fetched) describing NEPA start in summer 2026 and a 2030 completion estimate. Shipped Eielson row states no completion year, so no correction is indicated.",
+      "anpi-jbsa: search summaries show selection (2026-04-22) and no JBSA-specific contract award; shipped row consistent. Not fetched; no verdict written.",
+      "anpi-buckley: search summaries show April 2026 selection and a July 2026 fuel allocation; the Radiant Janus binding award (Aug 2026) is on the recently-checked list. Not fetched; no verdict written.",
+      "anpi-malmstrom: search summaries show April 2026 selection of Westinghouse Government Services; shipped 5 MWe matches the settled reading. No fetched page; no verdict written.",
+      "oklo-switch: search summaries (2024 announcement, no 2026 binding PPA found). Shipped binding=false is consistent. Primary is a 2024 release, not a dated 2026 status page; no verdict written.",
+      "uk-lastenergy: search summaries report a DP World London Gateway MoU (Last Energy, PWR-20 20 MWe, target 2030) and conflicting accounts of the ONR review date (June 2025 vs July). Shipped row (ONR June 2025 preliminary review; no disclosed executed PPA or site licence) is not contradicted by any fetched page. Unresolved conflict on the review date; no fetch.",
+      "dome: shipped Deployable Energy 2027 slot consistent with 2026-09-30 DOE announcement seen in shipped news; not re-checked.",
+      "Deals window 2026-12-22 to 2026-12-24: no new executed or announced microreactor buyer deal found. Vistra/Amazon/X-energy 960 MW Beaver Valley joint development agreement (2026-12-21) is large-SMR, out of band, and before the window. Missouri S&T-NuScale (12-04), NANO Nuclear Togo MoU (12-05), Oklo-Lightbridge MoU update (12-17), Tract-X-energy Xe-100 release (12-16) are before the window or out of band. Last Energy Haskell County TX 30-unit plan is February 2025.",
+      "Search index is thin on Christmas Eve; no Oklo, Valar, Aalo, Deployable or Last Energy release dated 2026-12-22 to 2026-12-24 surfaced. Company newsrooms were not fetched (budget and blocked primaries)."
+    ]
+  },
+  "checks": [],
+  "items": []
+}

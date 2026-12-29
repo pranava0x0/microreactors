@@ -1,0 +1,70 @@
+{
+  "_meta": {
+    "captured": "2026-12-21",
+    "agent": "politics",
+    "scope": "Rules and deal design tab: policy and regulation after 2026-12-17 (federal rules, Congress, NRC/DOE/DoD policy, state laws and PUC dockets naming microreactors or SMRs). Type G checks on shipped policy rows were attempted; none could be fetched.",
+    "angles_run": [
+      "DOE occupational radiation protection proposed rule (web lead 2026-25906)",
+      "FY2027 NDAA nuclear and microreactor provisions",
+      "State legislation signed or introduced in December 2026",
+      "NRC commission votes and approvals, December 2026",
+      "State PUC and IRP filings naming SMRs or microreactors, Oct to Dec 2026",
+      "FY2027 Energy and Water appropriations, nuclear and microreactor lines",
+      "NRC Part 57 microreactor rule status",
+      "Louisiana PSC nuclear tariff (LANE) status",
+      "New York PSC Nuclear Reliability Backbone (Case 26-E-0335)",
+      "Wisconsin PSC SMR docket 9300-EI-105",
+      "Utah PSC microreactor and Natrium filings",
+      "Radiant R-50 Part 70 license (docket 70-7045)",
+      "California SB 978 status (leginfo and legiscan)",
+      "NJ S4849 bill status",
+      "Congressional microreactor bills introduced December 2026",
+      "Army Janus program policy, December 2026",
+      "State governor signings of nuclear laws, December 2026",
+      "Federal Register nuclear proposed rules with December 2026 comment periods",
+      "Virginia SCC SMR cost-recovery rider (Dominion), 2026"
+    ],
+    "absences": [
+      "Type F dockets filed or decided since 2026-09-22 naming microreactors or SMRs: none verified. Louisiana nuclear tariff (LANE-related vote postponed to 2026-09-16; outcome not found and falls before the 90-day window). New York Case 26-E-0335 opened 2026-06-11, outside the window, and is gigawatt-scale. Wisconsin PSC docket 9300-EI-105 has no 2026 filing found. Utah PSC has no microreactor filing found. Virginia SCC has no 2026 SMR rider filing found.",
+      "Type G checks: California SB 978 status could not be confirmed. leginfo.legislature.ca.gov and legiscan.com both returned HTTP 403 to WebFetch, so the shipped 'held in Senate Appropriations since May 14, 2026' line was not checked against a fetched page. A secondary search result (not fetched) agreed with it. NJ S4849 fetch showed introduction on 2026-10-19 with no later action listed, which does not contradict the shipped row, so no check was written.",
+      "DOE rule scope: the agent read only the abstract and called the link to reactor testing unconfirmed. The main session read the full Federal Register text, which names the Reactor Pilot Program and Launch Pad; item rewritten 2026-12-21.",
+      "FY2027 NDAA: House passed H.R. 8800 on 2026-07-22 with a transportable microreactor demonstration in Indo-Pacific Command. Reports disagree on the floor vote (216-212 vs 219-206). Senate action not found. Dated before the window, so not filed as an item.",
+      "FY2027 Energy and Water appropriations (H.R. 9022): House committee action in April and May 2026. No FY2027 microreactor line item found. No December 2026 status found.",
+      "NRC: no commission vote or approval dated 2026-12-17 to 2026-12-21 found on microreactors. Part 57 (proposed 2026-05-01, 91 FR 23628) not reported as final. Radiant R-50 Part 70 license (docket 70-7045): no decision found; the target date is a watch item, not an event.",
+      "Congress: no microreactor bill introduced in December 2026 found. Most recent federal bills found: NEIDA (2026-04-14), Nuclear Regulatory Modernization Act (2026-07-13).",
+      "DoD and Army: no December 2026 Janus or DoD nuclear policy announcement found.",
+      "State laws: no December 2026 governor signing of a microreactor or advanced nuclear law found. New Jersey Power NJ Act signed 2026-07-13 (outside window). California AB 2647 signed 2026-09-30 (already shipped)."
+    ]
+  },
+  "items": [
+    {
+      "id": "doe-part-835-occupational-radiation-proposed-2026-12-21",
+      "date": "2026-12-21",
+      "headline": "DOE proposes to drop the ALARA rule for radiation at its sites, including pilot reactors",
+      "companies": [
+        "U.S. Department of Energy"
+      ],
+      "category": "regulatory",
+      "what_happened": "DOE published a proposed rule on December 21, 2026 that would remove the \"as low as reasonably achievable\" (ALARA) principle from 10 CFR part 835, its worker radiation protection rules, and loosen the shielding design requirements for new facilities. It covers companies in the Reactor Pilot Program and the Nuclear Energy Launch Pad that are under DOE contract or control. DOE also asks whether its public dose limit of 100 mrem a year should rise, without proposing a number. Comments are due January 20, 2027.",
+      "why_it_matters": "DOE estimates the change would save about $1 million, once, on the design and construction of each new microreactor under its authority, from less shielding and other dose-limiting features. That applies to reactors DOE authorizes; a unit licensed by the NRC follows the NRC's own radiation rules.",
+      "binding": false,
+      "binding_note": "A proposed rule. Nothing changes until DOE issues a final one; comments close January 20, 2027.",
+      "sources": [
+        {
+          "label": "Federal Register, 91 FR 83997 — DOE, Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing (proposed rule, 2026-12-21)",
+          "url": "https://www.federalregister.gov/documents/full_text/text/2026/12/21/2026-25906.txt",
+          "quote": "estimated at $1 million in one-time savings per new microreactor",
+          "status": "fetched"
+        },
+        {
+          "label": "U.S. Department of Energy — Energy Department Moves to Strengthen Radiation Safety Standards (2026-12-17)",
+          "url": "https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
+          "quote": "Comments will be accepted for 30 days after publication in the Federal Register.",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "dockets": [],
+  "checks": []
+}

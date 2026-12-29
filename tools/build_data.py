@@ -272,6 +272,15 @@ def main() -> int:
     bundle["sources_index"] = reg
     bundle["source_numbers"] = {r["url"]: r["n"] for r in reg}
     regions_by_id = {r["id"]: r for r in bundle["regions"]["regions"]}
+    # Rules > Utility filings: the intro states how many filings there are and what
+    # size they name. The file holds a template; the numbers are counted here, so a
+    # new row can never leave the sentence behind.
+    filings = sorted(bundle["dockets"]["dockets"], key=lambda d: d.get("date", ""), reverse=True)
+    bundle["dockets"]["dockets"] = filings  # newest first, whatever order the file is in
+    bundle["dockets"]["_meta"]["what_this_is"] = bundle["dockets"]["_meta"]["what_this_is"].format(
+        count=len(filings),
+        micro=sum(1 for d in filings if d.get("size_class") == "micro"),
+        small=sum(1 for d in filings if d.get("size_class") == "small"))
     # Applications > Alaska: joins onto bundle["alaska"] in place, below, while
     # deployment_sites/strategy/benchmarks are still around to join against
     # (each of those ships separately, or not at all, once the split runs).

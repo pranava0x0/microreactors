@@ -840,3 +840,357 @@ Deploy check first: live site matched 80d279c (exit 0). Committed onto the open 
 | ideas | 125K | 0 records | no |
 
 ~1.03M agent tokens for 1 news item, 1 application and 1 correction.
+
+## 2026-12-09 daily refresh (odd-day Wednesday: news, deals, vendors, politics)
+
+Deploy check exit 0 (live site matched 8919cd9). No refresh PR open, so `refresh/2026-12-09` started from main. The watcher's
+WNN lead "Romania set to restart technology search for SMR project" (12-09) went to the deals lane via `skip/web-leads.md`:
+Nuclearelectrica dropped NuScale from Doicești after the conditional-FID terms went unmet. The `romania-nuscale` row was
+rewritten by hand (name, vendor, timeline, instrument, status "Technology search restarting", gaps, binding false). News filed
+Centrus's 96-cascade Piketon target (Investor Day 12-07); its "no construction contract cited" was wrong (WNN names Geiger
+Brothers) and was rewritten from the page. Politics confirmed Part 57 is still a proposed rule (final-action target 2027-01-26 per
+NSPE). Vendors filed 0. Gates: pass quotes 6 verified / 0 fabricated, verify_quotes MISMATCH 0 (1152 cache-verified), 158 tests OK,
+uat_paths mean 1.68.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 139K | 1 item shipped (Centrus Piketon) | yes |
+| deals | 129K | 1 correction shipped (romania-nuscale) | yes |
+| politics | 144K | 1 confirmation | no |
+| vendors | 148K | 0 records | no |
+
+~560K agent tokens for 1 news item and 1 correction.
+
+## 2026-12-10 daily refresh (even-day Thursday: news, deals, vendors, politics, applications)
+
+Deploy check exit 0 (live site matched 8919cd9). PR #46 (opened 12-09) carried today's work; not yet 3 days old, so no merge.
+The watcher's 6 candidates were all out of band or already handled; three main-session searches found no in-band event after
+12-07. Costs and ideas skipped (quiet day, per the 12-01 note). Applications ran because news shipped 12-09. Applications found
+the one real fix: the CSMC Arctic award is C$4.5M (NEI, read in the browser pane), fixed in segments, regions and news. The main
+session added NuScale's 12-10 rebuttal to the Romania row. Gates: verify_quotes MISMATCH 0 (1154 cache-verified), 158 tests OK,
+uat_paths mean 1.68.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 157K | 0 records | no |
+| deals | 147K | 0 records | no |
+| politics | 148K | 1 confirmation (re-check of a listed id) | no |
+| vendors | 135K | 0 records | no |
+| applications | 158K | 1 correction (CSMC currency); 1 out-of-band application dropped | yes |
+
+~745K agent tokens for 1 correction.
+
+## 2026-12-11 daily refresh (odd-day Friday: news and politics only)
+
+Deploy check exit 0 (live site matches 8919cd9). PR #46 is 2 days old, no merge. The watcher's 8 candidates were all
+handled or out of band (Romania/NuScale follow-ups, AP1000 Kozloduy and Saudi, Applied Atomics, Dutch fuel tests), and
+three main-session searches found nothing after 12-07, so per the 12-01 and 12-10 notes only news and politics ran.
+The politics prompt's check step now names `licensing`, `diesel` and `liability` as skipped, and for the first time in
+three runs the lane did not re-check `licensing`. Gates: verify_quotes MISMATCH 0 (1154 cache-verified), 158 tests OK.
+No shipped data changed; only the pass dir is committed.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 142K | 0 records | no |
+| politics | 159K | 1 confirmation (DOE four-criticality row, not a listed id) | marginal |
+
+~301K agent tokens for 1 confirmation (half the 12-10 cost).
+
+## 2026-12-12 daily refresh (even-day Saturday: news and politics only)
+
+Deploy check exit 0 (live site matches 8919cd9). The watcher's 9 candidates were all handled or out of band and three
+main-session searches (one extended) found nothing after 12-07, so per the 11-14, 12-01 and 12-06 notes only news and
+politics ran (no news had shipped since the 12-10 applications run). News filed Deep Fission's 12-03 NRC settlement
+(gap-fill, verified against the Business Wire text). Politics filed nothing, but its absences named an NCUC order on
+Duke's resource plan that left a shipped docket row stale; corrected by hand from Duke's own statement. Gates:
+verify_quotes MISMATCH 0 (1157 cache-verified), 158 tests OK, uat_paths mean 1.68.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 148K | 1 news item (Deep Fission NRC settlement) | yes |
+| politics | 149K | 0 records; absence -> 1 docket correction | yes, via absences |
+
+~297K agent tokens for 1 news item and 1 correction.
+
+## 2026-12-13 daily refresh (odd-day Sunday: news, deals, vendors, politics)
+
+Deploy check exit 0 (live site matches e005b9d). No refresh PR was open (#46 merged 12-12), so this run opened
+`refresh/2026-12-13`. The watcher's 9 candidates were all handled or out of band, but a main-session search of the ANS
+feed found the 12-09 Texas TANDF first-round grants (14 projects, ~$345M; four microreactor-class awards of up to
+$7,873,700 each). The news lane filed it and found TANEO's own award PDF on govdelivery (the governor's release URL
+404s to curl and Playwright); the main session dropped Terrestrial (no power rating, IMSR out of band) and added the
+PDF's JBSA plan (up to 3 MWe, expandable to ~10 MWe, Unit 1 in 2028/29). The Texas HB 14 policy row got a hand-added
+sentence on the first awards, cited to ANS. Gates: verify_quotes MISMATCH 0 (1160 cache-verified), 158 tests OK.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 149K | 1 news item (Texas TANDF awards) | yes |
+| deals | 137K | 0 records | no |
+| vendors | 142K | 0 records | no |
+| politics | 159K | 1 confirmation (PJM EL25-49 rehearing) | marginal |
+
+~587K agent tokens for 1 news item and 1 policy update.
+
+## 2026-12-14 daily refresh (even-day Monday: news, politics, applications)
+
+Deploy check exit 0 (live site matches e005b9d). Committed onto the rolling `refresh/2026-12-13` branch (PR #47, 1 day
+old, no merge). The watcher's 7 candidates were all handled or out of band, and five main-session searches found no
+in-band event after 12-09, so per the 12-01 and 12-13 notes deals, vendors, costs and ideas were skipped; applications
+ran because news (TANDF) had shipped since its last run. The news lane found two items the earlier runs missed: the
+12-01 Natura-BWXT HALEU fuel contract and Hadron's 12-10 North Charleston HQ incentives. The main session rewrote the
+Hadron prose (the January 2027 unit is a one-third-scale non-nuclear demonstrator, not a reactor) and swapped a dead
+investing.com source for the PR Newswire original. Gates: verify_quotes MISMATCH 0 (1164 cache-verified), 158 tests OK,
+phone mean 1.70.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 169K | 2 news items (Natura-BWXT fuel, Hadron HQ) | yes |
+| politics | 144K | 0 records | no |
+| applications | 160K | 0 records (3 rows re-read, all consistent) | no |
+
+~473K agent tokens for 2 news items.
+
+## 2026-12-15 daily refresh (odd-day Tuesday: news, politics)
+
+Deploy check exit 0 (live site matches e005b9d). Committed onto the rolling `refresh/2026-12-13` branch (PR #47, 2 days
+old, no merge). The watcher's 5 candidates were all shipped or out of band (the DCD "Brookfield's Radiant" item is a
+data-center business, not Radiant Industries), and three main-session searches (one extended) found no in-band event
+after 12-10, so per the 12-01 note only news and politics ran. Both filed 0 records. Gates on shipped data:
+verify_quotes MISMATCH 0 (1164 cache-verified), 158 tests OK. No data files changed; only the pass dir is committed.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 141K | 0 records | no |
+| politics | 141K | 0 records (every rule its check step names sits in the excluded `licensing` group) | no |
+
+~283K agent tokens for 0 records.
+
+## 2026-12-16 daily refresh (even-day Wednesday: news, politics, deals, vendors)
+
+Deploy check exit 0 (live site matches e005b9d). Committed onto the rolling `refresh/2026-12-13` branch (PR #47, 3 days
+old, merge gate run). The RSS watcher caught POWER's same-day report that Radiant's Kaleidos reached zero-power criticality
+at INL's DOME; the main session read POWER and Radiant's own release in headless Playwright (curl got the nav shell),
+cached both, filed the lead to the news lane, and hand-corrected the `radiant` vendor row and the `dome` opportunity row.
+Applications, costs and ideas skipped (12-06 note: the applications rows were swept 12-14 and only today's event, already
+handled, has shipped since). Gates: verify_quotes MISMATCH 0 (1169 cache-verified), 158 tests OK.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 124K | 1 news item (Kaleidos criticality) | yes |
+| politics | 164K | 2 confirmations (licensing: Part 57 still proposed, Part 53 final) | marginal |
+| deals | 154K | 1 confirmation (canada-src); Janus citation concern overruled | no |
+| vendors | 150K | 0 records | no |
+
+~592K agent tokens for 1 news item and 2 hand corrections.
+
+## 2026-12-17 daily refresh (odd-day Thursday: news, politics, deals, vendors)
+
+Deploy check exit 0 (live site matches 2512151). No open refresh PR (#47 merged 12-16), so this run opened
+`refresh/2026-12-17`. The RSS watcher caught POWER's same-day report that DOE authorized Valar's Ward 250 for
+unrestricted operations within its approved safety basis; the main session read it in headless Playwright, cached it,
+filed it to the news lane and hand-updated the `valar-ward250` vendor row (first electricity 2026-07-01, the 12-17
+authorization, and the 30 MW NVIDIA AI-factory exploration replacing "not re-checked"). Gates: verify_quotes MISMATCH 0
+(1174 cache-verified), 158 tests OK, uat_paths mean 1.69 (baseline).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 128K | 1 news item (Valar unrestricted operations); one overstated clause fixed by hand | yes |
+| politics | 160K | 0 records; flagged FERC EL25-49 `status: proposed` (left as an editorial call) | no |
+| deals | 147K | 0 records | no |
+| vendors | 151K | 1 confirmation (antares 2028) | no |
+
+~586K agent tokens for 1 news item, 1 confirmation and 1 hand correction.
+
+## 2026-12-18 daily refresh (even-day Friday: news, politics, applications, costs, ideas)
+
+Deploy check exit 0 (live site matches 2512151). Committed onto the rolling `refresh/2026-12-17` branch (PR #48, 1 day
+old, no merge). The watcher's 5 candidates and three main-session searches found no in-band event after 12-17 (NRC's
+R-50 Part 70 target date was today; no decision found). Deals and vendors were skipped (ran 12-17 on a quiet day, per the
+12-01 note); applications ran because news shipped since its 12-14 run; costs and ideas had not run since 12-08.
+Main session verified the BlueCore 10 MWe figure on the WNN page (curl), and rewrote the AB 2647 docket's prose: the
+agent had shipped "the sources disagree on the deadline, so confirm it against the chaptered text" inside `what_it_says`;
+the ANS page gives January 1, 2028, and the governor's page (headless Playwright) carries the assessment line. Dockets
+and Applications intro counts re-counted (23, 35). Gates: verify_quotes MISMATCH 0 (1177 cache-verified), 158 tests OK,
+uat_paths mean 1.69 (baseline).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 134K | 0 records | no |
+| applications | 177K | 1 application (Port of Long Beach / BlueCore 10 MWe, July 2026, missed until now) | yes |
+| politics | 166K | 1 docket (California AB 2647, signed 2026-09-30); prose fixed by hand | yes |
+| costs | 125K | 0 records | no |
+| ideas | 133K | 0 records | no |
+
+~735K agent tokens for 1 application and 1 docket, both gap-fills from months back.
+
+## 2026-12-19 daily refresh (odd-day Saturday: news, politics, deals, vendors)
+
+Deploy check exit 0 (live site matches 2512151). Committed onto the rolling `refresh/2026-12-17` branch (PR #48, 2 days
+old, no merge). The watcher surfaced DOE-NE's MARVEL criticality release (12-18), the day's only in-band event; two
+main-session searches found no NRC decision on Radiant's R-50 Part 70 license (target was 12-18). Main session rewrote
+the MARVEL item's prose (the agent called the zero-power run a "licensing test"; DOE says it validates reactor physics),
+updated the `inl-marvel-desalination` segment timeline, and hand-applied the DOE pilot row beyond the spliced status:
+timeline adds Radiant (DOE's "sixth DOE-authorized advanced reactor", 12-16), `reactors_critical_2026` 5 -> 6, and
+Deployable Unity's date 07-01 -> 06-30 (criticality per POWER; 07-01 is the announcement, as the news row already says).
+Pennsylvania Act 37 (HB 2017; micro reactor definitions and fee structure) surfaced in the politics lane's notes; the
+sponsor's release confirms it, but its signing date and enacted definition need the enacted text, so it is left as a lead.
+Gates: verify_quotes MISMATCH 0 (1184 cache-verified), 158 tests OK, uat_paths mean 1.69 (baseline).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 136K | 1 news item (MARVEL zero-power criticality, 12-17); prose fixed by hand | yes |
+| politics | 153K | 0 records (named PA Act 37 as out of window) | partly |
+| deals | 151K | 1 correction (DOE pilot five -> six critical), 2 confirmations | yes |
+| vendors | 152K | 1 correction (eVinci NCERC zero-power testing done Aug 2026) | yes |
+
+~592K agent tokens for 1 news item and 2 corrections.
+
+## 2026-12-20 daily refresh (even-day Sunday: news, politics, deals, vendors)
+
+Deploy check exit 0 (live site matches 2512151). Committed onto `refresh/2026-12-17` (PR #48). Costs and ideas skipped
+(weekend rule); applications skipped because the only news since its 12-18 run (MARVEL) was already applied to its segment
+row. Three main-session searches found no new event and no NRC decision on Radiant's R-50 license. The news lane found
+Antares's $465M Series D (announced 2026-12-14), missed by the watcher and by every run since. The main session read both
+pages by curl, dropped the agent's "three R1 units at Fort Bragg" (on neither page), rewrote why_it_matters from SatNews's
+dated steps, and added a Series D milestone to the antares vendor row. Gates: verify_quotes MISMATCH 0 (1187 cache-verified),
+158 tests OK, uat_paths mean 1.69 (baseline).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 156K | 1 news item (Antares Series D); prose fixed by hand | yes |
+| politics | 152K | 1 confirmation (TBPP fuel mix) | partly |
+| deals | 131K | 0 records | no |
+| vendors | 140K | 0 records | no |
+
+~579K agent tokens for 1 news item and 1 confirmation.
+
+## 2026-12-21: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Odd day: news, politics, deals, vendors, 2 at a time (the agent hook's cap). The Federal Register API gave the day's one event, DOE's
+proposed part 835 rule; the main session read the full text and rewrote the politics lane's item. The main session also
+corrected MARVEL's output in segments from "up to 20 kWe" to about 10 kWe (POWER, ANS). Gates: verify_quotes MISMATCH 0,
+full test suite exit 0, uat_paths mean 1.70 (baseline 1.69; same taps and swipes budget, 0 swipes).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 143K | 0 records | no |
+| politics | 227K | 1 news item, rewritten by hand | yes |
+| deals | 180K | 0 records, 0 fetches | no |
+| vendors | 148K | 0 records | no |
+
+~698K agent tokens for 1 news item.
+
+## 2026-12-22: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Even-day Tuesday, news and politics only: the watcher's two candidates were out-of-band SMRs, and main-session searches plus the
+Federal Register API found no in-band event after 12-21, so deals, vendors, applications, costs and ideas were skipped (12-01 and
+12-06 notes). The news lane found Deep Fission's 12-18 $100M at-the-market sales agreement; the main session read the 424B5 by curl
+(generic SEC UA), cached it, and rewrote the prose from the filing. The politics lane's one docket duplicated the shipped
+Appalachian Power Joshua Falls row under a new id and was dropped. Gates: verify_quotes MISMATCH 0, full test suite exit 0
+(158 tests), uat_paths mean 1.70 (baseline 1.69, 0 swipes). PR #49 is 1 day old, so no merge.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 149K | 1 news item, prose tightened by hand | yes |
+| politics | 159K | 1 duplicate docket, dropped | no |
+
+~308K agent tokens for 1 news item.
+
+## 2026-12-23: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Odd day: news, deals, vendors, politics (2 at a time under the agent cap). The watcher's one in-band lead was BWXT's Lynchburg
+TRISO expansion (WNN and POWER, 12-23); the news lane filed it and the main session read POWER in Playwright, cached both pages and
+rewrote why_it_matters (the lane had written "adds no fuel supply before 2028", which the page does not say). Deals confirmed
+canada-src (SRC's own FAQ). The vendors lane doubted Valar's "10 kWt output on June 22"; the row's cached ANS source says exactly
+that, so no check. Politics found nothing new. Gates: verify_quotes MISMATCH 0, full test suite exit 0 (158 tests), uat_paths mean
+1.69 (baseline 1.69, 0 swipes). PR #49 is 2 days old, so no merge.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 157K | 1 news item (BWXT TRISO), prose edited | yes |
+| deals | 153K | 1 confirmation | marginal |
+| vendors | 145K | 0 records | no |
+| politics | 129K | 0 records | no |
+
+~584K agent tokens for 1 news item.
+
+## 2026-12-24: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Even day: all seven lanes, 2 at a time under the agent cap. PR #49 merged 12-23, so this run opened `refresh/2026-12-24`;
+check_deploy exit 0 before starting. Watcher (3 leads: Kairos-Omterra, Vistra-Amazon-X-energy) and main-session searches found no
+in-band event. Politics found the licensing row's Part 57 line said "for reactors of 100 MWe or less"; the Federal Register text
+sets eligibility by a dose value and a fuel cap and says it is not defining reactors by power level, so the main session applied the
+correction by hand (integrate drops `unsupported`) and added the FR page as the row's first fetched source. Applications filed 3
+rows: Tillman-NANO KRONOS framework shipped (compute-industry); a 2024 Blockfusion MOU whose 23-month term had lapsed and a 50 MWth
+Steady Energy MOU were held. Costs confirmed 2 rows. Gates: verify_quotes MISMATCH 0, full test suite exit 0 (158 tests), uat_paths
+mean 1.69 (baseline 1.69, 0 swipes). PR is new, so no merge.
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 146K | 0 records | no |
+| deals | 136K | 0 records | no |
+| vendors | 143K | 0 records | no |
+| politics | 179K | 1 correction (Part 57 scope) | yes |
+| applications | 173K | 1 application shipped, 2 held | yes |
+| costs | 143K | 2 confirmations | marginal |
+| ideas | 136K | 0 records | no |
+
+~1.06M agent tokens for 1 correction and 1 application.
+
+## 2026-12-25: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Odd day (Christmas): news, politics, deals, vendors, 2 at a time under the agent cap. check_deploy exit 0 before starting; PR #50
+is 1 day old, so no merge. Watcher (3 leads, all out of band), two main-session searches and the Federal Register API found no
+in-band event after 12-22. The politics lane's absences named BAAJA (H.R. 2347), the federal permitting law with an NRC licensing
+title, as unverified; the main session confirmed the 2026-12-03 signing on the White House notice and Section 1501 (no mandatory
+uncontested hearings) on Orrick, cached both, and shipped it as news three weeks late. Deals filed 3 checks: Janus and NANO-Supermicro
+confirmed; its JBSA "2028 is wrong" (KSAT quotes 2029) was overruled because Antares's own statement in the cached POWER article
+says "by 2028 or earlier", and that page was added to the row. Gates: verify_quotes MISMATCH 0, full test suite exit 0 (158 tests),
+uat_paths mean 1.69 (baseline 1.69, 0 swipes).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 135K | 0 records | no |
+| politics | 171K | 0 records; BAAJA in absences | yes (the absence was the day's item) |
+| deals | 163K | 2 confirmations, 1 overruled | marginal |
+| vendors | 135K | 0 records | no |
+
+~604K agent tokens for 1 news item (main-session sourced from an absence) and 1 added source.
+
+## 2026-12-26: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Even day, but a Saturday (Boxing Day): news, politics, deals, vendors only; applications, costs and ideas skipped per the
+2026-11-14 weekend and 2026-12-06 notes. check_deploy exit 0 before starting; PR #50 is 2 days old, so no merge. Watcher (3 leads,
+all out of band), two main-session searches and the Federal Register API found no in-band event. The news lane found NANO's
+2026-12-23 release (NRC finished the KRONOS draft safety evaluation early; final safety evaluation now targeted for May 2027), but
+its quote was StockTitan's AI summary, not the release: the main session read the release text on the same page in Playwright,
+replaced the quote with the release's own sentence, added the draft environmental review's slip to March 2027, cached the page, and
+carried the milestone to the uiuc-kronos-mmr segment and uiuc-kronos site rows. The politics lane's only check was on `licensing`,
+which its prompt excluded; removed. Gates: verify_quotes MISMATCH 0, full test suite exit 0 (158 tests), uat_paths mean 1.69
+(baseline 1.69, 0 swipes).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 143K | 1 news item (quote replaced by main session) | yes |
+| politics | 134K | 1 check, on an excluded row; removed | no |
+| deals | 142K | 0 records | no |
+| vendors | 142K | 0 records | no |
+
+~561K agent tokens for 1 news item and 2 row updates.
+
+## 2026-12-27: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Odd day, a Sunday after Christmas: news and politics only. The watcher (3 leads, all out of band), two main-session searches
+and the Federal Register API all came back empty, so the 2026-12-01 quiet-day note applies. check_deploy exit 0 before
+starting. Both lanes filed 0 records. The politics lane's absences named the FY2027 NDAA's transportable-microreactor
+provision; the White House briefings index (curl-readable) shows December's only bill signing is H.R. 11270 (farm bill,
+12-23), so the NDAA is not law yet. Merge-gate review of PR #50 (3 days old) found one defect: the segments intro still said
+"35 named projects" after the 12-24 Tillman row made 36. Fixed. Gates: verify_quotes MISMATCH 0, full test suite exit 0
+(158 tests), uat_paths mean 1.69 (baseline 1.69, 0 swipes).
+
+| agent | tokens | result | worth it |
+|---|---|---|---|
+| news | 159K | 0 records | no |
+| politics | 151K | 0 records | no |
+
+~310K agent tokens for 0 records; the review fix came from the main session.

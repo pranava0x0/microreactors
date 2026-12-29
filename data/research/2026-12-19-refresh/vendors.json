@@ -1,0 +1,62 @@
+{
+  "_meta": {
+    "captured": "2026-12-19",
+    "agent": "vendors",
+    "scope": "Vendors tab: Type G checks on shipped vendor rows (evinci, bwxt-banr, general-atomics-ga-tes, aalo-x, oklo-aurora; radiant, antares and valar-ward250 excluded as recently checked) and Type N vendor milestones dated after 2026-12-17 that skip/news.json lacks, for non-table 1-20 MWe designs. MARVEL not filed (news lane).",
+    "angles_run": [
+      "eVinci status after NCERC zero-power test (Westinghouse, DOE pages)",
+      "BWXT BANR Fort Campbell Janus status and schedule",
+      "General Atomics GA-TES Fort Hood Janus status",
+      "Aalo Atomics Aalo-X news, Dec 2026",
+      "Oklo Aurora-INL construction status, Dec 2026",
+      "Groves isotope test reactor criticality date (DOE fetch)",
+      "Deployable Energy Unity-1 milestones",
+      "NANO Nuclear KRONOS and ZEUS announcements, Dec 2026",
+      "Last Energy PWR-20 Texas and Caldwell LWA, Dec 2026",
+      "Natura MSR-1 Abilene, Dec 2026",
+      "Terra Innovatum SOLO milestones",
+      "Steady Energy LDR-50 Finland",
+      "Blue Energy (not a 1-20 MWe design; checked for completeness)",
+      "Valar Atomics news after Ward 250 (other than the recently checked row)",
+      "Any vendor milestone dated 2026-12-18 or 2026-12-19"
+    ],
+    "absences": [
+      "No vendor milestone dated after 2026-12-17 found for any non-table 1-20 MWe vendor (Deployable Energy, NANO KRONOS/ZEUS, Last Energy, Aalo, Valar, Natura, Terra Innovatum, Steady Energy). Searches returned no December 2026 vendor-specific events; latest dated items found were already on the News tab or older.",
+      "Deployable Energy: company says Unity reached initial criticality on Wednesday, July 1, 2026 (INL/NRIC-linked release); the shipped news row is dated 2026-06-30. Not filed, since the news lane owns it and the row is already shipped; flagged for the main session to reconcile.",
+      "Aalo: an AK&M item dated 2026-12-04 reports a $100 million raise for Aalo's first plant and says it reaches 'zero capacity' in 2026. The wording is unclear and no primary page was found, so nothing was filed.",
+      "Natura MSR-1: no 2026 operations, fuel-delivery or criticality update found; the 2025 schedule of operation in 2026 is unconfirmed.",
+      "Last Energy: the NRC Federal Register notice on the Caldwell County, Texas LWA application (filed 2026-10-20) is shipped as news; Haskell County and Caldwell County site status could not be reconciled from search results.",
+      "Terra Innovatum: no December 2026 NRC or company milestone found; the NRC SOLO page (updated 2026-04-01) lists PSAR and topical reports under review.",
+      "Steady Energy: no late-2026 milestone found in search results.",
+      "BWXT BANR: no construction, NRC or Army filing after the October 2026 coverage was found. Operation 'early 2030s' and groundbreaking 'late 2028' are unchanged by these sources.",
+      "General Atomics GA-TES: no delivery date or construction update after the August 2026 Janus selection; the shipped 'not published' status is still the state of the public record as far as searches show.",
+      "Oklo Aurora: latest update found is the Q3 2026 company update (November 2026); no December 2026 milestone found. Groves criticality date 2026-08-05 checked against the DOE article (dated 2026-08-06, 'last night') and is consistent.",
+      "eVinci: the Westinghouse and DOE pages do not mention DOME; the shipped claim that a return to DOME waits on a 2027 NRIC round could not be confirmed or contradicted from fetched pages, so it was not filed."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-evinci-1",
+      "target": "evinci",
+      "file": "vendors",
+      "claim": "Zero-power criticality testing moved to NCERC in Nevada",
+      "verdict": "outdated",
+      "evidence": "Westinghouse reports zero-power criticality testing at NCERC (a NNSA facility at the Nevada National Security Site) was completed on August 24, 2026, in partnership with Los Alamos and Idaho National Laboratories. DOE reports a follow-on NCERC test reached criticality at 663 degrees Celsius on September 3, 2026, with a peak core temperature of 1,011 degrees Celsius. The testing is therefore complete, not ongoing or pending.",
+      "correction": "Zero-power criticality done at NCERC, Nevada, Aug 2026",
+      "sources": [
+        {
+          "label": "Westinghouse — eVinci Microreactor Achieves Zero-Power Criticality",
+          "url": "https://info.westinghousenuclear.com/news/westinghouse-evinci-microreactor-achieves-zero-power-criticality",
+          "quote": "on August 24, 2026 at 10:39 a.m. PT.",
+          "status": "fetched"
+        },
+        {
+          "label": "DOE Office of Nuclear Energy — Westinghouse eVinci Microreactor Achieves Criticality Milestone",
+          "url": "https://www.energy.gov/ne/articles/westinghouse-evinci-microreactor-achieves-criticality-milestone",
+          "quote": "On September 3, 2026, the eVinci test reached criticality at 663 degrees Celsius.",
+          "status": "fetched"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "_meta": {
+    "captured": "2026-12-16",
+    "agent": "deals",
+    "scope": "Deals tab: Type G validation of shipped opportunities (Army Janus, ANPI, DOE Reactor Pilot Program, Equinix-Radiant, Oklo-Switch, NANO, Last Energy, Canada) and search for new signed or announced buyer deals dated after 2026-12-10. No new buyer deal dated after 2026-12-10 was found, so no Type N items are emitted.",
+    "angles_run": [
+      "Army Janus site assignments and award status (Aug 2026 award; four candidate sites)",
+      "Air Force ANPI and Eielson NOITA status (JBSA, Buckley, Malmstrom, Eielson)",
+      "Microreactor PPA signed December 2026",
+      "Microreactor MOU with data center December 2026",
+      "DOE Reactor Pilot Program sixth criticality and MARVEL dry criticality",
+      "Equinix-Radiant 2026 update; Equinix other SMR deals",
+      "Switch-Oklo master agreement binding status",
+      "Last Energy Caldwell (Texas) NRC status",
+      "Saskatchewan Research Council eVinci status (fetched SRC FAQ)",
+      "Oklo Aurora December 2026 agreements",
+      "Valar, Aalo, Deep Fission, Antares new customer deals December 2026",
+      "ANPI award or contract December 2026",
+      "Utility and industrial microreactor LOI or site selection December 2026",
+      "NANO Nuclear KRONOS agreements December 2026",
+      "Westinghouse eVinci customer agreements December 2026"
+    ],
+    "absences": [
+      "Army Janus, opportunities row 'janus': the cited army.mil link (article 289074) is the 2025-11-18 site-selection article and does not state the 2026-08-26 five-vendor award. A fetched Federal News Network article dated 2026-08-26 confirms five vendors and up to $2.2 billion under milestone-based Other Transactions, but it does not say the agreements are still being negotiated, gives no FY2027-FY2031 span, and does not list the four unassigned sites. Those parts of the shipped claim are not verified; no Janus check was written. Main session should re-source the row to the 2026-08-26 Army release.",
+      "Janus: no December 2026 assignment of Fort Wainwright, Holston, JBLM or Redstone found. A DefenseScoop search summary (not fetched) lists those four as not chosen.",
+      "ANPI (JBSA, Buckley, Malmstrom): no contract, award notice or unit order found for December 2026. Searches returned the April 2026 selections and the next-steps (siting and NEPA) language only. Not checked.",
+      "Eielson (Oklo NOITA): no NRC licensing decision or contract award found. A June 2026 Eielson newsletter (search summary, not fetched) gives NEPA start in summer 2026 and project completion 2030; consistent with the shipped row, no check written.",
+      "DOE Reactor Pilot Program: no sixth criticality and no MARVEL dry criticality found in December 2026 search results. Shipped count of five stands unverified for later dates.",
+      "Equinix-Radiant: no 2026 update on the 20-unit Kaleidos preorder found; the settled reading (deposits and pre-orders) is unchanged. Equinix's separate SMR deals (Stellaria pre-order for 500 MWe; ULC-Energy letter of intent for up to 250 MWe; Oklo) are not in that row and are not corrections to it.",
+      "Oklo-Switch: no 2026 update on binding PPAs found. Non-binding status stands, but no dated primary page was fetched, so no check was written.",
+      "Last Energy: NRC accepted the Caldwell, Texas limited-work-authorization request (filed 2026-10-20, acceptance 2026-11-19; draft safety evaluation targeted Sept 2027). The Caldwell item already ships in news, and the uk-lastenergy row (Thames Freeport plan) has no 2026 update found.",
+      "Canada (canada-src): a Saskatchewan Research Council item dated 27 November (year not shown in the search summary) says SRC plans to pilot an eVinci by 2029. This conflicts with the fall-2025 cancellation. Year and status unresolved; not fetched.",
+      "NANO Nuclear x Supermicro (nano-supermicro, MOU May 2026): not re-fetched. A search summary references a May 2026 NucNet item. No check written.",
+      "New deals dated after 2026-12-10: none found in 15 searches (PPA, MOU, LOI, contract, site selection; Oklo, Valar, Aalo, Deep Fission, Antares, NANO, Westinghouse, Equinix, ANPI, utilities). Candidate to date: Dairyland Power and Applied Atomics letter of intent on a Genoa, Wisconsin site (search summary, undated, not fetched)."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-canada-src-1",
+      "target": "canada-src",
+      "file": "opportunities",
+      "claim": "Cancelled fall 2025, when Westinghouse shifted eVinci to space, defense and government applications and away from commercial markets",
+      "verdict": "confirmed",
+      "evidence": "Saskatchewan Research Council, 'FAQs About Nuclear' project-status page (undated in the fetch): 'In fall 2025, Westinghouse canceled the project contract with SRC', and Westinghouse ended the contract because it was redirecting eVinci toward space, defence and government work rather than commercial markets. A search-summary item dated 27 November (year unshown) that describes a 2029 pilot plan is unresolved; see _meta.absences.",
+      "sources": [
+        {
+          "label": "Saskatchewan Research Council — FAQs About Nuclear (project status)",
+          "url": "https://www.src.sk.ca/src-nuclear/additional-information",
+          "quote": "In fall 2025, Westinghouse canceled the project contract with SRC",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "items": []
+}

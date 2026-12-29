@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "captured": "2026-12-16",
+    "agent": "vendors",
+    "scope": "Vendors tab: Type G checks on shipped vendor rows (excluding radiant, which is recently checked) and Type N items for vendor milestones dated after 2026-12-10 that skip/news.json lacks, including non-table 1-20 MWe vendors. Radiant Kaleidos criticality is not filed here.",
+    "angles_run": [
+      "generic vendor milestone sweep, Dec 2026 criticality and fuel loading",
+      "Valar Ward 250 and Valar Project Beehive / BLM status",
+      "Antares Mark-0 and Mark-1 status",
+      "Westinghouse eVinci Fort Drum (Janus) status and criticality date",
+      "Last Energy PWR-20 / PWR-5 Texas status",
+      "Deployable Energy Unity-1 DOME 2027 status",
+      "NANO Nuclear KRONOS / ZEUS Dec 2026",
+      "Aalo Atomics / Aalo-X Dec 2026",
+      "Natura Resources MSR-1 Dec 2026 (incl. operating license)",
+      "Blue Energy / Terra Innovatum / Steady Energy 2026 milestones",
+      "BWXT BANR Fort Campbell status",
+      "General Atomics GA-TES Fort Hood status",
+      "Terra Innovatum SOLO NRC docketing and CPA status",
+      "Oklo Aurora-INL Dec 2026",
+      "Fetch: Oklo newsroom (latest items Dec 7, Dec 4, 2026)"
+    ],
+    "absences": [
+      "No vendor milestone dated 2026-12-11 to 2026-12-16 was found for any lane vendor. Searches on Valar, Antares, Westinghouse eVinci, Last Energy, Deployable Energy, NANO Nuclear, Aalo, Natura, Blue Energy, Terra Innovatum, Steady Energy, BWXT and General Atomics returned nothing dated after mid-November 2026.",
+      "Oklo newsroom page 1 (fetched 2026-12-16) lists its latest items as 2026-12-07 (Zeno Power isotope supply contracts) and 2026-12-04 (Deep Isolation cold pilot). Both predate the 2026-12-10 cutoff, so neither is filed here. Neither appears in skip/news.json; the news lane should decide whether they belong there.",
+      "Last Energy news page (https://www.lastenergy.com/news-press) returned HTTP 404; its newest items were not read. NANO Nuclear IR news page returned HTTP 403; NANO KRONOS and ZEUS status rests on search snippets only.",
+      "Valar and Antares company newsrooms were not fetched; their status rests on search snippets. Valar's Project Beehive BLM status as of December 2026 is unconfirmed (BLM said it was reviewing the application for completeness, per an October-dated report).",
+      "Steady Energy: 2026 items found were the July 2026 Stuk joint early review, the Helsinki pilot construction start and the October 2026 Nasdaq listing. No milestone after 2026-12-10 was found.",
+      "Blue Energy: only a GE Vernova BWRX-300 gas-plus-nuclear plan with a 2027 final investment decision was found, undated as to milestone. No vendor-specific event after 2026-12-10 was found.",
+      "Terra Innovatum: NRC topical reports docketed March 2026; CPA readiness assessment began August 2026. No formal CPA docketing was found. Sources disagree on first-of-a-kind timing (2027 company target vs 2028 arrival in one source), so no record was filed.",
+      "BWXT BANR (Fort Campbell) and General Atomics GA-TES (Fort Hood): no vendor-specific milestone after the 2026-08-26 Janus selections was found. The Army's goal of an operational base reactor by 2028-09-30 is a program goal, not a vendor delivery date, so no check was filed.",
+      "Valar Ward 250 power rating: DOE CX page describes a 250 kWt research facility; the shipped row already notes the 100 kWt design and the 250 kWt NEPA record. No change found, so no check filed.",
+      "Westinghouse eVinci criticality date conflicts across sources: Defense News gives 2026-08-24 for zero-power criticality testing; DOE gives 2026-09-03 (test at 663 C). The shipped evinci row does not state a criticality date, so no check was filed. Flagged for the main session.",
+      "Search budget used: 20 web searches and 4 fetches (one of which returned 404, one 403). Not verified against primary sources: any Type G verdict."
+    ]
+  },
+  "checks": [],
+  "items": []
+}

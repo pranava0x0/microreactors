@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "captured": "2026-12-18",
+    "agent": "news",
+    "scope": "News tab: 1-20 MW microreactor events dated after 2026-12-17, then any gap since 2026-10-18. Started from skip/candidates.json (5 RSS/SEC candidates), then web search.",
+    "angles_run": [
+      "skip/candidates.json triage (5 candidates: TVO-Westinghouse ATLAS, Uzbekistan Holtec/NuScale, Kaleidos first criticality, Blykalla pre-licensing, Oklo-Lightbridge)",
+      "Oklo-Lightbridge page fetch (no MWe figure, no Aurora mention; not filed)",
+      "general microreactor news 2026-12-18 (no December items in index)",
+      "MARVEL dry criticality (INL Oct 2026 release says criticality expected December 2026; no completion found)",
+      "Radiant R-50 Part 70 license (NRC target 2026-12-18; no decision found)",
+      "Aalo, Last Energy, Deep Fission (no December 2026 items; Last Energy PWR-5 criticality unconfirmed as of Sept 2026 source)",
+      "Deployable Energy Unity (criticality 2026-06-30 already shipped)",
+      "Westinghouse eVinci, Kairos, X-energy (no December microreactor item found)",
+      "DOE Reactor Pilot Program next criticality (none found beyond shipped Antares, Valar, Deployable, Aalo, Oklo, Radiant)",
+      "leadership changes at microreactor companies (no 1-20 MW president or CEO appointment dated after 2026-12-17)"
+    ],
+    "absences": [
+      "No event dated 2026-12-18 or later found in the search index for any of the 20 listed companies; the index appears to stop around 2026-12-11 for this lane.",
+      "NRC decision on Radiant's R-50 Part 70 license (docket 70-7045): NRC expected completion 2026-12-18; no NRC release or Federal Register notice of issuance or denial found.",
+      "MARVEL dry criticality at INL: expected December 2026 per INL's October 2026 release; no completion report found.",
+      "Last Energy PWR-5 criticality at Texas A&M-RELLIS: latest source (Sept 2026) says criticality pending; no later confirmation found.",
+      "Oklo-Lightbridge broadened collaboration (WNN 2026-12-17): not filed; the page gives no reactor size and does not tie it to a 1-20 MW reactor.",
+      "Candidates TVO-Westinghouse ATLAS fuel contract, Uzbekistan Holtec/NuScale talks, Blykalla pre-licensing: out of the 1-20 MW band; not filed.",
+      "Kaleidos first criticality (WNN 2026-12-17): already shipped as radiant-kaleidos-zero-power-criticality-2026-12-16; not re-filed.",
+      "Gap sweep 2026-10-18 to 2026-12-17: searches returned items already on the shipped news tab (Navy Crane, Radiant Oak Ridge FONSI, Radiant El Segundo, Centrus Piketon) or outside the band; ANS Nuclear Newswire RSS and NRC and Radiant newsroom pages are blocked to non-browser clients, so primary pages for those were not checked.",
+      "ARC Clean Technology CTO (2026-12-15) and X-energy board seat (2026-12-01): not filed; ARC-100 and Xe-100 are outside the 1-20 MW band and a board seat is not a buyer-relevant event.",
+      "NANO Nuclear CEO James Walker: the appointment page is dated 2022-04-27, so it is not a current event and not filed.",
+      "Hadron Energy executive hire (ex-TerraPower COO): date not confirmed in fetched text; not filed."
+    ]
+  },
+  "items": []
+}

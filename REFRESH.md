@@ -359,3 +359,136 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   lane caught it a day later. After applying any status correction, grep all of `data/*.json` for the old phrase ("not yet fueled",
   "fuel load next") and fix every copy in the same run. Also, the Applications intro had said "19 named projects" since 10-18 while
   the file grew to 34 (the 12-04 rot again): re-count `segments._meta.what_this_is` whenever integrate adds an application.
+
+- **2026-12-09: a terse agent correction should not be spliced; hand-apply it across the row.** The deals lane's
+  romania-nuscale checks were right (WNN 12-09: Nuclearelectrica dropped NuScale) but carried corrections like
+  "None; search restarting" and "Restarting; NuScale dropped". Integrate spliced the second into `status` and sent the
+  first to "needs a human"; the row's name, vendor, timeline, instrument, gaps and `binding` were all stale too. When a
+  check reverses a row's premise, rewrite every field from the page and note it in each check's `review`. Also: the
+  news lane wrote "no construction contract cited" for Centrus while the WNN page names Geiger Brothers as contractor;
+  a negative claim ("no X cited") needs the same page check as a positive one.
+
+
+- **2026-12-10: a bare "$" on a foreign government's award is a currency error that every gate passes.** FedDev Ontario's grant
+  to CSMC shipped as "$4.5 million" in three files (segments, regions, news) for months; the SpaceQ source writes it that way,
+  so the quote gate was satisfied. NEI writes "CAD4.5m ($3.2m)". When a row cites a non-US government or utility, check the
+  currency on a page that states it and write `C$`/`€`/`£`; then grep every `data/*.json` for the same figure (12-08 note).
+  Also, the politics lane re-checked `licensing` despite the recently-checked list again (the 11-22 failure): four of five
+  lanes cost ~590K tokens for zero records on a day the watcher and main-session searches were both empty.
+
+- **2026-12-11: naming the skipped ids inside the check step stopped the `licensing` re-check.** The politics prompt's check step
+  lists Part 57 by name, so the lane kept re-checking `licensing` (12-09, 12-10) despite the recently-checked list. Adding
+  "Do NOT check `licensing`, `diesel` or `liability`" to step (1) itself sent it to an unchecked row instead. Until
+  `refresh_init.py` does it, edit the check step of each prompt that names a listed row (the 11-22 note, now confirmed).
+
+- **2026-12-12: a docket row's `status` only moves when someone looks for the commission's decision.** Duke's Carolinas
+  Resource Plan row said `filed` almost four weeks after the NCUC's 2026-11-16 order; no gate can see that, because
+  nothing about the row's sources changed. The politics lane filed no records but mentioned the order in its summary and absences, and
+  Duke's own statement (curl-readable on Finviz) settled it. Read absences for decisions on shipped dockets, and drop any
+  figure an agent cites ("$440M") that the primary page does not carry.
+
+
+- **2026-12-13: a state program's award round lands in the trade press, not the RSS watcher, and the governor's own URL can 404.**
+  The Texas TANDF first-round awards (12-09, four microreactor-class grants) were missed by the 12-10..12-12 runs and by the
+  watcher; one standard search ("microreactor news December 2026") surfaced the ANS headline. The search-indexed
+  gov.texas.gov release URL returns a real 404 page to curl and Playwright; the news agent found TANEO's award PDF on
+  `content.govdelivery.com/attachments/TXGOV/...`, which caches cleanly. For a state award, try the govdelivery attachment.
+  When a program a policy row describes makes its first awards, update that row in the same run. Deals and vendors spent
+  ~280K tokens for 0 records on a day whose only event was handed to news.
+
+- **2026-12-14: an in-band event can sit unshipped for two weeks behind a quiet watcher, and an absence's date needs its own check.**
+  The news lane found the 12-01 Natura-BWXT HALEU fuel contract (PR Newswire via Yahoo), missed by every run since; the RSS
+  watcher does not carry PR Newswire. The politics lane's absences said Radiant withdrew its Natrona County factory "in November
+  2026"; one search showed it was October 2025. Before treating an absence as a missed event, confirm its year. Also, the news
+  lane wrote that a Hadron "unit is expected to arrive" in January 2027; the release says a one-third-scale non-nuclear
+  demonstrator. Read "unit" and "reactor" in agent prose against the page.
+
+- **2026-12-15: excluding `licensing` leaves the politics lane's check step with nothing to check.** Every time-sensitive rule step (1)
+  names (Part 57, Part 53, ADVANCE Act, DOE pilot, Price-Anderson, 45Y/48E) lives in the `licensing` group, which the 12-11 fix
+  excludes, so the lane wrote 0 checks. While `licensing` is on the recently-checked list, rewrite step (1) to name the other
+  `policy.json` groups (or drop the check step). A quiet Tuesday with news and politics only cost ~283K tokens for 0 records.
+
+- **2026-12-16: radiantnuclear.com renders in headless Playwright again, and POWER's body needs it too.** Radiant's criticality
+  release (12-16) loaded in the venv's Playwright with a desktop Chrome user agent and a 4s wait (supersedes the 10-31 timeout
+  note), and powermag.com served curl only its nav and JSON-LD, though Playwright got the full article. When curl returns a page
+  whose text never mentions the headline's subject, retry in Playwright before reaching for the browser pane. The same-day
+  POWER item came through the RSS watcher, so the watcher can catch a milestone hours after it is announced.
+
+- **2026-12-17: a lane's "since July 1" is a continuity claim the page never made.** The news lane wrote that Ward 250 "has
+  generated electricity since July 1"; POWER says it "generated electricity on July 1" (first electricity), with nothing on
+  continuous output. Read "since <date>" in agent prose as a claim of uninterrupted state and check it against the page.
+  Also: the politics lane flagged FERC EL25-49's `status: proposed` though the row's mechanism already describes both orders;
+  the status enum has no value for "ordered, compliance tariff pending", so it stays an editorial call, not a correction.
+
+- **2026-12-18: a design dropped as out of band can re-enter on another page's electric rating.** The 12-02 run dropped BlueCore's
+  BC-15 because ANS gave only 45 MWt; today the applications lane found WNN's July 2026 Port of Long Beach article stating
+  "BlueCore Energy's initial 10 MWe system", and it shipped as a ports application. An out-of-band verdict is about the page
+  read, not the company: keep dropped names in `web-leads.md`'s watch list, not the "do not file" list. Also: the politics lane
+  shipped "the sources disagree on the deadline, so confirm it against the chaptered text" inside a docket's `what_it_says`. An
+  agent's to-do note in shipped prose passes every gate; grep new records for "confirm", "verify" and "disagree" before integrating.
+
+- **2026-12-19: a vendor's criticality changes a count on another file's row, and nothing flags it.** The 12-16 run shipped Radiant's
+  Kaleidos criticality and corrected the radiant and dome rows, but the DOE pilot row kept "Five critical" and
+  `reactors_critical_2026: 5` (which feeds a Home headline figure) for three days, until the deals lane read DOE's "sixth
+  DOE-authorized advanced reactor". When news ships a criticality, update `doe-pilot` (status, timeline, count) in the same run.
+  Also, the vendors lane reported a Unity date conflict in the news row; the conflict was in `doe-pilot`'s timeline (07-01
+  announcement vs 06-30 criticality). Grep every file for the date before deciding which copy is wrong.
+
+- **2026-12-20: a funding round reported only in trade press slipped past six runs and the watcher.** Antares's $465M Series D
+  (announced 12-14) surfaced only when the news lane searched by company; SatNews and TNW both curl cleanly. The lane also
+  wrote "the three R1 units it is to build at Fort Bragg" into why_it_matters from memory of the shipped Janus row: neither cited
+  page says it. Prose that restates a fact from another shipped row needs that row's source on this item, or it goes.
+  When news ships a vendor's funding round, add it as a milestone on the vendor row in the same run.
+
+- **2026-12-21: an agent that reads a rule's abstract will report the rule's scope as unknown.** The politics lane wrote that DOE's
+  part 835 proposal "does not say" whether it covers reactor testing; the full text names the Reactor Pilot Program and the Launch Pad
+  and prices the saving at $1 million per new microreactor. For any Federal Register item, read `raw_text_url` from
+  `/api/v1/documents/<doc>.json` (curl, no blocking) and grep it for the site's own terms before accepting "unconfirmed".
+  Also, a follow-up write-up of a shipped event can still correct a spec: ANS and POWER's MARVEL articles gave about 10 kWe where
+  the segments row had 20 kWe. Read the output figures on every follow-up article, even when the event is on the do-not-file list.
+
+- **2026-12-22: an SEC filing on the watcher's dark leg still reaches the news lane through a law firm's deal note.** With EDGAR search
+  403ing the watcher (10-27 note), Deep Fission's 12-18 at-the-market agreement surfaced via Orrick's deal announcement, and the 424B5
+  itself curled cleanly with a generic `@example.org` UA (11-08 note) and cached with `--from-file`. `check_pass_numbers.py` could not
+  read the SEC copy, so a figure written only in the filing's form ("$100,000,000") read UNSUPPORTED; write the figure the way a
+  readable source does ("$100 million"). Same day, the politics lane re-filed the shipped Appalachian Power docket under a new id
+  (the 12-02 failure): grep the source URL in `data/dockets.json`, not only the id.
+
+- **2026-12-23: an agent's "this adds nothing before <date>" is an inference dressed as a fact.** The news lane wrote that BWXT's TRISO
+  expansion "adds no fuel supply before" 2028 because the new furnaces enter service then; POWER says the $25 million is spent
+  "incrementally over several years", and BWXT had already funded a doubling in August. Read any "not until"/"no ... before" in
+  agent prose against the page, the same as a "since <date>" (12-17 note). Also, a vendors-lane "unsupported" on a dated figure
+  (Valar 10 kWt on June 22) was answered by grepping `data/cache` for the figure: the row's own ANS source carries it (11-22 note).
+
+- **2026-12-23 (merge review of PR #49): two errors every gate passed.** The BWXT row carried the articles' date (12-23); POWER's
+  second paragraph says the expansion was "announced on Dec. 22", and the contract asks for the event's date. Read the page for
+  "announced on" before taking the byline date. Deep Fission's signed at-the-market agreement shipped `binding: false` while Oklo's
+  (`oklo-atm-refresh-1b-2026-09-11`), the same instrument, is `true`: before setting `binding`, grep `data/news.json` for the
+  same instrument and match it. The no-obligation term goes in `binding_note`.
+
+- **2026-12-24: a proposed rule's scope in a shipped row can come from the press, not the rule.** The licensing row said Part 57 was
+  "for reactors of 100 MWe or less"; the Federal Register text defines eligibility by a dose value and a fuel cap, "Rather than
+  defining these reactors in terms of thermal power level". The MWe figure was the chairman's intent in coverage. For any rule a row
+  describes, check thresholds against the govinfo HTML (curl-readable, caches cleanly). Also, an MOU's "proposed" status can be
+  stale by its own terms: the Blockfusion-NANO MOU set a 23-month framework from 2024-07-30. Read an MOU's term before filing it as live.
+
+- **2026-12-25: a federal law signed three weeks ago surfaced only as a politics-lane absence.** BAAJA (H.R. 2347, signed 12-03) ends
+  the NRC's mandatory uncontested hearings, yet no run since 12-03 filed it: the watcher and microreactor-keyword searches never
+  match a permitting bill, and the lane dismissed it as "before the window" with "signing status conflicting". The White House's
+  "Congressional Bill ... Signed into Law" notice (curl-readable) settles a signing date in one fetch. Search the week's enacted
+  bills by "nuclear licensing" as well as "microreactor". Same day, the deals lane called JBSA's 2028 wrong on a KSAT 2029 quote;
+  Antares's own "by 2028 or earlier" was already in `data/cache` (the 11-22 grep-the-cache note again).
+
+- **2026-12-26: a StockTitan page opens with an AI summary whose sentences read like the release.** The news lane quoted "The NRC
+  completed the draft safety evaluation in December 2026, about two months ahead of its February 2027 milestone" as `fetched`; that
+  sentence is StockTitan's "Rhea-AI" summary, while the GlobeNewswire release further down the same page says "completed its draft
+  SE milestone ... approximately two months ahead of the originally scheduled". Curl gets 9 bytes; Playwright gets the full page.
+  On a StockTitan source, quote from the text after "(GLOBE NEWSWIRE) --", never the summary block. Same day, the politics lane
+  checked `licensing` although its check step said "Do NOT check `licensing`" (the 12-11 fix held for two weeks, then failed once).
+
+- **2026-12-27: the White House briefings index answers "was it signed?" for every bill in one fetch.** The politics lane left the
+  FY2027 NDAA (a transportable-microreactor provision) as "status unknown" after search results showed only the FY2026 signing.
+  `curl -A "Mozilla/5.0" https://www.whitehouse.gov/briefings-statements/` lists each month's "Congressional Bill ... Signed into
+  Law" links; December 2026 has only H.R. 11270 (farm bill), so the NDAA is not law. Check that index before treating any bill as
+  enacted or pending. Same day, the merge review found the segments intro at "35 named projects" after the 12-24 Tillman row made
+  36 (the 12-04/12-08 count-rot note, a third time): re-count `_meta.what_this_is` in the run that adds the row.

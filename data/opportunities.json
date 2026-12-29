@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "captured": "2026-09-26",
+    "captured": "2026-12-28",
     "method": "Web search only. No agent fan-out. Every row carries at least one source URL; rows without one were not written.",
     "field_coverage_warning": "Sector, owner, timeline and power are well covered. LAND AREA, SHELL/ENCLOSURE and UTILITY FILINGS are sparse across the whole set — see data/gaps.json. Web search does not reach docket systems; those three fields need a targeted pass against FERC eLibrary, state PUC dockets and NRC ADAMS.",
     "binding_note": "binding=true marks rows holding a signed, funded or awarded instrument (selection with a named site, purchase agreement with deposits, FID, operating infrastructure); consortia, MOUs, unfunded programs and channel agreements are false. Set 2026-08-21.",
@@ -43,6 +43,12 @@
         {
           "label": "Antares — JBSA ANPI selection, 2026-04-22",
           "url": "https://antaresindustries.com/updates/anpi-jbsa"
+        },
+        {
+          "label": "POWER Magazine: Air Force ANPI Picks Put Radiant, Antares, Westinghouse on Track for First On-Base Microreactors by 2028 (2026-04-23)",
+          "url": "https://www.powermag.com/air-force-anpi-picks-put-radiant-antares-westinghouse-on-track-for-first-on%E2%80%91base-microreactors-by-2028/",
+          "quote": "with systems targeted for deployment by 2028 or earlier",
+          "status": "fetched"
         },
         {
           "label": "JBSA — Advanced Nuclear Power for Installations",
@@ -185,9 +191,9 @@
       "name": "DOE DOME test bed, Idaho National Laboratory",
       "owner": "U.S. Department of Energy / Battelle Energy Alliance",
       "location": "Idaho National Laboratory, ID",
-      "vendor": "Radiant (first), Westinghouse eVinci, Ultra Safe Nuclear (FEEED)",
+      "vendor": "Radiant (first), Deployable Energy Unity (2027 slot, after Westinghouse gave its slot up), Ultra Safe Nuclear (FEEED)",
       "power_mw": "Houses fuelled experiments up to 20 MWt",
-      "timeline": "First fuelled experiment from spring 2026; Radiant fuel received 2026-07-01; DSA approved 2026-10-29; fuel loading half done by 2026-12-07",
+      "timeline": "First fuelled experiment from spring 2026; Radiant fuel received 2026-07-01; DSA approved 2026-10-29; fuel loading half done by 2026-12-07; Radiant announced zero-power criticality 2026-12-16, the first nuclear operation in DOME",
       "instrument": "DOE National Reactor Innovation Center test-bed access",
       "land_acres": null,
       "shell": "Repurposed 80-ft EBR-II steel-and-concrete containment, retrofitted electrical/mechanical/HVAC",
@@ -213,6 +219,18 @@
           "status": "fetched"
         },
         {
+          "label": "POWER — Radiant's Kaleidos Microreactor Achieves Criticality at INL's DOME (2026-12-16)",
+          "url": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration/",
+          "quote": "Kaleidos achieved criticality using its full commercial fuel load and reactor core.",
+          "status": "fetched"
+        },
+        {
+          "label": "World Nuclear News — Deployable Energy to test its Unity nuclear battery in DOME (2026)",
+          "url": "https://world-nuclear-news.org/articles/deployable-energy-to-test-its-unity-nuclear-battery-in-dome",
+          "quote": "The DOE noted that Deployable Energy was competitively selected from the most recent round of applications",
+          "status": "fetched"
+        },
+        {
           "label": "World Nuclear News — Kaleidos microreactor to start up at test bed 'in days' (2026-12-07)",
           "url": "https://www.world-nuclear-news.org/articles/kaleidos-microreactor-to-start-up-at-test-bed-in-days",
           "quote": "has now reached the halfway point",
@@ -231,12 +249,12 @@
       "location": "DOE and DOE-approved sites; first units at INL and in Utah",
       "vendor": "11 projects from 10 companies incl. Antares (Mark-0), Valar Atomics, Deployable Energy, Aalo, Oklo, Last Energy",
       "power_mw": "Test-reactor scale; Deployable Energy's Unity is 1 MWe",
-      "timeline": "Selected 2025-08-12; four reactors critical by the 2026-07-04 executive-order deadline (Antares Mark-0 2026-06-04, Valar Ward 250 2026-06-18, Deployable Unity 2026-07-01, Aalo-X 2026-07-04 at 12:20am, hours before the deadline expired), then Oklo's Groves Isotope Test Reactor afterward on 2026-08-05 — five critical as of this research",
+      "timeline": "Selected 2025-08-12; four reactors critical by the 2026-07-04 executive-order deadline (Antares Mark-0 2026-06-04, Valar Ward 250 2026-06-18, Deployable Unity 2026-06-30, Aalo-X 2026-07-04 at 12:20am, hours before the deadline expired), then Oklo's Groves Isotope Test Reactor on 2026-08-05 and Radiant's Kaleidos at INL's DOME on 2026-12-16, which DOE counts as the sixth",
       "instrument": "EO 14301 pilot program under DOE's own authorization authority, with no NRC license",
       "land_acres": null,
       "shell": null,
       "utility_filing": "N/A; DOE-authorized test reactors",
-      "status": "Five critical, others in safety review",
+      "status": "Six critical, others in safety review",
       "sources": [
         {
           "label": "ANS — Reactor Pilot Program at the July 4 deadline",
@@ -251,6 +269,18 @@
           "url": "https://www.energy.gov/ne/articles/office-nuclear-energy-celebrates-fifth-advanced-reactor-criticality",
           "quote": "Groves is the fifth DOE-authorized advanced reactor to achieve criticality this summer, further solidifying America's nuclear comeback.",
           "status": "fetched"
+        },
+        {
+          "label": "DOE Office of Nuclear Energy — Radiant microreactor achieves criticality (2026-12-16)",
+          "url": "https://www.energy.gov/node/4861947",
+          "quote": "The achievement marks the sixth DOE-authorized advanced reactor to achieve the criticality milestone.",
+          "status": "fetched"
+        },
+        {
+          "label": "POWER — Aalo Atomics' Test Reactor Reaches Criticality at INL, Fourth DOE-Authorized Advanced Reactor by July 4",
+          "url": "https://www.powermag.com/aalo-atomics-test-reactor-reaches-criticality-at-inl-fourth-doe-authorized-advanced-reactor-by-july-4/",
+          "quote": "Deployable Energy’s Unity reactor reached zero-power criticality at INL on June 30 through DOE’s Nuclear Energy Launch Pad initiative",
+          "status": "fetched"
         }
       ],
       "gaps": [
@@ -258,7 +288,7 @@
         "Per-project power ratings not all published"
       ],
       "binding": true,
-      "reactors_critical_2026": 5
+      "reactors_critical_2026": 6
     },
     {
       "id": "eielson",
@@ -268,8 +298,8 @@
       "owner": "U.S. Department of the Air Force",
       "location": "Fairbanks, AK",
       "vendor": "Oklo (Aurora)",
-      "power_mw": "Power and heat; Aurora class above microreactor band",
-      "timeline": "NOITA announced 2025-06-11; 30-year firm-fixed-price contract to follow NRC licensing; DAF and NRC preparing environmental analysis",
+      "power_mw": "5 MWe and 45 MWt",
+      "timeline": "NOITA announced 2025-06-11; Army Corps opened bidding for the grid and steam hookup 2026-12-18; Air Force forecasts completion in 2030; Oklo was preparing for NRC pre-application talks as of November 2026",
       "instrument": "Notice of Intent to Award. Oklo would design, construct, own and operate, selling electricity and heat under a long-term PPA",
       "land_acres": null,
       "shell": null,
@@ -297,6 +327,18 @@
         {
           "label": "Nasdaq — Oklo selected for Eielson AFB Aurora microreactor",
           "url": "https://www.nasdaq.com/articles/oklo-selected-provide-clean-power-eielson-air-force-base-aurora-microreactor"
+        },
+        {
+          "label": "HigherGov — Army Corps special notice W911KB279A007 (2026-10-02)",
+          "url": "https://www.highergov.com/contract-opportunity/eie490-microreactor-synchronization-eielson-afb-w911kb279a007-s-11a80/",
+          "quote": "45MWth/5 Mwe nuclear microreactor initiative at Eielson AFB",
+          "status": "fetched"
+        },
+        {
+          "label": "Alaska News — Army Corps seeks builder to connect Eielson to planned nuclear reactor (2026-12-18)",
+          "url": "https://alaska.news/c/alaska-news/army-corps-seeks-builder-to-connect-eielson-to-planned-nuclear-reactor",
+          "quote": "The reactor doesn't have a federal license.",
+          "status": "fetched"
         }
       ],
       "gaps": [
@@ -541,17 +583,17 @@
       "id": "romania-nuscale",
       "track": "intl",
       "sector": "Electric utility · SMR (scale comparator)",
-      "name": "Doicești NuScale VOYGR-6",
+      "name": "Doicești SMR (NuScale VOYGR-6 dropped)",
       "owner": "Nuclearelectrica / RoPower",
       "location": "Doicești, Romania",
-      "vendor": "NuScale",
+      "vendor": "NuScale (dropped December 2026); no successor named",
       "power_mw": "6 modules planned, 1 built first for testing and 5 only if it succeeds (SMR scale, not microreactor)",
-      "timeline": "Final Investment Decision approved February 2026",
-      "instrument": "FID, the most construction-advanced U.S.-linked SMR export relationship",
+      "timeline": "Conditional Final Investment Decision February 2026; Nuclearelectrica dropped NuScale in December 2026 after the FID conditions went unmet",
+      "instrument": "Conditional FID, now void for NuScale; Nuclearelectrica says it will restart the technology search with American technology",
       "land_acres": null,
       "shell": null,
       "utility_filing": null,
-      "status": "FID approved",
+      "status": "Technology search restarting",
       "sources": [
         {
           "label": "Neutron Bytes — FID approved for six NuScale SMRs in Romania (2026-02-13)",
@@ -568,12 +610,26 @@
           "url": "https://www.powermag.com/romanias-coal-to-nuscale-smr-conversion-secures-fid-moves-into-implementation-with-caveats/",
           "quote": "for a 462‑MWe six-module NuScale module small modular reactor (SMR) project at the former Doicești coal plant.",
           "status": "fetched"
+        },
+        {
+          "label": "World Nuclear News — Romania set to restart technology search for SMR project (2026-12-09)",
+          "url": "https://www.world-nuclear-news.org/articles/romania-set-to-restart-technology-search-for-smr-project",
+          "quote": "failed to meet the essential conditions agreed upon for the project's implementation",
+          "status": "fetched"
+        },
+        {
+          "label": "World Nuclear News — NuScale 'remains committed to finding path forward' for Romania SMR project (2026-12-10)",
+          "url": "https://www.world-nuclear-news.org/articles/nuscale-remains-committed-to-finding-path-forward-for-romania-smr-project",
+          "quote": "resolving outstanding site suitability issues related to natural hazard conditions at Doicești",
+          "status": "fetched"
         }
       ],
       "gaps": [
-        "SMR scale. It is here as proof the U.S. export machinery reaches funded construction, not as a microreactor lead."
+        "SMR scale. It was here as proof the U.S. export machinery reaches funded construction; NuScale's exit shows a conditional FID can still fall through on risk-sharing terms.",
+        "No successor vendor named as of 2026-12-09; NuScale had asked for a six-month extension and Nuclearelectrica refused it",
+        "NuScale disputes the reason (2026-12-10): it says SNN and RoPower had not met the government's FID conditions, including unresolved natural-hazard site suitability issues at Doicești, and that their commercial terms put too much risk on NuScale"
       ],
-      "binding": true
+      "binding": false
     },
     {
       "id": "jp-kr-moc",

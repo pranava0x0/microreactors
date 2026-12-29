@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "captured": "2026-09-28",
-  "what_this_is": "22 utility plans, dockets and state laws that name advanced reactors. 4 of them name a reactor of 1-20 MW; 13 model small modular reactors, and the rest name nuclear without a size. None of the nine Janus or ANPI host bases has a utility commission filing yet.",
+  "captured": "2026-12-28",
+  "what_this_is": "{count} utility plans, dockets and state laws that name advanced reactors. {micro} of them name a reactor of 1-20 MW; {small} name small modular reactors, and the rest name nuclear without a size. No utility commission filing was found for any of the nine Janus candidate bases or the three ANPI bases.",
   "method": "The 2026-09-26 filings pass plus the 2026-09-28 contract-approval follow-up, searched against commissions' own dockets, minutes and testimony; integrated by data/research/2026-09-26-refresh/integrate_dockets.py."
  },
  "dockets": [
@@ -122,9 +122,9 @@
    "type": "IRP",
    "date": "2025-10-01",
    "size_class": "small",
-   "status": "filed",
-   "what_it_says": "Duke's 2025 Carolinas Resource Plan gives its nuclear development strategy 'optionality to choose either small modular reactors (600 megawatts by 2037) or large light-water reactors (up to 1,117 megawatts by 2037) to be deployed at the first site.' The SMR path targets Duke-owned land at the retiring Belews Creek, N.C. coal/gas station with the first SMR online in 2036; an NRC early site permit application is due Q4 2025 (permit expected 2027). Reactor technology is not yet selected, so no cost figure is given.",
-   "microreactor_read": "Duke is holding a multi-unit 300 MW-class SMR option and a single large-reactor option open at the same retiring coal site, so a microreactor vendor is competing against real alternatives already in the plan, not against nothing.",
+   "status": "approved",
+   "what_it_says": "Duke's 2025 Carolinas Resource Plan gives its nuclear development strategy 'optionality to choose either small modular reactors (600 megawatts by 2037) or large light-water reactors (up to 1,117 megawatts by 2037) to be deployed at the first site.' The SMR path targets Duke-owned land at the retiring Belews Creek, N.C. coal/gas station with the first SMR online in 2036; an NRC early site permit application is due Q4 2025 (permit expected 2027). Reactor technology is not yet selected, so no cost figure is given. On 2026-11-16 the NCUC issued its order on the plan. It approved continued development work for either small modular reactors or large light-water reactors, authorized NRC filings for two AP1000 units each at W.S. Lee (S.C.) and Shearon Harris (N.C.), and opened a separate nuclear docket for quarterly updates on reactor technology, costs, financing and risks before any decision to build.",
+   "microreactor_read": "Duke is holding a multi-unit 300 MW-class SMR option and a large-reactor option open, and the 2026-11-16 order kept both alive while moving AP1000 licensing work forward, so a microreactor vendor is competing against real alternatives already in the plan, not against nothing.",
    "sources": [
     {
      "label": "World Nuclear News — Duke Energy brings large-scale new-build into resource plan (2025-10-03)",
@@ -136,6 +136,12 @@
      "label": "Duke Energy — 2025 Carolinas Resource Plan, Appendix J: Nuclear Highlights",
      "url": "https://www.duke-energy.com/-/media/pdfs/our-company/carolinas-resource-plan/2025/appendix-j-nuclear-web.pdf",
      "quote": "the Companies plan to add 600 MW of advanced nuclear to the system by 2037 with the first SMR coming online in 2036",
+     "status": "fetched"
+    },
+    {
+     "label": "Duke Energy (PR Newswire, syndicated on Finviz) — statement on the NCUC order on the 2025 Carolinas Resource Plan (2026-11-17)",
+     "url": "https://finviz.com/news/424230/duke-energy-and-north-carolina-regulators-advance-all-of-the-above-plan-to-power-the-carolinas-growth-while-working-to-keep-bills-in-check",
+     "quote": "Approved continued development work supporting either small modular reactors or large light water reactor generation",
      "status": "fetched"
     }
    ]
@@ -529,6 +535,91 @@
      "label": "Quorum Policy Pulse — New Jersey Senate files micro-reactor, data center and outage bills (Nov 30, 2026)",
      "url": "https://www.quorum.us/policy-pulse/new-jersey-senate-files-micro-reactor-data-center-and-outage-bills/",
      "quote": "These are advanced nuclear reactors that produce 20 megawatts or less",
+     "status": "fetched"
+    }
+   ]
+  },
+  {
+   "id": "ca-ab2647-nuclear-assessment-2026",
+   "forum": "California Legislature",
+   "docket": "AB 2647",
+   "url": "https://www.gov.ca.gov/2026/09/30/governor-newsom-signs-legislation-to-accelerate-californias-fusion-industry-announces-major-investment-for-quantum-research/",
+   "utility": "California Energy Commission (assessment owner)",
+   "state": "CA",
+   "type": "legislation",
+   "date": "2026-09-30",
+   "size_class": "unspecified",
+   "status": "enacted",
+   "what_it_says": "AB 2647 (Calderon), signed 2026-09-30, requires the California Energy Commission to prepare an assessment, with public input, of the potential role of advanced nuclear technologies in the state by January 1, 2028, including whether new nuclear power plants could help California reach 100% zero-carbon electricity by 2045. As introduced in February, the bill would have clarified that the state's 1976 moratorium on new nuclear plants does not cover advanced reactors; the enacted bill orders the assessment instead.",
+   "microreactor_read": "A study order only: a 1-20 MW buyer in California still has no legal path opened by this bill, because the moratorium stays in force until a later law changes it.",
+   "sources": [
+    {
+     "label": "Governor Newsom signs legislation (Sep 30, 2026), California Governor's Office",
+     "url": "https://www.gov.ca.gov/2026/09/30/governor-newsom-signs-legislation-to-accelerate-californias-fusion-industry-announces-major-investment-for-quantum-research/",
+     "quote": "Develop a comprehensive assessment with public input on the potential for new nuclear power plants",
+     "status": "fetched"
+    },
+    {
+     "label": "American Nuclear Society Nuclear Newswire — California bills consider new nuclear power plant and plan for the future of fusion (2026-10-02)",
+     "url": "https://www.ans.org/news/article-8456/california-bills-consider-new-nuclear-power-plant-and-plan-for-the-future-of-fusion/",
+     "quote": "prepare an assessment of the potential role for advanced nuclear technologies in the state by January 1, 2028",
+     "status": "fetched"
+    }
+   ],
+   "review": "Main session 2026-12-18: deadline confirmed as January 1, 2028 on the ANS page (curl); the governor's page (headless Playwright) carries the comprehensive-assessment line. The agent's 'sources disagree on the deadline' sentence was dropped, and the moratorium sentence now says what the ANS page says (the introduced version's moratorium clarification), not that the law leaves it untouched."
+  },
+  {
+   "id": "dominion-rider-smr-north-anna",
+   "forum": "Virginia State Corporation Commission",
+   "docket": "PUR-2025-00196 (first case PUR-2024-00205)",
+   "url": "https://rga.lis.virginia.gov/Published/2026/RD731/PDF",
+   "utility": "Dominion Energy Virginia",
+   "state": "VA",
+   "type": "rider",
+   "date": "2026-07-10",
+   "size_class": "small",
+   "status": "approved",
+   "what_it_says": "Dominion filed for Rider SMR on 2024-11-01 to recover development costs for one or more small modular reactors at North Anna; the Commission approved it on 2025-07-29, finding the costs reasonable and prudent. A second order on 2026-07-10 approved updated costs. The charge on a typical residential bill was $0.29 a month; Dominion's updated filing asked for $0.15 from 2026-09-01. By 2027-12-31 Dominion must file for a construction certificate, a rider update or a project report.",
+   "microreactor_read": "Customers are paying for study and site work with no reactor approved. A 1-20 MW developer has no equivalent: the charge belongs to a regulated utility, set in a separate rider case.",
+   "sources": [
+    {
+     "label": "Virginia SCC — 2026 status report on Virginia Electric Utility Regulation Act matters (RD731, 2026-10-30)",
+     "url": "https://rga.lis.virginia.gov/Published/2026/RD731/PDF",
+     "quote": "finding that the costs to be incurred were reasonable and prudent",
+     "status": "fetched"
+    },
+    {
+     "label": "Virginia SCC — 2026 status report (RD731, 2026-10-30), Case PUR-2025-00196",
+     "url": "https://rga.lis.virginia.gov/Published/2026/RD731/PDF",
+     "quote": "the Commission approved the Company's submission of updated SMR costs",
+     "status": "fetched"
+    }
+   ]
+  },
+  {
+   "id": "appalachian-power-smr-development-2025",
+   "forum": "Virginia State Corporation Commission",
+   "docket": "PUR-2025-00085",
+   "url": "https://rga.lis.virginia.gov/Published/2026/RD731/PDF",
+   "utility": "Appalachian Power Company",
+   "state": "VA",
+   "type": "other",
+   "date": "2025-11-12",
+   "size_class": "small",
+   "status": "approved",
+   "what_it_says": "The step before the 2026 cost-recovery request. Appalachian Power asked on 2025-05-16 for approval of its decision to spend on early development of an SMR in Virginia, under Va. Code § 56-585.1:15. The Commission approved it on 2025-11-12. The company sought no recovery in that case and said it would ask later, which it did in November 2026.",
+   "microreactor_read": "Virginia splits the question in two: first whether to spend, then who pays. The approval came with no money attached.",
+   "sources": [
+    {
+     "label": "Virginia SCC — 2026 status report (RD731, 2026-10-30), Case PUR-2025-00085",
+     "url": "https://rga.lis.virginia.gov/Published/2026/RD731/PDF",
+     "quote": "APCo stated it did not seek cost recovery and would do so as part of a future proceeding",
+     "status": "fetched"
+    },
+    {
+     "label": "Cardinal News — Appalachian Power SMR site cost recovery request (2026-11-05)",
+     "url": "https://cardinalnews.org/2026/11/05/appalachian-power-asks-to-charge-customers-for-nuclear-reactor-site-development/",
+     "quote": "caps the amount that the utility could recover from customers at $125 million total",
      "status": "fetched"
     }
    ]

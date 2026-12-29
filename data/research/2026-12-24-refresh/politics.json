@@ -1,0 +1,57 @@
+{
+ "_meta": {
+  "captured": "2026-12-24",
+  "agent": "politics",
+  "scope": "Rules and deal design tab: politics and regulation. Type G checks on shipped policy.json rows; Type F dockets not in skip/dockets.json filed or decided since 2026-09-25; Type N items dated after 2026-12-22.",
+  "angles_run": [
+   "NRC Part 57 status and size threshold (shipped licensing row)",
+   "NRC Part 57 final-rule deadline (EO 14300, 2026-11-23)",
+   "NRC DOE/DOD-authorized design rule (Oct 2026)",
+   "NRC commission votes and Federal Register final rules, Dec 2026",
+   "ERCOT 75 MW large-load threshold (PUCT Project 58481)",
+   "California diesel backup rules and microreactor eligibility",
+   "State bills and signings, Q4 2026 (NJ, PA, IL, CA, MI, WI, GA, WA)",
+   "State PUC and IRP filings naming SMRs or microreactors, Oct-Dec 2026 (Virginia SCC, Georgia PSC, Louisiana PSC, Alaska RCA, Texas, Oregon, Washington, Michigan, Wisconsin, Kentucky, Idaho)",
+   "Utility RFPs and RFIs naming microreactors (Dominion North Anna, Los Alamos County, Entergy)",
+   "NDAA FY2027 microreactor provisions",
+   "DOE Reactor Pilot Program authorizations, Dec 2026"
+  ],
+  "absences": [
+   "Part 57 final rule: no final rule or NRC schedule found through 2026-12-24. The executive-order date of 2026-11-23 (stated in the Federal Register notice) passed without a final rule that I could find; an ANS article dated 2026-10-22 says Part 57 'has yet to be finalized'. Not verified against the NRC rulemaking tracker, which I could not fetch.",
+   "Dockets (Type F): no state PUC, IRP, RFP or legislative filing naming microreactors or SMRs, filed or decided since 2026-09-25, could be confirmed from a fetched primary page outside skip/dockets.json. Searched: Virginia SCC, Georgia PSC, Michigan, Wisconsin, Alaska RCA, Texas PUC, Oregon PUC, Washington UTC, Kentucky PSC, Idaho PUC, Los Alamos County, Entergy.",
+   "Louisiana 'nuclear tariff' (20 cents per month on Entergy Louisiana, Cleco and SWEPCO bills to fund SMR and microreactor feasibility work): secondary report dated 2026-08-13, outside the 90-day window. Vote postponed; no rescheduled outcome or LPSC docket number found. Louisiana Illuminator and newsfromthestates.com both returned HTTP 403 to WebFetch.",
+   "Idaho PUC case 7834 (puc.idaho.gov/Case/Details/7834) surfaced in search; fetch returned HTTP 500, so it was not reviewed.",
+   "Pennsylvania Act 37 of 2026 (H.B. 2017, SMR and microreactor definitions and fee structure) is out of window: release dated 2026-07-21. Illinois HB 2473 (SMR development, 300 MW cap) was signed December 2023, out of window.",
+   "Items after 2026-12-22: no in-band policy or regulatory event found for 2026-12-23 or 2026-12-24. Checked and excluded: FY2027 NDAA (House-passed Harrigan microreactor amendment, June 2026; conference status unknown); NRC withdrawal of the AP1000 design-certification renewal (December 2026; 1,000 MW class, out of band); Radiant DOME criticality (2026-12-16, already shipped).",
+   "California diesel row ('leave nuclear off the eligible list', proposed): no 2026 district or CARB rule making microreactors eligible found. SB 732 (critical-facility generator exemptions) failed under Joint Rule 56 on 2026-02-02. Bay Area AQMD petition (April 2026) seeks tighter limits, not exemptions.",
+   "ERCOT 75 MW row: the 75 MW statutory threshold (SB 6, Utilities Code 37.0561) is correct. The implementing PUCT rule (16 TAC 25.194, Project 58481) was proposed 2026-03-12; I could not confirm adoption status from a fetched page, so no check was written.",
+   "Not checked: ADVANCE Act fee row (settled in recently-checked.md), DOE pilot 'four critical by July 4' row (dated and accurate as of 2026-07-04), Part 53 row (final rule published 2026-03-30 per Federal Register; not fetched in full), Price-Anderson and 45Y/48E rows (not present in shipped policy.json)."
+  ]
+ },
+ "checks": [
+  {
+   "id": "check-licensing-1",
+   "target": "licensing",
+   "file": "policy",
+   "claim": "NRC's proposed microreactor framework (May 2026, for reactors of 100 MWe or less) would approve fleets of identical units, allow limited construction ahead of full permitting, and streamline environmental review;",
+   "verdict": "unsupported",
+   "evidence": "The proposed rule text in the Federal Register notice (91 FR 23628, published 2026-05-01; govinfo doc 2026-08550) does not set a megawatt threshold. It sets eligibility by a dose-based criterion and a fuel-quantity limit, and states: 'Rather than defining these reactors in terms of thermal power level,'. The '100 MWe or less' figure appears in secondary coverage only as the NRC chairman's stated intent, not in the proposed text. The executive-order date of 2026-11-23 for the final rule has passed; an ANS article dated 2026-10-22 says Part 57 'has yet to be finalized'. No final Part 57 rule was found through 2026-12-24.",
+   "correction": "NRC's proposed microreactor framework (May 2026; eligibility set by a dose limit and a fuel cap, not a power rating) would approve fleets of identical units, allow limited construction ahead of full permitting, and streamline environmental review;",
+   "sources": [
+    {
+     "label": "Federal Register — Proposed rule, Part 57 licensing requirements for microreactors (91 FR 23628, 2026-05-01)",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-01/html/2026-08550.htm",
+     "quote": "Rather than defining these reactors in terms of thermal power level,",
+     "status": "fetched"
+    },
+    {
+     "label": "ANS Nuclear Newswire — NRC finalizes rule on licensing reactors with prior DOE or DOD authorization (2026-10-22)",
+     "url": "https://www.ans.org/news/2026-10-22/article-8512/nrc-finalizes-rule-on-licensing-reactors-with-prior-doe-or-dod-authorization%EF%BC%9BAdvanced/",
+     "quote": "Part 57 is aimed at microreactor designs and has yet to be finalized.",
+     "status": "fetched"
+    }
+   ],
+   "review": "Applied by hand 2026-12-24 (refresh_integrate drops unsupported verdicts): the cached Federal Register text says eligibility is a dose-based acceptance value plus an upper limit on fuel, 'Rather than defining these reactors in terms of thermal power level'; no MWe threshold appears. The FR page was added as a fetched source on the licensing Part 57 row, whose only prior source was snippet-only."
+  }
+ ]
+}

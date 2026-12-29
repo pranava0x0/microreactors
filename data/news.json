@@ -1,19 +1,19 @@
 {
   "_meta": {
-    "captured": "2026-12-08",
+    "captured": "2026-12-26",
     "what_this_is": "Dated events in the microreactor market, newest first. Each row says which instrument the event rests on.",
-    "binding_note": "65 of 125 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 60 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
-    "window": "2026-01-05 to 2026-12-07",
+    "binding_note": "73 of 139 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 66 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
+    "window": "2026-01-05 to 2026-12-23",
     "refresh": "New items come from watching six trade and government news feeds and SEC filings. Each one is read against its source document before it goes up, because a headline alone cannot tell a selection from a signed contract."
   },
   "categories": [
     {
       "id": "regulatory",
-      "count": 26
+      "count": 30
     },
     {
       "id": "fuel",
-      "count": 24
+      "count": 27
     },
     {
       "id": "contract",
@@ -21,23 +21,23 @@
     },
     {
       "id": "award",
-      "count": 14
+      "count": 16
     },
     {
       "id": "financing",
-      "count": 13
+      "count": 15
     },
     {
-      "id": "construction",
+      "id": "criticality",
       "count": 9
     },
     {
       "id": "policy",
-      "count": 8
+      "count": 9
     },
     {
-      "id": "criticality",
-      "count": 7
+      "id": "construction",
+      "count": 9
     },
     {
       "id": "setback",
@@ -49,6 +49,270 @@
     }
   ],
   "items": [
+    {
+      "id": "nano-kronos-draft-safety-evaluation-2026-12-23",
+      "date": "2026-12-23",
+      "headline": "NRC finishes draft safety review of NANO's KRONOS microreactor early",
+      "companies": [
+        "NANO Nuclear Energy"
+      ],
+      "category": "regulatory",
+      "what_happened": "NANO Nuclear said on December 23 that the University of Illinois Urbana-Champaign received an NRC review status letter for its KRONOS MMR construction permit application: the NRC completed its draft safety evaluation in December 2026, about two months ahead of the February 2027 milestone, and now targets the final safety evaluation for May 2027, four months earlier than September 2027. The draft environmental review moved from February to March 2027; the final environmental review stays at May 2027.",
+      "why_it_matters": "A construction permit is the NRC gate before the university can start building. NANO says the new schedule could allow a permit as early as late Q2 or Q3 2027, but these are NRC staff targets and the environmental review and the remaining regulatory proceedings are still to come.",
+      "binding": true,
+      "binding_note": "An NRC review step is complete, but the release says completing the draft and the revised schedule 'do not constitute a final safety determination or a construction permit decision.'",
+      "sources": [
+        {
+          "label": "NANO Nuclear release (GlobeNewswire, text on StockTitan): U.S. Nuclear Regulatory Commission Accelerates Safety Review Schedule for University of Illinois Urbana-Champaign's Construction Permit Application for NANO Nuclear's KRONOS MMR (2026-12-23)",
+          "url": "https://www.stocktitan.net/news/NNE/u-s-nuclear-regulatory-commission-accelerates-safety-review-schedule-931a5jg6acy2.html",
+          "quote": "The NRC completed its draft SE milestone in December 2026, approximately two months ahead of the originally scheduled February 2027 milestone.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "bwxt-triso-lynchburg-quadruple-2026-12-22",
+      "date": "2026-12-22",
+      "headline": "BWXT plans to nearly quadruple TRISO fuel output at Lynchburg by 2030",
+      "companies": [
+        "BWXT"
+      ],
+      "category": "fuel",
+      "what_happened": "BWX Technologies said on December 22, 2026 that it will nearly quadruple TRISO fuel production at its Lynchburg, Virginia plant. The expansion adds new coating furnaces, which POWER reports will enter service in 2028. BWXT will invest $25 million to expand capacity incrementally over several years, and the company did not give current or projected annual output.",
+      "why_it_matters": "TRISO fuel supply sets how fast TRISO-fuelled microreactors can be fuelled. The Lynchburg line made the Project Pele core and Antares's demonstration fuel, and POWER reports it is also set to fuel BWXT's 20 MWe BANR at Fort Campbell under the Army's Janus program.",
+      "binding": false,
+      "binding_note": "An announced investment plan; no customer contract or completed build is reported. BWXT says the new coating furnaces enter service in 2028 and it targets a fourfold increase by 2030.",
+      "sources": [
+        {
+          "label": "World Nuclear News: BWXT to 'nearly quadruple' TRISO capacity at Virginia plant (2026-12-23)",
+          "url": "https://www.world-nuclear-news.org/articles/bwxt-to-quadruple-triso-capacity-at-virginia-plant",
+          "quote": "The expansion will include the addition of new coating furnaces, supporting equipment and facility improvements",
+          "status": "fetched"
+        },
+        {
+          "label": "POWER Magazine: BWXT to Nearly Quadruple TRISO Nuclear Fuel Manufacturing Capacity in Lynchburg (2026-12-23)",
+          "url": "https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg/",
+          "quote": "The Lynchburg facility is also set to supply fuel for the U.S. Army’s Janus microreactor program",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "doe-part-835-occupational-radiation-proposed-2026-12-21",
+      "date": "2026-12-21",
+      "headline": "DOE proposes to drop the ALARA rule for radiation at its sites, including pilot reactors",
+      "companies": [
+        "U.S. Department of Energy"
+      ],
+      "category": "regulatory",
+      "what_happened": "DOE published a proposed rule on December 21, 2026 that would remove the \"as low as reasonably achievable\" (ALARA) principle from 10 CFR part 835, its worker radiation protection rules, and loosen the shielding design requirements for new facilities. It covers companies in the Reactor Pilot Program and the Nuclear Energy Launch Pad that are under DOE contract or control. DOE also asks whether its public dose limit of 100 mrem a year should rise, without proposing a number. Comments are due January 20, 2027.",
+      "why_it_matters": "DOE estimates the change would save about $1 million, once, on the design and construction of each new microreactor under its authority, from less shielding and other dose-limiting features. That applies to reactors DOE authorizes; a unit licensed by the NRC follows the NRC's own radiation rules.",
+      "binding": false,
+      "binding_note": "A proposed rule. Nothing changes until DOE issues a final one; comments close January 20, 2027.",
+      "sources": [
+        {
+          "label": "Federal Register, 91 FR 83997 — DOE, Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing (proposed rule, 2026-12-21)",
+          "url": "https://www.federalregister.gov/documents/full_text/text/2026/12/21/2026-25906.txt",
+          "quote": "estimated at $1 million in one-time savings per new microreactor",
+          "status": "fetched"
+        },
+        {
+          "label": "U.S. Department of Energy — Energy Department Moves to Strengthen Radiation Safety Standards (2026-12-17)",
+          "url": "https://www.energy.gov/articles/energy-department-moves-strengthen-radiation-safety-standards",
+          "quote": "Comments will be accepted for 30 days after publication in the Federal Register.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "deep-fission-atm-sales-agreement-2026-12-18",
+      "date": "2026-12-18",
+      "headline": "Deep Fission signs up to $100M stock sales agreement",
+      "companies": [
+        "Deep Fission"
+      ],
+      "category": "financing",
+      "what_happened": "On December 18, 2026, Deep Fission entered into a sales agreement with R.F. Lafferty & Co. under which it may sell up to $100 million of common stock through an at-the-market offering, set out in a prospectus supplement filed with the SEC the same day.",
+      "why_it_matters": "The $100 million is a ceiling, not cash raised: sales, if any, happen over time, and the sales agent is not required to sell any set number or dollar amount of shares. The filing targets each Gravity Reactor at up to 15 MWe.",
+      "binding": true,
+      "binding_note": "An executed sales agreement and a filed 424B5 prospectus supplement. Sales are at the company's discretion and the sales agent is not required to sell any set amount, so none of the $100 million is guaranteed to be raised; no sales under it appear in the sources reviewed.",
+      "sources": [
+        {
+          "label": "Deep Fission, Inc. — Prospectus supplement (Form 424B5), dated December 18, 2026 (SEC EDGAR)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001918102/000110465926138893/tm2628600-6_424b5.htm",
+          "quote": "we may offer and sell shares of our common stock having an aggregate offering price of up to $100,000,000",
+          "status": "fetched"
+        },
+        {
+          "label": "Orrick — Deep Fission Signs Agreement for Up to $100M At-the-Market Offering (December 18, 2026)",
+          "url": "https://www.orrick.com/en/News/2026/12/Deep-Fission-Signs-Agreement-for-Up-to-100M-At-the-Market-Offering",
+          "quote": "under which Deep Fission may sell up to $100 million of common stock",
+          "status": "fetched"
+        }
+      ],
+      "review": "Main session 2026-12-22: read the 424B5 in full (curl, generic SEC UA). Lafferty, the 2026-12-18 dates, the agent's no-obligation term and the 15 MWe target are all on the page; rewrote why_it_matters from the filing."
+    },
+    {
+      "id": "valar-unrestricted-operations-ward250-2026-12-17",
+      "date": "2026-12-17",
+      "headline": "Valar gets DOE clearance for unrestricted Ward 250 operations",
+      "companies": [
+        "Valar Atomics"
+      ],
+      "category": "regulatory",
+      "what_happened": "The Department of Energy authorized Valar Atomics to run its Ward 250 test reactor in Utah for unrestricted operations within its approved safety basis. The reactor first generated electricity on July 1; Valar says that electricity now powers an NVIDIA DGX Spark running a local language model on a waterless microgrid with no grid connection. Valar and NVIDIA are also exploring a 30 MW waterless AI factory in Utah.",
+      "why_it_matters": "Ward 250 is a 100 kWth test unit, far below the 1-20 MW band, so it is not a product a buyer can order. The clearance does show that a DOE-authorized pilot unit can move past its initial test limits. The company has not said which restrictions the authorization lifts.",
+      "binding": true,
+      "binding_note": "A DOE authorization is a formal approval. Its scope is not detailed in the source, and the 30 MW AI factory is only under exploration.",
+      "sources": [
+        {
+          "label": "POWER Magazine — Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI (2026-12-17)",
+          "url": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
+          "quote": "unrestricted operations within the reactor's approved safety basis",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "marvel-zero-power-criticality-inl-2026-12-17",
+      "date": "2026-12-17",
+      "headline": "DOE's MARVEL microreactor reaches zero-power criticality at INL",
+      "companies": [
+        "Idaho National Laboratory",
+        "U.S. Department of Energy"
+      ],
+      "category": "criticality",
+      "what_happened": "DOE says MARVEL reached zero-power criticality on December 17, 2026, at INL's Transient Reactor Test facility, in a dry configuration with no coolant circulating. MARVEL is a sodium-potassium-cooled test reactor designed for 85 kWt and fueled with HALEU.",
+      "why_it_matters": "MARVEL is DOE's test bed for researchers and industry, not a commercial unit. At 85 kWt it is far below the 1-20 MW class; the zero-power run checks the reactor physics models before higher-power operation.",
+      "binding": true,
+      "binding_note": "An achieved criticality is a completed test milestone. The run was zero-power and dry, so it is not power generation.",
+      "sources": [
+        {
+          "label": "U.S. Department of Energy, Office of Nuclear Energy: DOE's MARVEL Microreactor Achieves Criticality at Idaho National Laboratory (2026-12-18)",
+          "url": "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory",
+          "quote": "MARVEL achieved initial criticality in a dry configuration",
+          "status": "fetched"
+        },
+        {
+          "label": "POWER Magazine: DOE's MARVEL Microreactor Achieves Criticality at INL After Six Years of Development (2026-12-19)",
+          "url": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
+          "quote": "Additional fuel was loaded before MARVEL achieved criticality on Dec. 17.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "radiant-kaleidos-zero-power-criticality-2026-12-16",
+      "date": "2026-12-16",
+      "headline": "Radiant's Kaleidos reaches zero-power criticality at INL's DOME",
+      "companies": [
+        "Radiant"
+      ],
+      "category": "criticality",
+      "what_happened": "Radiant says its Kaleidos reactor reached zero-power criticality at INL's DOME test bed, using its full commercial fuel load and reactor core. POWER reports this is the second of five phases. The DOME test produces heat, not electricity.",
+      "why_it_matters": "This is the first operating test of a Radiant reactor with its commercial-design fuel load, but it is not a power run. The next phases go above 1 MWth toward a 3.5 MWth full-power target with at least 150 hours of continuous operation. Customer deliveries are expected from 2028.",
+      "binding": true,
+      "binding_note": "An achieved test milestone under DOE startup authorization (shipped 2026-12-04). It is not a power-production, NRC licence or delivery milestone.",
+      "sources": [
+        {
+          "label": "POWER Magazine — Radiant's Kaleidos Microreactor Achieves Criticality at INL's DOME, Advancing Toward Full-Power Demonstration (2026)",
+          "url": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration/",
+          "quote": "Radiant has now achieved its second-phase objective of zero-power criticality.",
+          "status": "fetched"
+        },
+        {
+          "label": "Radiant — Radiant starts full-power test with criticality (2026-12-16)",
+          "url": "https://www.radiantnuclear.com/news/radiant-starts-full-power-test-with-criticality",
+          "quote": "Radiant successfully initiated a self-sustaining nuclear chain reaction in Kaleidos using its full commercial fuel load and reactor core",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "antares-series-d-2026-12-14",
+      "date": "2026-12-14",
+      "headline": "Antares raises $465M Series D at $4B valuation",
+      "companies": [
+        "Antares"
+      ],
+      "category": "financing",
+      "what_happened": "Antares announced on Monday, 14 December 2026, that it has raised a $465 million Series D at a $4 billion post-money valuation, led by Paradigm. Trade reports say the round mixes equity and debt and the split was not disclosed. The company says the money will fund reactor fabrication, fuel supply readiness and testing ahead of milestones over the next two years.",
+      "why_it_matters": "Antares plans reactors of 100 kW to 1 MW, at or below the bottom of the 1-20 MW band. The money goes to fabrication, fuel supply and testing ahead of two dated steps: running Mark-1 for power at INL for about six months in 2027, and delivering a first reactor to Fort Bragg in September 2028. A buyer should watch whether those dates hold.",
+      "binding": true,
+      "binding_note": "Reported as raised, so a closed financing. The equity portion is not disclosed, so the $465 million total should not be read as all equity.",
+      "sources": [
+        {
+          "label": "SatNews — Antares Nuclear raises $465 million Series D at $4 billion valuation (2026-12-15)",
+          "url": "https://satnews.com/2026/12/15/antares-nuclear-raises-465-million-series-d-at-4-billion-valuation/",
+          "quote": "has raised $465 million in a Series D financing round",
+          "status": "fetched"
+        },
+        {
+          "label": "The Next Web — Antares raises $465mn at a $4bn valuation to build nuclear microreactors (2026-12-15)",
+          "url": "https://thenextweb.com/news/antares-465m-series-d-4bn-valuation-nuclear-reactors",
+          "quote": "Antares has raised a $465mn Series D at a $4bn post-money valuation, the company announced on Monday.",
+          "status": "fetched"
+        }
+      ],
+      "review": "Main session 2026-12-20: both pages read by curl. SatNews dates the announcement Dec. 14 and carries the fabrication/fuel/testing use of funds, the 2027 INL run and the September 2028 Fort Bragg delivery; TNW carries the 100 kW-1 MW range and that Antares declined to detail the equity/debt split. The agent's 'three R1 units at Fort Bragg' is on neither page and was dropped."
+    },
+    {
+      "id": "hadron-north-charleston-hq-sc-incentives-2026-12-10",
+      "date": "2026-12-10",
+      "headline": "Hadron Energy moves headquarters to North Charleston with state incentives",
+      "companies": [
+        "Hadron Energy"
+      ],
+      "category": "award",
+      "what_happened": "On 2026-12-10 Hadron Energy said the South Carolina Enterprise Program had qualified and allocated performance-based Phase 1 incentives for its North Charleston headquarters and operations center. The release gives no investment or jobs figure. Hadron develops the Halo, a 10-megawatt-electric light-water reactor; a one-third-scale, non-nuclear Halo demonstration unit is expected to arrive at the South Carolina facility in January 2027.",
+      "why_it_matters": "A 10 MWe light-water design sits in the 1-20 MW band, but the company's own timeline puts NRC applications in 2028 and initial commercial deployment in 2031-2032, so this is a site and staffing step, not a licensing or purchase milestone.",
+      "binding": false,
+      "binding_note": "The incentives are performance-based and only qualified and allocated, not yet earned. The headquarters move is not a reactor milestone.",
+      "sources": [
+        {
+          "label": "Hadron Energy, Business Wire release (2026-12-10), carried by The Canadian Press News",
+          "url": "https://www.thecanadianpressnews.ca/businesswire_press_releases/hadron-energy-is-endorsed-by-the-state-of-south-carolina-establishes-north-charleston-headquarters-and/article_7c54e5f2-f22b-57b0-9328-bd68240a39a2.html",
+          "quote": "The agency has qualified and allocated Hadron performance-based Phase 1 incentives to establish its headquarter operations in North Charleston.",
+          "status": "fetched"
+        },
+        {
+          "label": "Hadron Energy, company update page (2026-12-10)",
+          "url": "https://www.hadronenergy.com/p/hadron-energy-is-endorsed-by-the-state-of-south-carolina-establishes-north-charleston-headquarters-and-operations-center-as-first-phase-of-larger-growth-plan-to-scale-halo-microreactor-toward-commercialization",
+          "quote": "Hadron's Halo MMR is a 10-megawatt-electric reactor based on proven operational light-water reactor technology",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "texas-tandf-first-round-grants-2026-12-09",
+      "date": "2026-12-09",
+      "headline": "Texas names 14 first-round nuclear grant recipients, about $345 million total",
+      "companies": [
+        "Aalo Atomics",
+        "Antares Nuclear",
+        "Deployable Energy",
+        "Last Energy"
+      ],
+      "category": "award",
+      "what_happened": "The Texas Advanced Nuclear Energy Office announced 14 first-round grants from the Texas Advanced Nuclear Development Fund, about $345 million combined. Four microreactor-class projects each have an award of up to $7,873,700: Aalo's Gigawatt Factory in Georgetown, Antares' microreactor deployment at Joint Base San Antonio, Deployable Energy's 1 MWe Unity Nuclear Battery fleet at the Port of Corpus Christi, and Last Energy's pre-construction work for its first PWR-20 at the Caldwell Advanced Nuclear Energy Center. The state document describes the JBSA project as an up to 3 MWe DOE-authorized plant that can expand to about 10 MWe, with Unit 1 targeted for commissioning in 2028/29.",
+      "why_it_matters": "For a 1-20 MW buyer, these are reimbursement ceilings for site work, factory build-out and licensing, not payments for reactors. Several named projects still need NRC or DOE steps before any unit is built.",
+      "binding": false,
+      "binding_note": "Announced 'up to' reimbursement awards with benchmarks and milestones still to be met under House Bill 14. No executed grant agreement is shown in the sources, so not treated as binding.",
+      "sources": [
+        {
+          "label": "Texas Advanced Nuclear Energy Office, Governor's office — TANDF award announcements (PDF, 2026-12-09)",
+          "url": "https://content.govdelivery.com/attachments/TXGOV/2026/12/09/file_attachments/3890118/TANDF%20Annoucements.pdf",
+          "quote": "Unit 1 is targeted for commissioning in 2028/29",
+          "status": "fetched"
+        },
+        {
+          "label": "ANS Nuclear Newswire — Texas awards $345M in nuclear project grants (2026-12-10)",
+          "url": "https://www.ans.org/news/2026-12-10/article-8654/texas-awards-345m-in-nuclear-project-grants/",
+          "quote": "Up to $7,873,700 will go to Aalo Atomics for a modular reactor manufacturing factory in Williamson Co.",
+          "status": "fetched"
+        }
+      ]
+    },
     {
       "id": "radiant-kaleidos-fuel-loading-halfway-2026-12-07",
       "date": "2026-12-07",
@@ -66,6 +330,33 @@
           "label": "World Nuclear News — Kaleidos microreactor to start up at test bed 'in days' (2026-12-07)",
           "url": "https://www.world-nuclear-news.org/articles/kaleidos-microreactor-to-start-up-at-test-bed-in-days",
           "quote": "has now reached the halfway point",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "centrus-piketon-96-cascades-2033-2026-12-07",
+      "date": "2026-12-07",
+      "headline": "Centrus targets 96 Piketon enrichment cascades by 2033",
+      "companies": [
+        "Centrus"
+      ],
+      "category": "fuel",
+      "what_happened": "At its December 7 Investor Day at Piketon, Ohio, Centrus said it is targeting 96 new enrichment cascades there by 2033, which it says is 13 years ahead of prior estimates. It expects its construction contractor, Geiger Brothers, to begin modular construction at a new facility in Jackson, Ohio in the first quarter of 2027, toward commercial production in 2029.",
+      "why_it_matters": "A 1-20 MW reactor buyer depends on HALEU or LEU supply for fuel. This is a longer-run capacity plan, not delivered HALEU, and it does not give dates for fuel to reach reactor sites.",
+      "binding": false,
+      "binding_note": "A company deployment target announced at Investor Day, not a new contract, order or approved construction plan.",
+      "sources": [
+        {
+          "label": "World Nuclear News — Centrus accelerates enrichment expansion plans (8 December 2026)",
+          "url": "https://world-nuclear-news.org/articles/centrus-accelerates-enrichment-expansion-plans",
+          "quote": "Centrus says it is targeting an accelerated deployment of 96 new cascades at Piketon by 2033.",
+          "status": "fetched"
+        },
+        {
+          "label": "Construction Review Online — Centrus Accelerates $650 Million Uranium Enrichment Expansion in Ohio, Targets 96 Cascades by 2033",
+          "url": "https://constructionreviewonline.com/centrus-accelerates-650-million-uranium-enrichment-expansion-in-ohio-targets-96-cascades-by-2033/",
+          "quote": "targeting the deployment of up to 96 enrichment cascades by 2033, 13 years ahead of its previous conceptual timeline.",
           "status": "fetched"
         }
       ]
@@ -120,6 +411,62 @@
       ]
     },
     {
+      "id": "deep-fission-nrc-settlement-2026-12-03",
+      "date": "2026-12-03",
+      "headline": "Deep Fission settles NRC lawsuit with a 60-day docketing commitment",
+      "companies": [
+        "Deep Fission",
+        "NRC"
+      ],
+      "category": "regulatory",
+      "what_happened": "Deep Fission announced a settlement agreement with the NRC on 2026-12-03, dismissing with prejudice its claims in State of Texas, et al. v. U.S. Nuclear Regulatory Commission. The NRC agreed to issue an individual commitment letter that provides for a docketing decision within 60 days of a complete license application, dedicated technical review staff and progress meetings at least quarterly, and to use applicable results from DOE's Reactor Pilot Program. The commitments depend on Deep Fission supplying its technical information on time.",
+      "why_it_matters": "A buyer of Deep Fission's borehole reactor gets a stated NRC review clock for a future license application. The clock starts only after a complete application, and the release says the NRC has agreed to issue the letter, not that it has been issued.",
+      "binding": false,
+      "binding_note": "The settlement ends a lawsuit; the NRC review commitments are in a letter the agency has agreed to issue, and no license application has been filed.",
+      "sources": [
+        {
+          "label": "Deep Fission — Deep Fission Settles NRC Lawsuit; Agency Commits to 60-Day Docketing Decision and Use of DOE Pilot Results (2026-12-03)",
+          "url": "https://finviz.com/news/430004/deep-fission-settles-nrc-lawsuit-agency-commits-to-60-day-docketing-decision-and-use-of-doe-pilot-results",
+          "quote": "the NRC commits to a docketing determination within 60 days of receiving a complete license application",
+          "status": "fetched"
+        },
+        {
+          "label": "Deep Fission — newsroom announcements listing (2026-12-03 post)",
+          "url": "https://deepfission.com/category/announcement/",
+          "quote": "Deep Fission Settles NRC Lawsuit; Agency Commits to 60-Day Docketing Decision and Use of DOE Pilot Results",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "baaja-nrc-uncontested-hearings-law-2026-12-03",
+      "date": "2026-12-03",
+      "headline": "New permitting law lets the NRC skip uncontested licensing hearings",
+      "companies": [
+        "U.S. Nuclear Regulatory Commission",
+        "U.S. Department of Energy"
+      ],
+      "category": "policy",
+      "what_happened": "The President signed H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), on December 3, 2026. Section 1501 amends Section 189(a) of the Atomic Energy Act so the NRC can issue covered construction permits, operating licenses, combined licenses and amendments after a 30-day public notice period without a hearing, if no affected person has asked for one. The law also adds public disclosure and congressional reporting requirements for DOE's authorizations of facilities in its nuclear demonstration initiatives.",
+      "why_it_matters": "For a microreactor licensed by the NRC, an uncontested construction permit or operating license no longer waits on a mandatory hearing. Reactors that DOE authorizes, such as those in the Reactor Pilot Program, face new disclosure and reporting requirements instead.",
+      "binding": true,
+      "binding_note": "Enacted law (H.R. 2347, signed 2026-12-03). The NRC's own procedures for the change are not yet reported.",
+      "sources": [
+        {
+          "label": "The White House: Congressional Bill H.R. 2347 Signed into Law (2026-12-03)",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+          "quote": "On Thursday, December 3, 2026, the President signed into law",
+          "status": "fetched"
+        },
+        {
+          "label": "Orrick: BAAJA: Sweeping Federal Permitting Reform Includes Key Changes to Nuclear Licensing (2026-12-03)",
+          "url": "https://www.orrick.com/en/Insights/2026/12/BAAJA-Sweeping-Federal-Permitting-Reform-Includes-Key-Changes-to-Nuclear-Licensing",
+          "quote": "following a 30-day public notice period without conducting a hearing if no affected person has requested one",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
       "id": "antares-converdyn-uranium-conversion-2026-12-03",
       "date": "2026-12-03",
       "headline": "Antares signs uranium and conversion deal with ConverDyn",
@@ -139,6 +486,34 @@
           "label": "World Nuclear News — ConverDyn agreement sees Antares secure its fuel supply (2026-12-03)",
           "url": "https://www.world-nuclear-news.org/articles/converdyn-agreement-sees-antares-secure-its-fuel-supply",
           "quote": "enough natural uranium to fuel more than 20 reactors and uranium hexafluoride (UF6) conversion services",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "natura-bwxt-haleu-fuel-contract-2026-12-01",
+      "date": "2026-12-01",
+      "headline": "BWXT signs contract to make Natura's MSR-1 fuel from DOE HALEU",
+      "companies": [
+        "Natura Resources",
+        "BWXT"
+      ],
+      "category": "fuel",
+      "what_happened": "Natura Resources and BWX Technologies signed a contract under which BWXT will convert and fabricate DOE-supplied HALEU into the fuel form for Natura's MSR-1 molten salt reactor at Abilene Christian University. The contract is conditional on Natura executing a HALEU lease agreement with the Department of Energy. The release gives no contract value and no delivery schedule.",
+      "why_it_matters": "A buyer of a molten salt reactor gets a named fuel fabrication step, but the HALEU itself still depends on a DOE lease that has not been reported as executed, so the fuel date is not set.",
+      "binding": true,
+      "binding_note": "The contract is signed, but its effect depends on a DOE HALEU lease, which is not reported as executed. No fuel has been delivered or fabricated.",
+      "sources": [
+        {
+          "label": "Natura Resources and BWXT, PRNewswire release (dated Abilene, Dec. 1, 2026), carried by Yahoo Finance (2026-12-01)",
+          "url": "https://finance.yahoo.com/energy/articles/natura-resources-signs-contract-bwxt-151300097.html",
+          "quote": "BWXT will convert and fabricate DOE-supplied HALEU into the fuel form specified for Natura's MSR-1 design",
+          "status": "fetched"
+        },
+        {
+          "label": "Natura Resources and BWXT, PR Newswire release (Abilene, Dec. 1, 2026)",
+          "url": "https://www.prnewswire.com/news-releases/natura-resources-signs-contract-with-bwxt-to-process-haleu-fuel-for-msr-1-reactor-302953635.html",
+          "quote": "Subject to the successful execution of a HALEU lease agreement with the U.S. Department of Energy (DOE), the HALEU material will be obtained through DOE's HALEU Availability Program",
           "status": "fetched"
         }
       ]
@@ -1865,7 +2240,7 @@
       ],
       "category": "award",
       "what_happened": "Radiant secured the largest of the five Janus awards, up to $750 million to develop and deploy 15 Kaleidos microreactors across Army installations by 2030, starting with a three-unit deployment at Fort Benning targeted for 2028. Radiant called it one of the largest contracts ever issued through the Defense Innovation Unit. The award adds to Radiant's existing Air Force ANPI selection at Buckley Space Force Base and its commercial Equinix agreement for 20 Kaleidos units.",
-      "why_it_matters": "A single award now covers three quarters of the Janus program's disclosed dollar figure and 15 of its 20-plus planned units, meaning the program's near-term commercial track record will be dominated by one vendor and one reactor design.",
+      "why_it_matters": "A single award now covers about a third of the Janus program's $2.2 billion ceiling and 15 of its 20-plus planned units, meaning the program's near-term commercial track record will be dominated by one vendor and one reactor design.",
       "binding": true,
       "binding_note": "Radiant describes this as a binding Janus agreement and is the only one of the five to publish its award ceiling; the Army's same-day release describes all five as down-selected for negotiation.",
       "sources": [
@@ -2110,7 +2485,7 @@
         "PJM Interconnection"
       ],
       "category": "regulatory",
-      "what_happened": "PJM submitted its further compliance filing in ER26-1479-002 after FERC's June 18 order in the EL25-49 co-located-load proceeding. The filing is the tariff response; the September 8 document previously recorded here was a customer protest, not a PJM filing.",
+      "what_happened": "PJM submitted its further compliance filing in ER26-1479-002 after FERC's June 18 order in the EL25-49 co-located-load proceeding. The filing is the tariff response; the September 8 document previously recorded here was a customer protest, not a PJM filing. PJM moved on November 16, 2026 to withdraw it, and FERC's December 17 order says that motion is still pending.",
       "why_it_matters": "The proceeding will govern how co-located large loads and generation interact with PJM transmission service. It is relevant to private-wire reactor proposals, but this row does not infer queue timing, standby charges or capacity-tag terms without quoting the tariff filing.",
       "binding": true,
       "binding_note": "Formal PJM further-compliance filing in ER26-1479-002, accession 20260817-5195; filed in response to FERC's binding June 18 order in EL25-49.",
@@ -2120,6 +2495,12 @@
           "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20260817-5195",
           "status": "fetched",
           "quote": "Compliance Filing in Response to Order on Reh'g in Docket Nos. EL25-49-002 et al to be effective 10/17/2026"
+        },
+        {
+          "label": "FERC — order on rehearing, clarification and compliance, EL25-49-003 (2026-12-17)",
+          "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
+          "quote": "PJM's motion remains pending",
+          "status": "fetched"
         }
       ]
     },
@@ -2331,7 +2712,7 @@
         "Canadian Strategic Missions Corporation"
       ],
       "category": "financing",
-      "what_happened": "The Federal Economic Development Agency for Southern Ontario awarded Canadian Strategic Missions Corporation $4.5 million on July 23, 2026 to fund detailed design and a fuelled demonstration of its micro-nuclear reactor system for deployment in Canada's Arctic.",
+      "what_happened": "The Federal Economic Development Agency for Southern Ontario awarded Canadian Strategic Missions Corporation C$4.5 million on July 23, 2026 to fund detailed design and a fuelled demonstration of its micro-nuclear reactor system for deployment in Canada's Arctic.",
       "why_it_matters": "A second, separate Canadian federal funding stream — regional economic-development money, not defence procurement — now backs a microreactor developer directly, a route smaller vendors without a defence contract can pursue alongside DND's own program.",
       "binding": true,
       "sources": [

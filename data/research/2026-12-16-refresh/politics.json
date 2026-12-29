@@ -1,0 +1,81 @@
+{
+  "_meta": {
+    "captured": "2026-12-16",
+    "agent": "politics",
+    "scope": "Rules and deal design tab: policy and regulation. Type G checks on shipped licensing rows (policy file). Type F dockets not in skip/dockets.json. Type N items dated after 2026-12-10 (none found).",
+    "angles_run": [
+      "NRC Part 57 microreactor rule status (Federal Register, NRC rulemaking page, ANS)",
+      "NRC Part 57 final rule Commission affirmation / SECY",
+      "NRC Part 53 final rule status",
+      "DOE Reactor Pilot Program authorization, Dec 2026",
+      "California SB 978 backup-generator bill status",
+      "FY2027 NDAA and Army Janus microreactor provisions",
+      "State governor signings of microreactor or advanced nuclear bills, Dec 2026",
+      "NRC commission votes and advanced reactor approvals, Dec 2026",
+      "FY2027 Energy and Water appropriations, nuclear and microreactor lines",
+      "Congressional bills introduced on microreactors, Dec 2026",
+      "State PUC / IRP / SMR cost-recovery dockets filed in last 90 days",
+      "Louisiana PSC nuclear tariff (Skrmetta proposal) and Sept 16 2026 vote outcome",
+      "DOE advanced reactor policy announcements, Dec 2026",
+      "NRC news releases, Dec 2026"
+    ],
+    "absences": [
+      "Part 57 final rule: the shipped task target was a final due date of 2026-11-23. No final rule, SECY paper, or Commission affirmation was found in any source through 2026-12-16. The NRC Part 57 page (nrc.gov) returned HTTP 403 and the Federal Register search redirected to an unblock page, so the Federal Register and Regulations.gov docket NRC-2025-0379 were not read directly. The latest dated source found is ANS 2026-10-22, which says Part 57 has yet to be finalized. The 11-23 target has passed with no finalization located; the main session should check Regulations.gov NRC-2025-0379 before relying on the status.",
+      "Part 57 publication date conflicts across sources: April 24 (Orrick, Pillsbury), May 1 2026 at 91 FR 23628 (NY and California AG comments). Not resolved; the shipped row's 'May 2026' was not changed.",
+      "Part 57 comment period: NRC staff meeting summary says it closed 2026-06-15. NRC denied an extension request on 2026-05-05 per Nuclear Innovation Alliance reporting (search summary only, not fetched).",
+      "Price-Anderson and 45Y/48E credits: not checked. No shipped rows for either appear in skip/policy.json (groups are diesel, batteries, interconnection, licensing).",
+      "EO deadlines and state siting laws or moratoria: no fetched primary page written as a check in this pass.",
+      "California SB 978 (diesel backup restriction): shipped row says held in Senate Appropriations since 2026-05-14. Search summaries say the last recorded action is that 2026-05-14 hold. leginfo.legislature.ca.gov returned HTTP 403, so the current status was not confirmed from a fetched page and no check was written.",
+      "Louisiana PSC 'nuclear tariff' (20-cent monthly fee on Entergy Louisiana, Cleco and SWEPCO bills to fund SMR and microreactor feasibility work; proposed by Commissioner Eric Skrmetta). Vote postponed from Aug 2026 and set for the Sept 16 2026 meeting. Outcome, docket number and vote count not found, so no Type F record was written. Louisiana Illuminator fetch returned 403; the States Newsroom article was read. Needs LPSC September 2026 minutes or transcript.",
+      "FY2027 Energy and Water and NDAA: no microreactor-specific line item or section text verified. House Appropriations approved the FY27 Energy and Water bill on 2026-05-20 (search summary only). House NDAA print lists Sec. 311 on DoD nuclear energy policy (section heading only). Whether either bill is enacted by 2026-12-16 was not found.",
+      "Army Janus: Army says Janus microreactors will be licensed by the Army, not the NRC (Waksman, Defense Logistics and Energy Summit). The Army is working with NRC on a process to smooth additional licensing. No December 2026 Army regulation change found. Army Regulation 50-7 revision not confirmed.",
+      "Congress: H.R. 11372 (advanced nuclear workforce and investment; introduced 2026-12-10, referred to Education and Workforce and Ways and Means) falls on the 2026-12-10 cutoff, not after it, and its text was not read for microreactor coverage. S. 4284 (Lee and McCormick, introduced 2026-04-14) is older and not a new event.",
+      "Items after 2026-12-10: no policy, regulatory, NRC commission, DOE or DoD event dated after 2026-12-10 was found in any search. The index returned items through about 2026-12-10 only (NRC withdrew the AP1000 design-certification renewal final rule on 2026-12-07, large reactor, out of lane; Texas grants and Missouri S&T/NuScale were news-lane or out-of-lane).",
+      "NRC Radiant R-50 Part 70 license: target decision date 2026-12-18 per a May 2026 article. Not confirmed; belongs to the news lane watch list, not this pass.",
+      "Dockets: no state PUC, IRP or legislative filing naming microreactors or SMRs, filed or decided within the last 90 days (since 2026-09-17), that is not already in skip/dockets.json was verified from a fetched or dated primary source. Dominion Virginia October 2026 IRP and Ameren Missouri are already in skip. Duke Carolinas 2026 plan (filed before the window; status and hearing schedule per IIR, 2026-08-24) not written. Georgia PSC, Texas PUC, and Wyoming SMR filings not found in search.",
+      "Part 53 check (check-licensing-2) rests on ANS pages dated 2026-03-26 and 2026-10-22; no NRC primary page was readable (nrc.gov HTTP 403), so the Federal Register citation for the Part 53 final rule was not confirmed."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-licensing-1",
+      "target": "licensing",
+      "file": "policy",
+      "claim": "NRC's proposed microreactor framework (May 2026, for reactors of 100 MWe or less)",
+      "verdict": "confirmed",
+      "evidence": "ANS, 2026-10-22, on the NRC final rule for licensing reactors with prior DOE or DOD authorization: 'Part 57 is aimed at microreactor designs and has yet to be finalized.' Part 57 remained a proposed rule as of that date. No final Part 57 rule was found in searches through 2026-12-16; the NRC's own target of 2026-11-23 has passed without a located final rule. NRC pages returned HTTP 403, so the Federal Register and Regulations.gov docket NRC-2025-0379 were not read directly.",
+      "sources": [
+        {
+          "label": "American Nuclear Society — NRC finalizes rule on licensing reactors with prior DOE or DOD authorization (2026-10-22)",
+          "url": "https://www.ans.org/news/2026-10-22/article-8512/nrc-finalizes-rule-on-licensing-reactors-with-prior-doe-or-dod-authorization%EF%BC%9BAdvanced/",
+          "quote": "Part 57 is aimed at microreactor designs and has yet to be finalized.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "check-licensing-2",
+      "target": "licensing",
+      "file": "policy",
+      "claim": "NRC finalised its risk-informed, technology-inclusive licensing framework in March 2026",
+      "verdict": "confirmed",
+      "evidence": "ANS, 2026-03-26: the Part 53 final rule was announced in a separate NRC news release on the Wednesday before the article (most likely 2026-03-25), with the Federal Register publication set for 2026-04-03. ANS, 2026-10-22: the NRC's final rule for prior DOE or DOD authorization 'amends 10 CFR Part 50 and the new 10 CFR Part 53'. Shipped text matches: the framework was finalized in March 2026, and Part 53 is in the CFR.",
+      "sources": [
+        {
+          "label": "American Nuclear Society — NRC unveils Part 53 final rule (2026-03-26)",
+          "url": "https://www.ans.org/news/article-7881/nrc-unveils-part-53-final-rule/",
+          "quote": "the Part 53 final rule will be published on April 3",
+          "status": "fetched"
+        },
+        {
+          "label": "American Nuclear Society — NRC finalizes rule on licensing reactors with prior DOE or DOD authorization (2026-10-22)",
+          "url": "https://www.ans.org/news/2026-10-22/article-8512/nrc-finalizes-rule-on-licensing-reactors-with-prior-doe-or-dod-authorization%EF%BC%9BAdvanced/",
+          "quote": "The final rule amends 10 CFR Part 50 and the new 10 CFR Part 53 to establish the framework",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "dockets": [],
+  "items": []
+}

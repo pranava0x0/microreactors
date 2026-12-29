@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "captured": "2026-12-27",
+    "agent": "news",
+    "scope": "News tab: 1-20 MW microreactor market events dated after 2026-12-23, then any gap in the prior 60 days. Candidates from skip/candidates.json checked first; no new in-band event with a fetched primary page found.",
+    "angles_run": [
+      "skip/candidates.json triage (WNN Kairos Omterra turbine reservation; Utility Dive Amazon-Vistra-X-energy 960 MW; POWER Kairos Hermes 2)",
+      "general sweep: microreactor news late December 2026",
+      "Oklo, Aalo, Radiant, Valar, Last Energy, Deployable, Natura, Antares, Standard Nuclear, Centrus, BWXT, Holtec, Blue Energy, Terrestrial",
+      "Westinghouse eVinci status",
+      "DOE Reactor Pilot Program / criticality announcements since 2026-12-16",
+      "NRC Radiant R-50 Part 70 license (watch item, target 2026-12-18)",
+      "NANO Nuclear KRONOS and NRC audit meetings (December)",
+      "Oklo-Zeno americium-241 and Oklo-Lightbridge MOU expansion (both checked, not filed)",
+      "SPAC / IPO and key-hire sweep for December 2026",
+      "Janus program follow-ups (Radiant Fort Benning)"
+    ],
+    "absences": [
+      "No in-band (1-20 MW) event dated 2026-12-23 or later with a fetched primary page was found. Searches returned items already in skip/news.json or dated before 2026-12-23.",
+      "Kairos Hermes 2 / Omterra turbine reservation (WNN, POWER, NEI, 2026-12-23): out of band. Hermes 2 is a 35 MWt-per-unit plant with a 2030 target; not filed. Candidate from skip/candidates.json.",
+      "Amazon-Vistra-X-energy 960 MW Pennsylvania SMR project (Utility Dive, 2026-12-23): out of band (large X-energy SMR deployment). Not filed.",
+      "Oklo-Zeno americium-241 supply agreements (announced 2026-12-07): isotope offtake for lunar radioisotope heating units, not a 1-20 MW reactor buyer item. Not filed. Primary release reproduced on Finviz and Investing News; not fetched.",
+      "Oklo-Lightbridge MOU expansion (dated 2026-12-17 by most coverage, 2026-12-21 by ANS): non-binding fuel-fabrication and recycling MOU with no 1-20 MW reactor named. Per skip/web-leads.md watch rule, not filed. No Lightbridge or Oklo primary release fetched.",
+      "NRC decision on Radiant R-50 Part 70 license (docket 70-7045; NRC target date 2026-12-18): no final decision found in search results as of 2026-12-27. A target date is not an event; not filed.",
+      "NANO Nuclear NRC technical audit meetings (December 2026): covered by the shipped 2026-12-23 draft safety evaluation item (nano-kronos-draft-safety-evaluation-2026-12-23). Not filed separately. Company primary release not located.",
+      "Centrus Oak Ridge supply-chain release (2026-12-15, PR Newswire): supplier count and parts orders are a restatement of the January 2026 expansion. Not a 1-20 MW buyer event; not filed. Only a search snippet was seen.",
+      "Hadron Energy SPAC closing and Terra Innovatum listing status: dates not confirmed in search results. Not filed.",
+      "Valar Ward 250 and Deployable Energy Unity news after 2026-12-17: none found.",
+      "Antares Mark-1 and BWXT-Antares TRISO (December 2026 mention): Mark-1 status is a 2027 plan; the BWXT-Antares framework is already shipped as 2026-10-27. Not filed.",
+      "World Nuclear News, ANS Nuclear Newswire and NRC press pages: no items dated 2026-12-24 to 2026-12-27 retrieved. The skip list records ANS RSS (404) and NRC and Radiant newsroom (403) as blocked to non-browser clients.",
+      "Budget: about 27 web searches and 0 WebFetch calls. No fetched primary pages were obtained, so no record meets the fetched-source rule."
+    ]
+  },
+  "items": []
+}
