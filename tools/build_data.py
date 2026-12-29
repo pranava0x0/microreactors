@@ -275,7 +275,8 @@ def main() -> int:
     # Rules > Utility filings: the intro states how many filings there are and what
     # size they name. The file holds a template; the numbers are counted here, so a
     # new row can never leave the sentence behind.
-    filings = bundle["dockets"]["dockets"]
+    filings = sorted(bundle["dockets"]["dockets"], key=lambda d: d.get("date", ""), reverse=True)
+    bundle["dockets"]["dockets"] = filings  # newest first, whatever order the file is in
     bundle["dockets"]["_meta"]["what_this_is"] = bundle["dockets"]["_meta"]["what_this_is"].format(
         count=len(filings),
         micro=sum(1 for d in filings if d.get("size_class") == "micro"),
