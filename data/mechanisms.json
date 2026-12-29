@@ -1,7 +1,7 @@
 {
   "_meta": {
     "captured": "2026-12-28",
-    "note": "The proposal block is this site's own synthesis and is labeled as such on the page; it cites no source because it is not claiming one. Every factual claim inside it is carried by a precedent row below, each verified against a fetched or snippet-corroborated source (per-source status recorded). Research trail: data/research/orderbook-mechanisms.json. 2026-09-09: clarified the EFI Foundation FOAK-unit figure as a total capital cost per SMR unit (not per kW or per MWh). 2026-09-26: added the group 'Pooled buying and shared risk in other markets' (24 non-nuclear precedents from data/research/2026-09-26-refresh/pooling.json, integrated by that folder's integrate_pooling.py), a mechanism `type` on every precedent, and the proposal card 'What other markets add to the design'. 2026-12-28: ARC Act row rewritten from the bill text; Part 57 liability and decommissioning wording taken from the Federal Register."
+    "note": "The proposal block is this site's own synthesis and is labeled as such on the page; it cites no source because it is not claiming one. Every factual claim inside it is carried by a precedent row below, each verified against a fetched or snippet-corroborated source (per-source status recorded). Research trail: data/research/orderbook-mechanisms.json. 2026-09-09: clarified the EFI Foundation FOAK-unit figure as a total capital cost per SMR unit (not per kW or per MWh). 2026-09-26: added the group 'Pooled buying and shared risk in other markets' (24 non-nuclear precedents from data/research/2026-09-26-refresh/pooling.json, integrated by that folder's integrate_pooling.py), a mechanism `type` on every precedent, and the proposal card 'What other markets add to the design'. 2026-12-28: ARC Act row rewritten from the bill text; Part 57 liability and decommissioning wording taken from the Federal Register. NEIL row now rests on its audited accounts; Janus added to nuclear demand aggregation."
   },
   "intro": "The first microreactor orders are the expensive ones, so nobody wants to go first. DOE's liftoff analysis says a factory needs 30 to 50 committed units of a single design (about 500 MW), and no single buyer is anywhere near that on their own. A shared orderbook lets buyers pool their orders so none of them carries first-unit risk alone, and an overrun pool settles in advance who pays if a build goes over budget. The three cards below are our own proposal.",
   "proposal": {
@@ -17,7 +17,7 @@
         "title": "The overrun pool",
         "paras": [
           "A layered waterfall, never one blanket guarantee: the project sponsor pays a bounded first band (a deductible), a mutual pool funded by a premium on every order pays the middle band, and a backstop takes only the tail. Every credible design converges on this shape: NIA's deductible plus copayment, EFI's three tiers ending in an automatic federal loan, Virginia's banded overrun schedule for offshore wind, Price-Anderson's two liability layers.",
-          "The infrastructure exists. NEIL, the industry's own mutual, already runs a builders-risk program that reinsured Vogtle's construction; a commercial placement covered TerraPower's Kemmerer build in 2026; and the pending ARC Act would add a federal layer one project at a time: the borrower carries overruns up to 120% of the point estimate, and a DOE account pays down the federal loan above that, up to 30% of the estimate or $1.2 billion. The pool also needs a separately priced provision for economy-wide inflation, because macro shocks broke both UAMPS and NYSERDA's offshore-wind rounds even where real learning was happening."
+          "The infrastructure exists. NEIL, the industry's own mutual, already insures new nuclear plants under construction, up to $2.75 billion; a commercial placement covered TerraPower's Kemmerer build in 2026; and the pending ARC Act would add a federal layer one project at a time: the borrower carries overruns up to 120% of the point estimate, and a DOE account pays down the federal loan above that, up to 30% of the estimate or $1.2 billion. The pool also needs a separately priced provision for economy-wide inflation, because macro shocks broke both UAMPS and NYSERDA's offshore-wind rounds even where real learning was happening."
         ]
       },
       {
@@ -186,6 +186,35 @@
             }
           ],
           "type": "prepayment"
+        },
+        {
+          "name": "Army Janus program, five designs at five bases",
+          "category": "military first customer",
+          "mechanism": "On 2026-08-26 the Army picked five vendors for five bases, one design each, with up to $2.2 billion over fiscal years 2027 to 2031. Each vendor owns and operates its reactors. The Army pays a fixed price when a technical goal is met, a model it took from NASA's program for commercial cargo rockets. Later milestones are not obligated in advance and stopping carries no termination fee, so the $2.2 billion is a ceiling, not an order.",
+          "outcome": "The Army said it had chosen the vendors for negotiation, and expects more than 20 reactors in total, counting private money. Radiant's share is up to $750 million for up to 15 units.",
+          "early_vs_late": "All five start on the same terms. The reward for going first is winning buyers outside the military, which the Army names as its test of success.",
+          "relevance": "It spreads bets across designs, the opposite of an orderbook built on one. Radiant is the exception worth watching: up to 15 Army units plus Equinix's 20 would make 35 of one design, inside DOE's 30–50 unit range for a factory, though neither buyer's order depends on the other.",
+          "sources": [
+            {
+              "label": "U.S. Army — agreement with private industry for nuclear microreactors (2026-08-26)",
+              "url": "https://www.army.mil/article/294891/army_reaches_agreement_with_private_industry_for_nuclear_micro_reactors",
+              "quote": "down-selected potential industry awardees for negotiation of Other Transactions Authority-based agreements",
+              "status": "fetched"
+            },
+            {
+              "label": "POWER — U.S. Army mobilizes $2.2B Janus program (August 2026)",
+              "url": "https://www.powermag.com/u-s-army-mobilizes-2-2b-janus-program-to-deploy-more-than-20-commercial-microreactors/",
+              "quote": "Future milestones are not obligated in advance, there are no termination fees if work stops",
+              "status": "fetched"
+            },
+            {
+              "label": "World Nuclear News — US Army selects five microreactor vendors (August 2026)",
+              "url": "https://www.world-nuclear-news.org/articles/us-army-selects-five-microreactor-vendors-to-power-bases",
+              "quote": "complete success when, and only when",
+              "status": "fetched"
+            }
+          ],
+          "type": "advance-market-commitment"
         },
         {
           "name": "DOE Advanced Reactor Demonstration Program",
@@ -892,22 +921,22 @@
         {
           "name": "NEIL — Nuclear Electric Insurance Limited",
           "category": "mutual insurance",
-          "mechanism": "A mutual insurer founded 1980 after Three Mile Island, owned by member utilities, covering property, decontamination and extended-outage risk up to $2.75B per site, and running a Member Nuclear Builders' Risk Program for the construction phase, also up to $2.75B per occurrence, with delay-in-startup sublimits.",
-          "outcome": "Assets over $5B and an AM Best A (Excellent) rating as of 2025; its builders-risk product reinsured Vogtle 3 and 4 and is being extended to advanced-reactor builds.",
-          "early_vs_late": "Underwritten per plant, never by order position.",
-          "relevance": "The overrun pool does not need inventing. A member-owned nuclear mutual with a construction product already exists; the adaptation is to many smaller standardized units whose loss data compounds unit over unit.",
+          "mechanism": "A mutual insurer owned by its member utilities, founded in 1980 after Three Mile Island. It covers property damage, decontamination and long outages, and sells builders' risk cover for new nuclear plants up to $2.75 billion, with lower limits for delayed start-up and natural hazards. When losses exceed its funds, the board can call extra premium from every member: up to ten times a member's annual premium, and $2 billion in total.",
+          "outcome": "Total assets of $5.48 billion and policyholders' surplus of $4.08 billion at the end of 2024. AM Best affirmed its A (Excellent) rating with a positive outlook on 2026-06-18. Neither the 2024 accounts nor the 2026 rating report mentions small, advanced or micro reactors.",
+          "early_vs_late": "Priced plant by plant, never by order position. The shared part is the after-the-fact call, sized to each member's own premium.",
+          "relevance": "The overrun pool has a working model for its tail: a capped call on all members in proportion to what they pay in. NEIL covers insured damage, not cost growth, and nothing public shows it covering a unit of 1-20 MW yet.",
           "sources": [
             {
-              "label": "Insurance Journal — Marsh placement referencing the nuclear mutual pools",
-              "url": "https://www.insurancejournal.com/news/west/2026/03/26/863586.htm",
-              "quote": "backed by U.S., London, and Bermuda insurers alongside traditional nuclear insurance pools and risk-retention vehicles",
+              "label": "NEIL — consolidated financial statements for 2024 and 2023 (audited)",
+              "url": "https://www.myneil.com/getmedia/add21f3a-50f3-4299-903b-fadd004aec12/The-2024-NEIL-Annual-Financials-Report.pdf",
+              "quote": "the maximum adjustment is equal to ten times the annualized policy premiums",
               "status": "fetched"
             },
             {
-              "label": "Wikipedia — Nuclear Electric Insurance Limited",
-              "url": "https://en.wikipedia.org/wiki/Nuclear_Electric_Insurance_Limited",
-              "quote": "insures operators for any costs associated with property damage, decontamination, extended outages",
-              "status": "snippet-only"
+              "label": "AM Best — credit report on Nuclear Electric Insurance Limited (2026-07-27)",
+              "url": "https://myneil.com/getmedia/7cb05082-2d2d-466c-b3f7-168c4ea6f5cc/AM-BEST-Report-2026.pdf",
+              "quote": "The total maximum premium that could be called from the Members within 20 days is USD 2 billion",
+              "status": "fetched"
             }
           ],
           "type": "mutual-insurance-pool"

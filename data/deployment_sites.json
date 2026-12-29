@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "captured": "2026-09-28",
+    "captured": "2026-12-28",
     "purpose": "Candidate deployment SITES per Applications-tab category (US + abroad), with the regulatory/utility filing trail for each. Complements opportunities.json: that file tracks buyer instruments; this file tracks named physical sites and their filings. Rows that correspond to a tracker row carry tracker_id and add site-level facts only.",
     "method": "Depth-first: deep rows were built by reading primary documents (docket searches via tools/adams_search.py + tools/ferc_elibrary.py, pages cached via tools/fetch_source.py and indexed in data/research/source_index.json with URL + access date + SHA-256). Scan rows come from click-through on the Applications tab's citations plus web search, each with at least one source. No row is written without a source.",
     "depth_values": [
@@ -183,14 +183,21 @@
       "tracker_id": "eielson",
       "owner": "U.S. Department of the Air Force (DLA Energy contracting)",
       "vendor": "Oklo (Aurora)",
-      "power": "5 MWe (2023 selection figure); DAF describes the class as 1–50 MW",
-      "summary": "The DAF's preferred site for the first commercial microreactor on a DoD installation. NOITA to Oklo announced 2025-06-11 (re-issued after the 2023 selection was rescinded); NOITA starts negotiations; a potential 30-year power contract awaits NRC licensing; DAF and NRC are preparing the environmental analysis. Site logic: the base runs a 72-year-old coal-fired heat-and-power plant and buys electricity from Golden Valley Electric Association — the pilot is backup power and grid-independence for an Arctic F-35 base, taking electricity and heat under a long-term PPA.",
+      "power": "5 MWe and 45 MWt (Army Corps notice, October 2026)",
+      "summary": "The DAF's preferred site for the first commercial microreactor on a DoD installation. NOITA to Oklo announced 2025-06-11 (re-issued after the 2023 selection was rescinded); NOITA starts negotiations; a potential 30-year power contract awaits NRC licensing; no NRC license application had been filed as of December 2026. On 2026-12-18 the Army Corps of Engineers asked builders to compete for the hookup: power lines, a steam pipe, a battery and controls that let the reactor and the coal plant run together. Alaska News puts that job at $114.5 million, separate from the Oklo contract, with work from March 2028 to March 2030. The Air Force's June 2026 newsletter forecasts completion in 2030; Alaska News reads its schedule as an NRC decision in late 2028. Site logic: the base runs a 72-year-old coal-fired heat-and-power plant and buys electricity from Golden Valley Electric Association — the pilot is backup power and grid-independence for an Arctic F-35 base, taking electricity and heat under a long-term PPA.",
       "filings": [
         {
           "forum": "DAF / DLA Energy (procurement record)",
           "type": "Notice of Intent to Award announcement",
           "date": "2025-06-11",
           "url": "https://www.eielson.af.mil/News/Display/Article/4213214/microreactor-pilot-reaches-major-project-milestone/"
+        },
+        {
+          "forum": "U.S. Army Corps of Engineers, Alaska District (procurement record)",
+          "type": "Solicitation, EIE490 Microreactor Synchronization",
+          "id": "W911KB27RWP09",
+          "date": "2026-12-18",
+          "url": "https://govtribe.com/opportunity/federal-contract-opportunity/eie490-microreactor-synchronization-cm-r-ota-w911kb27rwp09"
         }
       ],
       "utility_context": "On-base DoD procurement; the base's commercial supplier and sole backup is Golden Valley Electric Association (GVEA). No FERC or RCA filing expected for a behind-the-fence federal plant.",
@@ -213,6 +220,30 @@
           "label": "DAF — Eielson microreactor project page and 2026 updates",
           "url": "https://www.eielson.af.mil/microreactor/",
           "quote": "If ultimately awarded the contract",
+          "status": "fetched"
+        },
+        {
+          "label": "Alaska News — Army Corps seeks builder to connect Eielson to planned nuclear reactor (2026-12-18)",
+          "url": "https://alaska.news/c/alaska-news/army-corps-seeks-builder-to-connect-eielson-to-planned-nuclear-reactor",
+          "quote": "The reactor doesn't have a federal license.",
+          "status": "fetched"
+        },
+        {
+          "label": "GovTribe — EIE490 Microreactor Synchronization, W911KB27RWP09 (posted 2026-12-18)",
+          "url": "https://govtribe.com/opportunity/federal-contract-opportunity/eie490-microreactor-synchronization-cm-r-ota-w911kb27rwp09",
+          "quote": "Construct infrastructure extensions to deliver nuclear-generated electricity and industrial steam from an SMR initiative",
+          "status": "fetched"
+        },
+        {
+          "label": "HigherGov — Army Corps special notice W911KB279A007 (2026-10-02)",
+          "url": "https://www.highergov.com/contract-opportunity/eie490-microreactor-synchronization-eielson-afb-w911kb279a007-s-11a80/",
+          "quote": "45MWth/5 Mwe nuclear microreactor initiative at Eielson AFB",
+          "status": "fetched"
+        },
+        {
+          "label": "Department of the Air Force — microreactor newsletter (2026-06-18)",
+          "url": "https://www.eielson.af.mil/Portals/40/AF_CAMP%20Newsletter_18JUN2026_1.pdf",
+          "quote": "the estimated completion date for the project is 2030",
           "status": "fetched"
         }
       ],
@@ -536,10 +567,15 @@
           "url": "https://www.world-nuclear-news.org/articles/last-energy-plans-texan-microreactor-plant",
           "status": "fetched",
           "verified": "2026-08-23 page cached (data/cache/800fe3c62494363c.html)"
+        },
+        {
+          "label": "Parcel & Grid — Haskell County, TX, ERCOT queue projects (November 2026 report)",
+          "url": "https://parcelandgrid.com/texas/haskell-county/",
+          "status": "fetched"
         }
       ],
       "gaps": [
-        "ERCOT queue number not located (the public GIS report was not searched)",
+        "ERCOT queue number not located. A county listing built from ERCOT's November 2026 queue report shows only solar, wind and storage projects in Haskell County",
         "No named data-center offtaker"
       ]
     },
