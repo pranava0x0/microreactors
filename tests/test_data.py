@@ -115,6 +115,16 @@ class SourceShape(unittest.TestCase):
                 n += 1
         self.assertGreaterEqual(n, 10, "precedent list suspiciously small")
 
+    def test_docket_intro_counts_come_from_the_rows(self):
+        """The Utility filings intro is a template the builder fills. A plain
+        sentence in its place would format without error and ship stale counts."""
+        raw = load("dockets.json")
+        for field in ("{count}", "{micro}", "{small}"):
+            self.assertIn(field, raw["_meta"]["what_this_is"])
+        built = (ROOT / "site" / "data-dockets.js").read_text()
+        self.assertIn(f"{len(raw['dockets'])} utility plans, dockets", built)
+        self.assertNotIn("{count}", built)
+
     def test_policy_kinds_and_sources(self):
         groups = load("policy.json")["groups"]
         for g in groups:
