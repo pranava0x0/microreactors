@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "captured": "2026-08-29",
+    "captured": "2026-12-28",
     "warning": "No microreactor has sold power commercially, so no figure in this table is a price anyone has paid. The ranges are wide because sources disagree about what the first units cost to build. The displaced-alternative bands were re-sourced to primary documents on 2026-08-25.",
     "review": "Reviewed 2026-08-21 against an energy/project-finance reading (three corrections: overstated diesel comparison, false capex sensitivity, missing PTC scope). Citation audit, same day: two capex-scenario rows were removed entirely — their $5,000/kW and $2,500/kW inputs and $80–90 / $35 per MWh outputs appear nowhere in the paper they cited (its capital-cost distribution is $2,500–4,000/kW, treated as nth-of-a-kind). They are replaced by the NEI 2019 FOAK/NOAK bands, which are real published figures. The Alaska row was re-sourced for the same reason: the cited paper never mentions Alaska; the band now comes from sources that do.",
     "captured_note": "Two displaced-alternative bands were corrected on 2026-08-25 against primary documents found in the deep research pass (data/research/deep-2026-08-24): remote industrial self-generation and rural Alaska. Both previously rested on secondary or vendor sources and both had ceilings that were too low. 2026-09-02: the staffing sentence under the learning curve attributed a '6 to 10 staff at $162,000-$188,000' figure to INL; neither INL report carries it. INL's own rate is $178,500 per FTE; the 3-10 staff and $120,000-225,000 ranges are the Michigan optimization's input distributions, and its solution is ten at $162,424. Re-attributed and quote-locked.",
@@ -102,13 +102,15 @@
   ],
   "incentives": {
     "question": "Is the PTC still relevant in 2026, after the One Big Beautiful Bill Act?",
-    "answer": "Yes, for nuclear specifically. The OBBBA (signed July 2025) terminated the tech-neutral §45Y/§48E credits early for wind and solar but kept them for nuclear: a nuclear plant qualifies if construction begins before 2034, with a three-year phase-out after that. The deployments this site tracks target operation between 2028 and 2030, comfortably inside that window; most rows publish no construction date, so start-of-construction timing is an open item per project.",
+    "answer": "Yes, for nuclear specifically. The OBBBA (signed July 2025) ended the tech-neutral §45Y/§48E credits early for wind and solar but kept them for nuclear. A plant that begins construction by the end of 2033 gets the full credit, 2034 gets 75%, 2035 gets 50%, and 2036 or later gets nothing. The deployments this site tracks target operation between 2028 and 2030, inside that window; most rows publish no construction date, so start-of-construction timing is an open item per project. The harder test is the supply chain: from 2026 a project also has to keep suppliers tied to China, Russia, Iran and North Korea below a set share of cost.",
     "points": [
       {
-        "fact": "§45Y/§48E survive for new nuclear that begins construction before 2034, then phase out over three years; the emissions-based sunset trigger was replaced by these fixed dates.",
+        "fact": "The phase-out runs on the year construction begins, not the year a plant enters service: 100% through 2033, 75% in 2034, 50% in 2035, zero after. Wind and solar lose the credit if construction began after July 4, 2026 and they enter service after 2027.",
         "source": {
-          "label": "Morgan Lewis — OBBBA impact on nuclear tax incentives (July 2025)",
-          "url": "https://www.morganlewis.com/pubs/2025/07/the-impact-of-the-one-big-beautiful-bill-act-on-nuclear-tax-incentives"
+          "label": "26 U.S.C. 45Y(d), clean electricity production credit (Cornell LII)",
+          "url": "https://www.law.cornell.edu/uscode/text/26/45Y",
+          "quote": "the construction of which begins during the second calendar year following the applicable year, 75 percent,",
+          "status": "fetched"
         }
       },
       {
@@ -119,10 +121,38 @@
         }
       },
       {
-        "fact": "New risk: foreign-entity-of-concern (FEOC) restrictions apply from 2026: material-assistance thresholds on the supply chain that a HALEU/TRISO vendor has to clear to keep the credit.",
+        "fact": "Foreign-supplier test for construction that begins after 2025: the share of counted costs that does not come from a “prohibited foreign entity” must reach 40% for a 2026 start, 45% for 2027, 50% for 2028, 55% for 2029 and 60% from 2030. Below that share the plant gets no credit. These percentages are in the statute; the 55% often quoted for 2026 is the separate battery-storage figure.",
         "source": {
-          "label": "Morgan Lewis — OBBBA impact on nuclear tax incentives",
-          "url": "https://www.morganlewis.com/pubs/2025/07/the-impact-of-the-one-big-beautiful-bill-act-on-nuclear-tax-incentives"
+          "label": "26 U.S.C. 7701(a)(52), material assistance from a prohibited foreign entity (Cornell LII)",
+          "url": "https://www.law.cornell.edu/uscode/text/26/7701",
+          "quote": "during calendar year 2026, 40 percent,",
+          "status": "fetched"
+        }
+      },
+      {
+        "fact": "The test counts manufactured products that are incorporated into the plant when construction is complete, and compares what comes from prohibited suppliers with the total. The statute's definition does not name nuclear fuel, so whether a TRISO core or Russian-enriched uranium counts is a question for tax counsel. IRS Notice 2026-15 gives interim rules for the arithmetic, and the law tells Treasury to publish supplier tables by December 31, 2026.",
+        "sources": [
+          {
+            "label": "26 U.S.C. 7701(a)(52)(D), material assistance cost ratio (Cornell LII)",
+            "url": "https://www.law.cornell.edu/uscode/text/26/7701",
+            "quote": "incorporated into the qualified facility or energy storage technology upon completion of construction",
+            "status": "fetched"
+          },
+          {
+            "label": "IRS — Notice 2026-15, interim guidance on material assistance (2026-02-12)",
+            "url": "https://www.irs.gov/pub/irs-drop/n-26-15.pdf",
+            "quote": "a MACR which is less than the threshold percentage applicable under § 7701(a)(52)(B)",
+            "status": "fetched"
+          }
+        ]
+      },
+      {
+        "fact": "The 2026 credit is 3.1 cents per kWh ($31 per MWh) for a plant that meets the wage and apprenticeship rules, and 0.6 cents for one that does not.",
+        "source": {
+          "label": "Federal Register — 2026 inflation adjustment for the §45Y credit (91 FR 56942, 2026-09-04)",
+          "url": "https://www.federalregister.gov/documents/2026/09/04/2026-18105/publication-of-inflation-adjustment-factor-and-applicable-amounts-for-clean-electricity-production",
+          "quote": "the applicable amount provided in section 45Y(a)(2)(B) is 3.1 cents (or $0.031).",
+          "status": "fetched"
         }
       },
       {

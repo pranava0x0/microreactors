@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "captured": "2026-09-28",
-  "what_this_is": "23 utility plans, dockets and state laws that name advanced reactors. 4 of them name a reactor of 1-20 MW; 13 model small modular reactors, and the rest name nuclear without a size. None of the nine Janus or ANPI host bases has a utility commission filing yet.",
+  "captured": "2026-12-28",
+  "what_this_is": "{count} utility plans, dockets and state laws that name advanced reactors. {micro} of them name a reactor of 1-20 MW; {small} name small modular reactors, and the rest name nuclear without a size. No utility commission filing was found for any of the nine Janus candidate bases or the three ANPI bases.",
   "method": "The 2026-09-26 filings pass plus the 2026-09-28 contract-approval follow-up, searched against commissions' own dockets, minutes and testimony; integrated by data/research/2026-09-26-refresh/integrate_dockets.py."
  },
  "dockets": [
@@ -567,6 +567,62 @@
     }
    ],
    "review": "Main session 2026-12-18: deadline confirmed as January 1, 2028 on the ANS page (curl); the governor's page (headless Playwright) carries the comprehensive-assessment line. The agent's 'sources disagree on the deadline' sentence was dropped, and the moratorium sentence now says what the ANS page says (the introduced version's moratorium clarification), not that the law leaves it untouched."
+  },
+  {
+   "id": "dominion-rider-smr-north-anna",
+   "forum": "Virginia State Corporation Commission",
+   "docket": "PUR-2025-00196 (first case PUR-2024-00205)",
+   "url": "https://rga.lis.virginia.gov/Published/2026/RD731/PDF",
+   "utility": "Dominion Energy Virginia",
+   "state": "VA",
+   "type": "rider",
+   "date": "2026-07-10",
+   "size_class": "small",
+   "status": "approved",
+   "what_it_says": "Dominion filed for Rider SMR on 2024-11-01 to recover development costs for one or more small modular reactors at North Anna; the Commission approved it on 2025-07-29, finding the costs reasonable and prudent. A second order on 2026-07-10 approved updated costs. The charge on a typical residential bill was $0.29 a month; Dominion's updated filing asked for $0.15 from 2026-09-01. By 2027-12-31 Dominion must file for a construction certificate, a rider update or a project report.",
+   "microreactor_read": "Customers are paying for study and site work with no reactor approved. A 1-20 MW developer has no equivalent: the charge belongs to a regulated utility, set in a separate rider case.",
+   "sources": [
+    {
+     "label": "Virginia SCC — 2026 status report on Virginia Electric Utility Regulation Act matters (RD731, 2026-10-30)",
+     "url": "https://rga.lis.virginia.gov/Published/2026/RD731/PDF",
+     "quote": "finding that the costs to be incurred were reasonable and prudent",
+     "status": "fetched"
+    },
+    {
+     "label": "Virginia SCC — 2026 status report (RD731, 2026-10-30), Case PUR-2025-00196",
+     "url": "https://rga.lis.virginia.gov/Published/2026/RD731/PDF",
+     "quote": "the Commission approved the Company's submission of updated SMR costs",
+     "status": "fetched"
+    }
+   ]
+  },
+  {
+   "id": "appalachian-power-smr-development-2025",
+   "forum": "Virginia State Corporation Commission",
+   "docket": "PUR-2025-00085",
+   "url": "https://rga.lis.virginia.gov/Published/2026/RD731/PDF",
+   "utility": "Appalachian Power Company",
+   "state": "VA",
+   "type": "other",
+   "date": "2025-11-12",
+   "size_class": "small",
+   "status": "approved",
+   "what_it_says": "The step before the 2026 cost-recovery request. Appalachian Power asked on 2025-05-16 for approval of its decision to spend on early development of an SMR in Virginia, under Va. Code § 56-585.1:15. The Commission approved it on 2025-11-12. The company sought no recovery in that case and said it would ask later, which it did in November 2026.",
+   "microreactor_read": "Virginia splits the question in two: first whether to spend, then who pays. The approval came with no money attached.",
+   "sources": [
+    {
+     "label": "Virginia SCC — 2026 status report (RD731, 2026-10-30), Case PUR-2025-00085",
+     "url": "https://rga.lis.virginia.gov/Published/2026/RD731/PDF",
+     "quote": "APCo stated it did not seek cost recovery and would do so as part of a future proceeding",
+     "status": "fetched"
+    },
+    {
+     "label": "Cardinal News — Appalachian Power SMR site cost recovery request (2026-11-05)",
+     "url": "https://cardinalnews.org/2026/11/05/appalachian-power-asks-to-charge-customers-for-nuclear-reactor-site-development/",
+     "quote": "caps the amount that the utility could recover from customers at $125 million total",
+     "status": "fetched"
+    }
+   ]
   }
  ]
 }
