@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "captured": "2026-09-26",
-    "note": "The proposal block is this site's own synthesis and is labeled as such on the page; it cites no source because it is not claiming one. Every factual claim inside it is carried by a precedent row below, each verified against a fetched or snippet-corroborated source (per-source status recorded). Research trail: data/research/orderbook-mechanisms.json. 2026-09-09: clarified the EFI Foundation FOAK-unit figure as a total capital cost per SMR unit (not per kW or per MWh). 2026-09-26: added the group 'Pooled buying and shared risk in other markets' (24 non-nuclear precedents from data/research/2026-09-26-refresh/pooling.json, integrated by that folder's integrate_pooling.py), a mechanism `type` on every precedent, and the proposal card 'What other markets add to the design'."
+    "captured": "2026-12-28",
+    "note": "The proposal block is this site's own synthesis and is labeled as such on the page; it cites no source because it is not claiming one. Every factual claim inside it is carried by a precedent row below, each verified against a fetched or snippet-corroborated source (per-source status recorded). Research trail: data/research/orderbook-mechanisms.json. 2026-09-09: clarified the EFI Foundation FOAK-unit figure as a total capital cost per SMR unit (not per kW or per MWh). 2026-09-26: added the group 'Pooled buying and shared risk in other markets' (24 non-nuclear precedents from data/research/2026-09-26-refresh/pooling.json, integrated by that folder's integrate_pooling.py), a mechanism `type` on every precedent, and the proposal card 'What other markets add to the design'. 2026-12-28: ARC Act row rewritten from the bill text; Part 57 liability and decommissioning wording taken from the Federal Register."
   },
   "intro": "The first microreactor orders are the expensive ones, so nobody wants to go first. DOE's liftoff analysis says a factory needs 30 to 50 committed units of a single design (about 500 MW), and no single buyer is anywhere near that on their own. A shared orderbook lets buyers pool their orders so none of them carries first-unit risk alone, and an overrun pool settles in advance who pays if a build goes over budget. The three cards below are our own proposal.",
   "proposal": {
@@ -17,7 +17,7 @@
         "title": "The overrun pool",
         "paras": [
           "A layered waterfall, never one blanket guarantee: the project sponsor pays a bounded first band (a deductible), a mutual pool funded by a premium on every order pays the middle band, and a backstop takes only the tail. Every credible design converges on this shape: NIA's deductible plus copayment, EFI's three tiers ending in an automatic federal loan, Virginia's banded overrun schedule for offshore wind, Price-Anderson's two liability layers.",
-          "The infrastructure exists. NEIL, the industry's own mutual, already runs a builders-risk program that reinsured Vogtle's construction; a commercial placement covered TerraPower's Kemmerer build in 2026; and the pending ARC Act would add a federal overrun backstop gated on three or more qualifying projects existing. The pool also needs a separately priced provision for economy-wide inflation, because macro shocks broke both UAMPS and NYSERDA's offshore-wind rounds even where real learning was happening."
+          "The infrastructure exists. NEIL, the industry's own mutual, already runs a builders-risk program that reinsured Vogtle's construction; a commercial placement covered TerraPower's Kemmerer build in 2026; and the pending ARC Act would add a federal layer one project at a time: the borrower carries overruns up to 120% of the point estimate, and a DOE account pays down the federal loan above that, up to 30% of the estimate or $1.2 billion. The pool also needs a separately priced provision for economy-wide inflation, because macro shocks broke both UAMPS and NYSERDA's offshore-wind rounds even where real learning was happening."
         ]
       },
       {
@@ -1000,24 +1000,24 @@
           "type": "overrun-or-performance-cover"
         },
         {
-          "name": "ARC Act (introduced 2026)",
+          "name": "ARC Act of 2026 (S. 3814)",
           "category": "pending legislation",
-          "mechanism": "The bipartisan Accelerating Reliable Capacity Act (Sens. Risch and Gallego, reintroduced Feb 2026) would authorize up to $3.6B to offset cost overruns across three or more next-generation reactor projects, up to $1.2B per qualifying project, repurposing existing appropriations.",
-          "outcome": "Introduced; no floor vote as of this capture.",
-          "early_vs_late": "The backstop engages only once three or more projects exist, so federal capital is gated on a real orderbook forming, though the bill does not split funds by order position.",
-          "relevance": "Live legislative traction for the exact backstop layer the proposal cards describe, with shared overrun capital conditional on aggregation.",
+          "mechanism": "The Accelerating Reliable Capacity Act (Sens. Risch and Gallego) would authorize $3.6 billion for a DOE account that covers part of a reactor's cost overrun, project by project. The borrower pays every overrun until spending passes 120% of the point estimate. Above that, DOE pays down the project's federal loan, up to 30% of the estimate or $1.2 billion, whichever is less. A project must connect to the grid, be capital-intensive in the Energy Secretary's judgment, and hold a DOE loan guarantee worth at least twice the overrun money set aside for it.",
+          "outcome": "Introduced 2026-02-10 and sent to the Senate Energy and Natural Resources Committee. Congress.gov listed no later action, one cosponsor and no House companion when checked on 2026-12-28. Bills that have not passed lapse when the 119th Congress ends on 2027-01-03.",
+          "early_vs_late": "No order-position rule and no minimum number of projects. Press coverage says the $3.6 billion could cover three or more projects; the bill text sets no such threshold.",
+          "relevance": "It is a template for the pool's top layer, with a published deductible (20%) and cap (30%). It would not pool orders. A microreactor would also need to be grid-connected, which on a plain reading leaves out islanded mines and villages.",
           "sources": [
             {
-              "label": "ANS — Gallego and Risch submit ARC Act 2.0",
-              "url": "https://www.ans.org/news/2026-02-11/article-7750/gallego-and-risch-submit-arc-act-20-in-the-senate/",
-              "quote": "authorize up to $3.6 billion to help offset cost overruns at three or more next-generation nuclear reactor projects",
-              "status": "snippet-only"
+              "label": "GovInfo — S. 3814, Accelerating Reliable Capacity Act of 2026, bill text as introduced (2026-02-10)",
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3814is/pdf/BILLS-119s3814is.pdf",
+              "quote": "shall be responsible for all overruns until the cumulative",
+              "status": "fetched"
             },
             {
-              "label": "Sen. Risch — ARC Act press release",
-              "url": "https://www.risch.senate.gov/news/press-releases/what-are-they-saying-risch-gallego-nuclear-bill-is-critical-to-meet-growing-energy-demands/",
-              "quote": "minimizing the risk of project cost overruns",
-              "status": "snippet-only"
+              "label": "Congress.gov — S. 3814 actions (checked 2026-12-28)",
+              "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3814/all-actions",
+              "quote": "Read twice and referred to the Committee on Energy and Natural Resources.",
+              "status": "fetched"
             }
           ],
           "type": "government-backstop"
@@ -1043,7 +1043,7 @@
           "name": "Price-Anderson sub-100 MWe tier structure and retrospective pool exemption",
           "category": "statutory liability tiering",
           "mechanism": "10 CFR 140.12 sets required public liability financial protection for reactors above 10 MWt but below 100 MWe at $185 per thermal kilowatt times a population factor of 1.0 to 2.0, bounded by a $4.5M floor and a $74M ceiling. Specifically, the $158M per-reactor retrospective deferred premium pool under 10 CFR 140.11(a)(4) attaches only to reactors rated 100,000 electrical kilowatts or more.",
-          "outcome": "A 20 MWt NRC-licensed reactor at population factor 1.0 binds at the $4.5M floor (or $7.4M at 2.0). For two or more reactors at one location, 10 CFR 140.12(c) sets the site total at the highest single-unit amount. The $158.026M retrospective assessment applies only to reactors rated 100 MWe or more; the Part 57 proposal says NRC could set a lower financial-protection amount on a technical finding.",
+          "outcome": "A 20 MWt NRC-licensed reactor at population factor 1.0 binds at the $4.5M floor (or $7.4M at 2.0). For two or more reactors at one location, 10 CFR 140.12(c) sets the site total at the highest single-unit amount. The $158.026M retrospective assessment applies only to reactors rated 100 MWe or more; the Part 57 proposal sets no lower number. NRC considered a reduction and says it would decide on review of each joint application, weighing the cost of private insurance, the reactor's type, size and location, and its purpose. It could cut indemnity fees the same way.",
           "early_vs_late": "Set by regulatory formula based on thermal size and local population density; independent of order vintage.",
           "relevance": "For NRC licensees, the sub-100 MWe tier avoids each licensee's separate contingent assessment for accidents at other covered reactors. Army-regulated Janus prototypes and DOE-authorized pilot reactors sit outside this NRC tier and instead use their federal authorization and indemnification routes.",
           "sources": [
@@ -1057,6 +1057,12 @@
               "label": "10 CFR 140.11(a)(4), deferred premium cap (CFR 2024 edition, govinfo)",
               "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title10-vol2/pdf/CFR-2024-title10-vol2-sec140-11.pdf",
               "quote": "no more than $158,026,000 with respect to any nuclear incident",
+              "status": "fetched"
+            },
+            {
+              "label": "Federal Register — NRC proposed rule, Part 57, section VI.D on Part 140 (91 FR 23679, 2026-05-01)",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-01/html/2026-08550.htm",
+              "quote": "the NRC would exercise its regulatory discretion to establish a reduced amount of financial protection",
               "status": "fetched"
             }
           ],
@@ -1089,7 +1095,7 @@
           "name": "Fleet decommissioning surety trust pool",
           "category": "regulatory assurance pool",
           "mechanism": "Under 10 CFR 50.75(c)(1), a small PWR is penalized by the instruction to substitute P = 1200 MWt, forcing a 20 MWt unit to certify the same $85.56M (1986 dollars, ~$200M+ today) as a 1200 MWt plant. A fleet captive or mutual surety trust pooling decommissioning liability across multiple modular units, replacing cash escrows with pooled surety bonds or letters of credit, is this site's own proposed extension of that idea — not something a regulator has put forward.",
-          "outcome": "Not proposed by NRC: Part 57 (Docket NRC-2025-0379) tailors financial-protection/indemnification coverage (the Price-Anderson mechanism) to a facility's risk profile, per two law-firm summaries of the rule that this site's own research could not verify word-for-word against the primary Federal Register text. Decommissioning-fund reform specifically is not part of the Part 57 proposal as found. No NRC proposal to pool decommissioning funds across a fleet was located.",
+          "outcome": "Not proposed by NRC. The Part 57 proposal lets applicants write decommissioning plans at the initial licensing stage, and its Part 140 section deals only with liability cover. No NRC proposal to pool decommissioning funds across a fleet was located.",
           "early_vs_late": "As proposed here: pooled across operating units, with contributions scaling with operating life and unit count.",
           "relevance": "The 1200 MWt floor is a real, cited capital roadblock; pooling to work around it is this site's own idea for how Price-Anderson's mutual-pool logic could extend to decommissioning, not a live regulatory track.",
           "sources": [
@@ -1100,9 +1106,9 @@
               "status": "fetched"
             },
             {
-              "label": "Orrick — 'NRC Proposes New Framework to Enable High-Volume Microreactor Deployment' (2026-05)",
-              "url": "https://www.orrick.com/en/Insights/2026/05/NRC-Proposes-New-Framework-to-Enable-High-Volume-Microreactor-Deployment",
-              "quote": "Adjusted financial protection. While microreactors remain subject to the NRC's financial protection requirements, the Commission may tailor the level of required coverage based on the facility's risk profile.",
+              "label": "Federal Register — NRC proposed rule, Part 57 (91 FR 23628, 2026-05-01)",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-01/html/2026-08550.htm",
+              "quote": "flexibility for applicants to develop decommissioning plans as part of the initial licensing process",
               "status": "fetched"
             }
           ],

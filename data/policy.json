@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "captured": "2026-08-25",
+    "captured": "2026-12-28",
     "note": "Regulatory and policy pathways that would widen the microreactor market. kind: 'enacted' = law/rule in force, 'program' = live funded program, 'proposed' = pending rule or bill, 'finding' = published research result, 'idea' = this site's own proposal, carried without a citation because none exists. Research trail: data/research/policy-pathways.json. Two citation corrections from that pass are baked in here: the DoD 99.9% availability mandate is 10 U.S.C. 2920 (not 2911(b)), and Alaska's SB 177 was signed in 2022 with implementing regulations in August 2025.",
-    "captured_note": "Statuses are as of 2026-08-21; EL25-49 tariff language and NRC Part 57 were still pending."
+    "captured_note": "Statuses were set on 2026-08-21. Part 57, the NRC rule on DOE and military approvals, and FERC EL25-49 were rechecked on 2026-12-28."
   },
   "groups": [
     {
@@ -361,9 +361,9 @@
         },
         {
           "name": "FERC EL25-49 on co-located load",
-          "status": "proposed",
-          "kind": "proposed",
-          "mechanism": "FERC's show-cause proceeding found PJM's tariff unjust for lacking co-location rules and, in December 2025, ordered new transmission services and behind-the-meter generation rules for co-located large loads; on June 18, 2026 (EL25-49-002) it ruled on rehearing, set aside parts of that order, and directed further PJM compliance on the behind-the-meter rules. This docket will define whether a microreactor can serve an adjacent data center behind the meter in PJM without full wholesale interconnection.",
+          "status": "enacted",
+          "kind": "enacted",
+          "mechanism": "FERC's show-cause proceeding found PJM's tariff unjust for lacking co-location rules and, in December 2025, ordered new transmission services and behind-the-meter generation rules for co-located large loads; on June 18, 2026 (EL25-49-002) it ruled on rehearing, set aside parts of that order, and directed further PJM compliance on the behind-the-meter rules. On December 17, 2026 (EL25-49-003, 197 FERC ¶ 61,193) it accepted PJM's third compliance filing, effective April 16, 2026, and granted some of the clarifications sought. The new services are an interim non-firm service until upgrades are built, firm contract demand, and non-firm contract demand. Rates for these services and later compliance filings were still pending. For a microreactor beside a data center in PJM, this is the tariff that sets what grid service the pair must buy.",
           "sources": [
             {
               "label": "Concentric — FERC EL25-49 co-location proceeding summary",
@@ -372,15 +372,15 @@
               "status": "fetched"
             },
             {
-              "label": "FERC — December 2025 co-location order fact sheet (fetch blocked; snippet only)",
-              "url": "https://www.ferc.gov/news-events/news/fact-sheet-ferc-directs-nations-largest-grid-operator-create-new-rules-embrace",
-              "quote": "establish three new transmission services, and to create new behind-the-meter generation rules",
-              "status": "snippet-only"
-            },
-            {
               "label": "Troutman Energy Report — FERC addresses arguments on rehearing and requires additional PJM tariff revisions to accommodate co-located load (June 2026)",
               "url": "https://www.troutmanenergyreport.com/2026/06/ferc-addresses-arguments-on-rehearing-and-requires-additional-pjm-tariff-revisions-to-accommodate-co-located-load/",
               "quote": "directing further compliance related to BTMG rules",
+              "status": "fetched"
+            },
+            {
+              "label": "FERC — order on rehearing, clarification and compliance, EL25-49-003 (2026-12-17)",
+              "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
+              "quote": "accept the proposed Tariff revisions, effective April 16, 2026, as requested.",
               "status": "fetched"
             }
           ]
@@ -467,21 +467,35 @@
           ]
         },
         {
+          "name": "NRC can now reuse DOE and military reactor approvals",
+          "status": "enacted",
+          "kind": "enacted",
+          "mechanism": "A final rule in force since November 25, 2026 (91 FR 67195; new 10 CFR 50.43(f) and a revised 53.440(a)(1)) lets a commercial applicant rely on a reactor that the Department of Energy or Department of Defense has already authorized and that has been tested safely. NRC expects not to repeat reviews that cover the same scope. It still makes its own safety finding, and the applicant has to show how the earlier approval meets NRC rules and explain any change in design, site or use. This is the bridge from the DOE pilot reactors to a commercial license. The text does not name the Army or its Janus program, though it covers military authorizations in general.",
+          "sources": [
+            {
+              "label": "Federal Register — NRC final rule, reviews of designs previously authorized by DOE or DoW (91 FR 67195, 2026-10-26)",
+              "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21801/nrc-reviews-of-reactor-designs-previously-authorized-by-us-department-of-energy-or-department-of-war",
+              "quote": "the NRC will not need to repeat technical reviews previously performed by DOE or DOW, to the extent that those reviews cover the same scope",
+              "status": "fetched"
+            }
+          ]
+        },
+        {
           "name": "Part 57, the proposed microreactor rule",
           "status": "proposed",
           "kind": "proposed",
-          "mechanism": "NRC's proposed microreactor framework (May 2026; eligibility set by a dose limit and a fuel cap, not a power rating) would approve fleets of identical units, allow limited construction ahead of full permitting, and streamline environmental review; NRC's own estimate is $3.76–11.84B in combined savings and licensing-to-deployment in 6–12 months for qualifying designs. It is a proposed rule, and every use of that 6–12 month number should say so.",
+          "mechanism": "NRC's proposed microreactor framework (May 2026; eligibility set by a dose limit and a fuel cap, not a power rating) would approve fleets of identical units, allow limited construction ahead of full permitting, and streamline environmental review. It also lets applicants propose remote and autonomous operation, and NRC does not expect to station a full-time resident inspector. NRC's draft analysis puts net savings at $3.76 billion to $11.84 billion, and says an operating license could follow 6–12 months after an application is accepted, if the application is complete and hearings move quickly. Executive Order 14300 set November 23, 2026 as the deadline for the final rule. No final rule was found in the Federal Register as of December 28, so nothing in it is in force.",
           "sources": [
-            {
-              "label": "ANS — NRC introduces microreactor regulatory framework",
-              "url": "https://www.ans.org/news/2026-04-27/article-7981/nrc-introduces-microreactor-regulatory-framework/",
-              "status": "snippet-only",
-              "unverifiable": "only 4 of 8 words are contiguous in the page"
-            },
             {
               "label": "Federal Register: NRC proposed rule, Part 57 licensing requirements for microreactors (2026-05-01)",
               "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-01/html/2026-08550.htm",
               "quote": "Rather than defining these reactors in terms of thermal power level,",
+              "status": "fetched"
+            },
+            {
+              "label": "Federal Register — NRC proposed rule, Part 57, executive summary (91 FR 23628, 2026-05-01)",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-01/html/2026-08550.htm",
+              "quote": "the final rule must be issued by November 23, 2026",
               "status": "fetched"
             }
           ]
