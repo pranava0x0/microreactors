@@ -1,0 +1,56 @@
+{
+  "_meta": {
+    "captured": "2026-12-29",
+    "agent": "deals",
+    "scope": "Type G checks on shipped opportunities (Janus and anpi-jbsa excluded: checked 2026-12-25 per recently-checked.md) and Type N buyer-deal items dated after 2026-12-23 not in skip/news.json. Stays out of news, politics, vendors, applications, costs and ideas lanes.",
+    "angles_run": [
+      "anpi-buckley status and terms",
+      "anpi-malmstrom status and terms",
+      "oklo-switch binding status",
+      "uk-lastenergy London Gateway status and PPA claims",
+      "canada-src eVinci status",
+      "eielson Army Corps bidding and revocation history",
+      "texas-backup application status and nuclear eligibility",
+      "buyer-deal sweep after 2026-12-23: microreactor PPA, MOU, LOI, contract (general)",
+      "Radiant Kaleidos customer orders (Dec 2026)",
+      "Deployable Energy Unity agreements (Dec 2026)",
+      "Aalo, Valar, Antares customer agreements (Dec 2026)",
+      "Oklo customer agreements (Dec 2026)",
+      "NANO Nuclear and Digihost MOU date",
+      "Westinghouse eVinci customer agreements (Dec 2026)",
+      "Crusoe-Aalo INL deal date (out of band: 2026-07-30)"
+    ],
+    "absences": [
+      "Oklo-Switch: no 2026 update found on whether any binding Master Power Agreement PPA was signed. The Oklo release fetch returned HTTP 403, so the shipped non-binding reading was neither confirmed nor corrected. No check written.",
+      "Eielson row claim 'Army Corps opened bidding for the grid and steam hookup 2026-12-18': no source found in any search (Eielson AFB newsletters, WNN, Aviation Week). Unresolved; the main session should verify against the Eielson AFB or Army Corps release before the row is treated as current.",
+      "Eielson: a Yahoo article about the military revoking the Oklo preliminary award is dated 2023-11-20 and describes the September 2023 revocation. The June 2025 NOITA supersedes it, so the shipped row is not contradicted.",
+      "anpi-buckley and anpi-malmstrom: searches confirmed the April 2026 selections. No contract value, signing date or construction start was found. No verdict needed.",
+      "uk-lastenergy: the PowerMag article claiming PPAs for 34 PWR-20 units is dated 2023-03-23 and names no UK site, does not mention DP World or London Gateway, and says nothing about binding status. The 2026 status of the London Gateway MoU was not found. No check written.",
+      "texas-backup: the most recent source found (April 2026) says the TBPP application process was not yet open. No source found that makes nuclear eligible or confirms a later opening. No check written.",
+      "Deals sweep after 2026-12-23: nothing found that is a new signed or announced buyer deal in the 1-20 MW class. Oklo-Zeno isotope supply is dated December 2025 or January 2026 and is not a reactor buyer. Oklo-Lightbridge expanded MOU (2026-12-17) is before the window and was already a web-lead. The Amazon-Vistra Beaver Valley item is out of band.",
+      "Crusoe-Aalo INL partnership is dated 2026-07-30 and is already in segments.json (crusoe-inl-data-center). Not an item.",
+      "Antares-Dow INL test facility (2028) appeared in a search summary with no date. Not filed.",
+      "Radiant-Equinix 20-unit deal: no date found. The deposits reading is settled in recently-checked.md, so no check.",
+      "Not searched because of budget or settled readings: dome, doe-pilot, equinix-radiant, romania-nuscale, jp-kr-moc, ianc."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-canada-src-1",
+      "target": "canada-src",
+      "file": "opportunities",
+      "claim": "Cancelled fall 2025, when Westinghouse shifted eVinci to space, defense and government applications and away from commercial markets",
+      "verdict": "confirmed",
+      "evidence": "Saskatchewan Research Council project FAQ, fetched 2026-12-29 (page undated): Westinghouse canceled the project contract with SRC in fall 2025, and the page gives the reason as Westinghouse's shift of its eVinci program toward non-commercial sectors. No later reinstatement found in searches.",
+      "sources": [
+        {
+          "label": "Saskatchewan Research Council — FAQs About Nuclear (project status)",
+          "url": "https://www.src.sk.ca/src-nuclear/additional-information",
+          "quote": "In fall 2025, Westinghouse canceled the project contract with SRC",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "items": []
+}

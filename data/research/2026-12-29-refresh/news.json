@@ -1,0 +1,48 @@
+{
+  "_meta": {
+    "captured": "2026-12-29",
+    "agent": "news",
+    "scope": "News tab, 1-20 MW microreactor market. Event dates after 2026-12-23, then a gap check over 2026-10-24 to 2026-12-23. Candidates from skip/candidates.json (2 RSS hits, both out of band), then searches.",
+    "angles_run": [
+      "candidates.json: WNN Kairos Omterra turbine reservation (out of band, Hermes 2 is 50 MW)",
+      "candidates.json: Utility Dive Vistra/Amazon/X-energy 960 MW Pennsylvania (out of band)",
+      "Radiant Kaleidos / DOME post-criticality",
+      "Westinghouse eVinci",
+      "Oklo / Aurora / Groves",
+      "WNN and ANS sweep for late-December microreactor news",
+      "Aalo Atomics",
+      "Valar Atomics Ward 250 (fetched Valar 2026-12-17 release)",
+      "Last Energy PWR-5",
+      "NANO Nuclear",
+      "Deployable Energy Unity",
+      "Antares Mark-1",
+      "Deep Fission",
+      "Natura Resources MSR-1",
+      "DOE Reactor Pilot Program and DOE NE releases",
+      "TRISO supply: Standard Nuclear, TRISO-X",
+      "Centrus HALEU / $900M DOE task order (fetched The Inference 2026-12-24)",
+      "Kairos Power",
+      "Terrestrial Energy Project Tetra",
+      "Army Janus program",
+      "BWXT BANR",
+      "Hadron Energy 2026 shareholder letter (fetched Business Wire copy, 2026-12-29)",
+      "Key hires and departures at microreactor startups"
+    ],
+    "absences": [
+      "No in-band event dated 2026-12-24 to 2026-12-29 with a fetchable primary page that is not already on the News tab. Every hit traced back to a skip-list item (Radiant DOME criticality 12-16, MARVEL 12-17, Valar unrestricted ops 12-17 incl. the NVIDIA Nemotron power demo, Antares Series D 12-14, BWXT TRISO 12-22, NANO KRONOS draft SE 12-23, Texas TANDF 12-09, Radiant-Centrus and Centrus items).",
+      "Centrus $900M DOE HALEU task order: the Dec 24 The Inference article is a recap. The finalisation is dated July 1, 2026 in the Q2 10-Q (already shipped as centrus-900m-contract-signed-2026-06-30). Not filed as a December event.",
+      "Kairos Omterra turbine reservation for Hermes 2 (12-17 to 12-23): out of band, not filed.",
+      "Oklo: no in-band 1-20 MW event found. Aurora-Idaho DSA and UBS target cut are Aurora (75 MWe class) or analyst items. Oklo-Lightbridge MOU extension (12-17) is not tied to a 1-20 MW reactor.",
+      "Hadron Energy 2026 shareholder letter (Business Wire, 2026-12-29): in band (10 MWe Halo MMR), but it restates earlier events and states no new completed action. Its NRC QAPD acceptance (final safety evaluation, June 2026) is outside the 60-day gap window and is not on the skip list. Not filed.",
+      "Last Energy PWR-5 (Texas A&M RELLIS): no criticality or DOE readiness-review conclusion found after the 2026-10-07 final DSA approval. Startup authorization still unverified.",
+      "Deep Fission: a KDHE decision on the second Kansas borehole was expected around late December 2026 per a local report. No decision found. Not an event yet.",
+      "Radiant Kaleidos: DOE and Radiant pages for power operations after criticality not found in searches. Radiant newsroom returns 403 to non-browser clients (per candidates.json).",
+      "Westinghouse eVinci and Army Janus: no December 2026 update found. Latest eVinci items are Aug-Sep 2026 criticality tests.",
+      "Antares Mark-1, Natura MSR-1, Terrestrial Project Tetra, Standard Nuclear, TRISO-X, BWXT BANR: no December 2026 event found beyond items already shipped.",
+      "Key hires and departures: no microreactor-company CEO or CTO change found in December 2026.",
+      "NRC press releases (403 to non-browser clients, per candidates.json) and the ANS Nuclear Newswire feed (404) were not reachable, so the NRC side of the window rests on search results only.",
+      "Search budget: about 30 searches and 5 fetches, a little over the ~25/20 quota."
+    ]
+  },
+  "items": []
+}

@@ -492,3 +492,9 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   Law" links; December 2026 has only H.R. 11270 (farm bill), so the NDAA is not law. Check that index before treating any bill as
   enacted or pending. Same day, the merge review found the segments intro at "35 named projects" after the 12-24 Tillman row made
   36 (the 12-04/12-08 count-rot note, a third time): re-count `_meta.what_this_is` in the run that adds the row.
+- **2026-12-29: origin/main can be rewritten under a stale local main.** `git pull --ff-only` on main failed as diverged: local
+  main carried 60 commits of old history (2026-08-25 onward) that origin no longer has, after #51 and #52 merged in another session.
+  The two newest local-only commits ("Tidy notes", "Update docs") had their content on origin already (`git diff main origin/main
+  -- <files>` empty), so `git reset --hard origin/main` was safe. Check that diff before any reset; never merge the old line.
+  Same run: `skip/policy.json` cuts long fields with "...", and the politics lane reported a shipped ERCOT sentence as truncated
+  mid-word. Grep `data/policy.json` before treating a skip-file excerpt as a shipped defect.
