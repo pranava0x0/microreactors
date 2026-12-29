@@ -2,23 +2,15 @@
 
 ## High Priority
 
-- **high** · Integrate four 2026-09-09 research-capture files into live site data (currently
-  research-only under `data/research/2026-09-09-orderbook-filings/`, not read by
-  `tools/build_data.py`): `utility-filings.json` (ARC Act text correction — no "three or
-  more projects" gate exists in the bill; NRC Part 57 risk-tailored Price-Anderson
-  coverage; Virginia's Rider SMR) and `more-mechanisms.json` (Army Janus Program as a
-  deliberate demand-diversification, not demand-pooling, strategy; NEIL's real
-  risk-scaling lever) both extend `data/mechanisms.json`'s order-book/insurance-pool
-  cards. `ptc-45y-48e-update.json` corrects/extends `data/costs.json`'s incentives
-  section with IRS Notice 2026-15's FEOC "material assistance" test, which bears
-  directly on the site's own tracked TRISO deals (Standard Nuclear, BWXT). `ai-in-nuclear.json`
-  is a new finding with no existing home — needs its own section or a Vendors-tab note.
-- **high** · Docket pass, remaining state & regional forums (2026-08-23: NRC ADAMS + FERC eLibrary DONE —
-  tools/adams_search.py + tools/ferc_elibrary.py, findings in data/deployment_sites.json;
-  FERC has zero microreactor description hits ever, Malmstrom's only filing is a 1994
-  tariff). Still open: CO PUC (Buckley/Xcel), MT PSC (Malmstrom/NorthWestern), San
-  Antonio city agendas (JBSA/CPS), Alaska RCA (CVEA), ERCOT queue number for Last
-  Energy Haskell.
+- **done 2026-12-29** · Checked the four 2026-09-09 research files at their primary sources and
+  merged what held up. Verdicts, corrections and open questions:
+  `data/research/2026-12-29-filings-check/REPORT.md`.
+- **high** · Docket pass, remaining state & regional forums. Web search on 2026-12-28 found no reactor
+  filing for Buckley, Malmstrom, JBSA or CVEA, and no nuclear entry for Haskell County in ERCOT's
+  November 2026 queue. Still to do in the forums' own systems: CO PUC, MT PSC, San Antonio council and
+  CPS board agendas, Alaska RCA, and the ERCOT queue spreadsheet.
+- **med** · Read NRC's comment response and any final Part 57 text when it is published. Executive
+  Order 14300 set 2026-11-23 as the deadline.
 - **done 2026-09-21** · Reviewed five off-grid/hybrid demand applications against primary
   sources. Kept the retired 240 kW subsea demonstration as partial evidence, corrected DAC to the
   NPC's heat-dominant 270–280 MW total-power case, and replaced the spaceport estimate with NASA's

@@ -601,6 +601,122 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ai",
+      "name": "AI in reactor work",
+      "pathways": [
+        {
+          "name": "No microreactor runs under AI control",
+          "status": "finding",
+          "kind": "finding",
+          "mechanism": "The closest real test moved one control rod on a university research reactor. In July 2026 Idaho National Laboratory and Purdue adjusted the power of PUR-1, a low-power reactor at Purdue, remotely and automatically with an AI model. The release does not say for how long. The reactor's own safety systems kept full control throughout. No source found shows AI controlling a microreactor that sells power.",
+          "sources": [
+            {
+              "label": "Idaho National Laboratory via EurekAlert — remote, autonomous power control of a research reactor (2026-07-13)",
+              "url": "https://www.eurekalert.org/news-releases/1135956",
+              "quote": "with the reactor's own safety systems retaining full control throughout",
+              "status": "fetched"
+            }
+          ]
+        },
+        {
+          "name": "Part 57 would let applicants propose remote and autonomous operation",
+          "status": "proposed",
+          "kind": "proposed",
+          "mechanism": "The proposed rule lets an applicant specify features for running a reactor from outside the site boundary and for operating it autonomously. It also adjusts operator staffing and offers general licenses for operators. NRC was still asking the public how to handle both, so vendor claims about unattended operation rest on a rule that is not in force.",
+          "sources": [
+            {
+              "label": "Federal Register — NRC proposed rule, Part 57 (91 FR 23628, 2026-05-01)",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-01/html/2026-08550.htm",
+              "quote": "for autonomous performance of operations and safety functions",
+              "status": "fetched"
+            }
+          ]
+        },
+        {
+          "name": "eVinci's approved control platform is hardware, not AI",
+          "status": "finding",
+          "kind": "finding",
+          "mechanism": "In December 2024 NRC approved two topical reports on Westinghouse's Advanced Logic System v2, the control platform for eVinci. It is a logic system that runs safety functions in hardware instead of software. Westinghouse says it opens a path to autonomous operation; NRC approved the platform, not that goal.",
+          "sources": [
+            {
+              "label": "World Nuclear News — US regulators approve eVinci control platform (December 2024)",
+              "url": "https://www.world-nuclear-news.org/articles/us-regulators-approve-evinci-microreactor-ic-platform",
+              "quote": "controls safety-critical systems using hardware instead of software",
+              "status": "fetched"
+            }
+          ]
+        },
+        {
+          "name": "NRC staff use AI to help review applications",
+          "status": "program",
+          "kind": "program",
+          "mechanism": "NRC is testing an in-house AI tool on a new enrichment plant application, and its reviewers use Microsoft Copilot Chat to find precedents and compare documents. NRC's deputy chief AI officer said in June 2026 that one type of license had gone from four years to a nine-month first round, against an 18-month target; the report adds that not all of that is due to AI. No reactor application is named.",
+          "sources": [
+            {
+              "label": "NRC — licensing efficiencies under the ADVANCE Act",
+              "url": "https://www.nrc.gov/about-nrc/governing-laws/advance-act/licensing-efficiencies",
+              "quote": "to gain efficiencies in reviewing a new enrichment facility application",
+              "status": "fetched"
+            },
+            {
+              "label": "Nextgov/FCW — AI has helped slash nuclear licensing review times (June 2026)",
+              "url": "https://www.nextgov.com/artificial-intelligence/2026/06/ai-has-helped-slash-nuclear-licensing-review-times-nrc-official-says/414446/",
+              "quote": "Not all of this is strictly due to AI",
+              "status": "fetched"
+            }
+          ]
+        },
+        {
+          "name": "DOE turned a safety report into license format in a day",
+          "status": "finding",
+          "kind": "finding",
+          "mechanism": "An AI tool converted a safety analysis for a generic gas-cooled reactor into a 208-page draft in NRC license format in one day, work DOE says takes a team four to six weeks. It was a test on a generic design, not a filing, and DOE does not say NRC reviewed it. The 50% cut in review time quoted alongside it is a study's estimate of what is possible.",
+          "sources": [
+            {
+              "label": "DOE Office of Nuclear Energy — AI and reactor licensing timelines (2026-03-26)",
+              "url": "https://www.energy.gov/ne/articles/department-energy-unleashes-ai-reduce-reactor-licensing-timelines",
+              "quote": "has the potential to reduce both document development time and regulatory review cycles by as much as 50 percent",
+              "status": "fetched"
+            }
+          ]
+        },
+        {
+          "name": "Aalo's 92% faster permitting is a forecast",
+          "status": "vendor claim",
+          "kind": "finding",
+          "mechanism": "A Microsoft customer story says Aalo anticipates cutting permit time from four years to four months, and expects to save $80 million a year in licensing engineers. Both are projections, and the headline presents them as results. The 85% cut in workload in the same story is about purchase orders, not permits.",
+          "sources": [
+            {
+              "label": "Microsoft — Aalo Atomics customer story (March 2026)",
+              "url": "https://www.microsoft.com/en/customers/story/26266-aalo-atomics-azure",
+              "quote": "Aalo anticipates a 92% cut in the permit timeline, from four years to four months",
+              "status": "fetched"
+            }
+          ]
+        },
+        {
+          "name": "Project Prometheus was picked for up to $60 million",
+          "status": "program",
+          "kind": "program",
+          "mechanism": "DOE selected this 32-partner project, led by Idaho National Laboratory, in July 2026 for $60 million over three years, subject to appropriations. World Nuclear News reported that terms were still to be negotiated before any money moved. It aims to use AI to design, license, build and operate reactors with a person in the loop. X-energy, TerraPower and Oklo are partners, not the award holders.",
+          "sources": [
+            {
+              "label": "Idaho National Laboratory — Genesis Mission funds AI innovation (2026-07-22)",
+              "url": "https://inl.gov/news-release/genesis-mission-funds-ai-innovation-to-speed-up-safe-affordable-nuclear-energy/",
+              "quote": "award of $60 million over three years (subject to appropriations)",
+              "status": "fetched"
+            },
+            {
+              "label": "World Nuclear News — Prometheus project selected for federal support (2026-07-27)",
+              "url": "https://www.world-nuclear-news.org/articles/prometheus-project-selected-for-federal-support",
+              "quote": "will now undergo a negotiation process before any funding is issued",
+              "status": "fetched"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
