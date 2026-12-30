@@ -498,3 +498,10 @@ python3 tools/news_watch.py --json data/research/$D-refresh/skip/candidates.json
   -- <files>` empty), so `git reset --hard origin/main` was safe. Check that diff before any reset; never merge the old line.
   Same run: `skip/policy.json` cuts long fields with "...", and the politics lane reported a shipped ERCOT sentence as truncated
   mid-word. Grep `data/policy.json` before treating a skip-file excerpt as a shipped defect.
+- **2026-12-30: a commission can rewrite a rule in the motion that adopts it.** Louisiana's LANE docket row said `pending` for two months
+  after the 2026-10-22 vote. Press and a trade recap still described a 20-cent monthly fee per meter; the transcript shows the motion
+  replaced it with up to $2 million per utility over three years, inside existing rates. For a PSC decision, read the meeting transcript
+  (`lpsc.louisiana.gov/docs/transcripts/<Month>-<D>-<YYYY>-BE.pdf`, curl-readable), not the filed proposed rule or coverage of it. Same
+  pattern as 12-12: a lane listed "outcome not found" as an absence, and one more search found it. `check_pass_numbers.py` printed
+  0 supported and 0 unsupported for the item, so its figures were checked by hand. Also, transcript line numbers break
+  quote spans: keep each span inside one printed line.

@@ -1,0 +1,56 @@
+{
+  "_meta": {
+    "captured": "2026-12-30",
+    "agent": "vendors",
+    "scope": "Vendors tab: Type G checks on shipped vendor rows; Type N vendor milestones dated after 2026-12-23 not already in skip/news.json; 1-20 MWe developers outside the vendors table. News-lane, politics, deals, applications and costs items excluded.",
+    "angles_run": [
+      "radiant: DOME full-power and 150-hour run status after criticality (2026-12-16)",
+      "antares: Mark-0 rebuilt as non-nuclear test stand (web-leads lead)",
+      "radiant: third-phase 1 MWth operation after criticality",
+      "deployable energy: Unity status and DOME 2027 test",
+      "valar: post-2026-12-17 news on Ward 250",
+      "last energy: PWR-5 criticality status and Texas A&M pilot",
+      "natura: MSR-1 Abilene status",
+      "aalo: Aalo-X status after July 2026",
+      "westinghouse: eVinci news after September 2026",
+      "antares: news after 2026-12-14",
+      "antares: ANS advanced-reactor roundup, December 2026",
+      "nano nuclear: ZEUS milestones",
+      "terra innovatum: SOLO news and NRC safety evaluation status",
+      "steady energy: LOKI news (no vendor coverage found)",
+      "blue energy: Port of Victoria news after September 2026",
+      "oklo: Aurora-INL news after November 2026",
+      "bwxt: BANR Fort Campbell news after August 2026"
+    ],
+    "absences": [
+      "Antares Mark-0 rebuilt as a non-nuclear test stand (ANS 12-23 roundup, web-leads lead): three searches found no page describing a rebuild; the ANS roundup itself was not located. Not filed.",
+      "Radiant third phase at 1 MWth, which POWER 2026-12-16 said would begin within about two weeks: no report of it starting or completing was found. Not filed.",
+      "Radiant full power and the 150-hour run: no date published and no completion report found; the shipped row stays accurate (see check-radiant-1).",
+      "Last Energy PWR-5 criticality: no dated 2026 source. A Texas A&M System release reports DOE approval of the Preliminary DSA for PWR-5 at RELLIS, but it is undated in the results. Not filed.",
+      "Deployable Energy Unity: the DOME 2027 test and the NRC licence-application timing come from older, undated reports. The July 2026 criticality is already shipped. Not filed.",
+      "Terra Innovatum SOLO: company projected NRC safety evaluations by October 2026. The NRC SOLO page found was last updated 2026-04-01, and no completed safety evaluation was found. Not filed.",
+      "NANO Nuclear ZEUS: the first core-block assembly for non-nuclear testing has no date in the results. Not filed.",
+      "Steady Energy LOKI: searches returned only NANO Nuclear's LOKI MMR, not the Finnish company. No 2026 vendor event found.",
+      "Natura MSR-1, Aalo-X, Westinghouse eVinci, Valar Ward 250, Oklo Aurora-INL, BWXT BANR and Blue Energy: one search each, no dated event after 2026-12-23 found. The Westinghouse news index lists December releases, none about eVinci; checking that index directly would settle it.",
+      "General Atomics GA-EMS (Janus, Fort Hood): not searched in this pass; budget went to the vendors above."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-radiant-1",
+      "target": "radiant",
+      "file": "vendors",
+      "claim": "Full power at DOME, then a 150-hour unattended run; no new date published",
+      "verdict": "confirmed",
+      "evidence": "POWER, 2026-12-16: after Kaleidos reached criticality at INL's DOME, the fifth and last phase is still ahead. The article gives no date for full-power operation or the endurance run. It says the 3.5 MWth full-power rating depends on substantiating thermal models 'over the coming weeks', and that DOE authorization currently covers operation up to 2.1 MWth. The shipped row's 2026 Q3 target has passed with the full-power step still open, so its wording holds.",
+      "sources": [
+        {
+          "label": "POWER — Radiant's Kaleidos microreactor achieves criticality at INL's DOME, advancing toward full-power demonstration (2026-12-16)",
+          "url": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration/",
+          "quote": "while the fifth will seek to demonstrate at least 150 hours of continuous operation without operator intervention.",
+          "status": "fetched"
+        }
+      ]
+    }
+  ]
+}

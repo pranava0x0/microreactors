@@ -1202,3 +1202,7 @@ Watcher and main-session searches empty, so news, politics and applications only
 ## 2026-12-29: daily refresh (Haiku lanes, Opus 5.5 main session)
 
 Odd day: news, deals, vendors and politics. The watcher found 2 candidates (Kairos Omterra turbines, Vistra-Amazon X-energy 960 MW), both out of band. Main-session searches (late-December microreactor news, the Radiant Part 70 decision, FY2027 NDAA signing) found nothing in band. 0 news, 0 corrections; 1 confirmed (canada-src cancellation, SRC FAQ read verbatim in the browser pane after a 403). Leads held: Antares rebuilding Mark-0 as a non-nuclear test stand (ANS 12-23 roundup, no primary page). Local main had diverged from a rewritten origin/main and was reset. Gates: verify_quotes MISMATCH 0, tests exit 0. ~685K agent tokens. Deploy check exit 0 (a7f2c0a).
+
+## 2026-12-30: daily refresh
+
+Even day: news, politics, deals, vendors, costs and ideas. Applications skipped under the 12-06 rule (no news shipped since its 12-28 run). The watcher found 2 candidates, both out of band; the Federal Register API and the White House's list of 103 bills signed 12-30 held nothing nuclear. The lanes filed 0 items and 1 confirmation (Radiant full power still open). 1 news, 1 correction, both main-session: the Louisiana PSC adopted its LANE rule 4-1 on 2026-10-22, found from a politics-lane absence and read in the Commission's transcript. Gates: verify_quotes MISMATCH 0 (1,214 checked, 201 not in cache), 159 tests OK, uat_paths mean 1.70. ~950K agent tokens. Deploy check exit 0 (a7f2c0a).
