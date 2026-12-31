@@ -1,0 +1,119 @@
+{
+  "_meta": {
+    "captured": "2026-12-31",
+    "agent": "news",
+    "scope": "News tab, 1-20 MW microreactor market. Candidates from skip/candidates.json checked first; then sweep of named companies and agency pages. Event dates after 2026-12-23, plus a gap check on the prior 60 days.",
+    "angles_run": [
+      "candidates.json: Kairos-Omterra turbine reservation (out of band, not filed)",
+      "candidates.json: Amazon-Vistra-X-energy 960 MW Pennsylvania (out of band, not filed)",
+      "web-leads: Oklo-Lightbridge amended MOU (filed)",
+      "company sweep: Aalo, Last Energy, Valar, NANO Nuclear, Westinghouse eVinci, Deployable Energy, Natura, Antares, Oklo, Standard Nuclear, Hadron, Terrestrial/Blue Energy, Kairos, Deep Fission, Holtec, X-energy",
+      "agency sweep: DOE Reactor Pilot Program and Launch Pad (no item after 2026-12-16)",
+      "personnel: microreactor CEO/COO appointments, December 2026",
+      "financing: microreactor rounds, December 2026"
+    ],
+    "absences": [
+      "Aalo executive leadership release: 403 to the agent; the main session read it by curl on Morningstar (Business Wire) and aalo.com and filed it.",
+      "Radiant Kaleidos full-power test at DOME: no dated announcement found after 2026-12-16 criticality; next phase timing unverified.",
+      "Oklo Groves-2 Forge and Aurora: NRC meeting scheduled 2026-12-08 per search summary; no primary page or outcome found, not filed.",
+      "Oklo-Lightbridge date: ANS article dated 2026-12-21 says the announcement was made 2026-12-17; the investingnews page dateline says 2026-12-17; a Business Wire URL slug reads 20261216. Record uses 2026-12-17.",
+      "Kairos, Deep Fission, Valar, Last Energy, NANO Nuclear, Westinghouse, Natura, Standard Nuclear, Hadron, Terrestrial, Holtec, Deployable Energy, Antares: search summaries returned nothing dated after 2026-12-23 that is not already shipped.",
+      "Antares-BWXT, Antares-Centrus, Radiant-Centrus, Centrus-Oklo and other fuel items already shipped; Bluecore Energy maritime piece (ANS 2026-12-02) is out of window and already in the segments tab.",
+      "Main session: dropped oklo-lightbridge-mou-expanded-2026-12-17. Its own why_it_matters concedes it supplies no 1-20 MW reactor (12-06 rule)."
+    ],
+    "main_session": "Four items written by the main session from pages it read in full: Aalo hires, Aalo CTR layup, Antares Mark-0, Terra Innovatum."
+  },
+  "items": [
+    {
+      "id": "aalo-executive-hires-2026-12-15",
+      "date": "2026-12-15",
+      "headline": "Aalo hires a Bloom Energy finance veteran as CFO and an INL startup lead for operations",
+      "companies": [
+        "Aalo Atomics"
+      ],
+      "category": "personnel",
+      "what_happened": "Aalo Atomics named Scott Reynolds as chief financial officer on December 15, 2026, after nearly 20 years at Bloom Energy. The same release lists other executives hired in recent months. Mo Shams, who spent 17 years at the NRC, runs regulatory affairs. J.R. Biggs, who chaired the Joint Test Group for advanced reactor startups at Idaho National Laboratory, runs nuclear operations. Amira Aouni runs deployment and construction.",
+      "why_it_matters": "Reynolds negotiated offtake contracts and raised tax equity and bank debt at Bloom, the same financing a buyer of an Aalo plant would need lined up. The release names no new customer, site or delivery date.",
+      "binding": true,
+      "binding_note": "Completed hires, announced by the company.",
+      "sources": [
+        {
+          "label": "Aalo Atomics, Business Wire release on Morningstar — Aalo Atomics Expands Executive Leadership Team to Speed Commercial Deployment of Nuclear Power Plants (2026-12-15)",
+          "url": "https://www.morningstar.com/news/business-wire/20261215277964/aalo-atomics-expands-executive-leadership-team-to-speed-commercial-deployment-of-nuclear-power-plants",
+          "quote": "today announced several key additions to its executive leadership team, including Chief Financial Officer (CFO) Scott Reynolds",
+          "status": "fetched"
+        },
+        {
+          "label": "Aalo Atomics — Aalo Names Scott Reynolds as Chief Financial Officer (2026)",
+          "url": "https://www.aalo.com/post/aalo-names-scott-reynolds-as-chief-financial-officer",
+          "quote": "Scott Reynolds has been named Aalo's Chief Financial Officer",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "aalo-ctr-temporary-layup-2026-12-23",
+      "date": "2026-12-23",
+      "headline": "Aalo puts its critical test reactor in temporary layup and skips remaining physics tests",
+      "companies": [
+        "Aalo Atomics"
+      ],
+      "category": "setback",
+      "what_happened": "Aalo has put its Critical Test Reactor at Idaho National Laboratory into a temporary layup, fueled but shut down, the American Nuclear Society reported on December 23, 2026. J.R. Biggs, who runs nuclear operations at Aalo, said the design of the Aalo-X demonstration reactor has moved away from the test reactor's fuel configuration, so finishing the planned tests is worth less. He gave 2027-2028 for the startups of Aalo-X and of Aalo-0, an electrically heated sodium test loop.",
+      "why_it_matters": "Aalo-X is the machine that has to run before a buyer can judge Aalo's power plant. Aalo now gives 2027-2028 for that startup and the test loop's together, and the core that went critical in July differs from the current Aalo-X design.",
+      "binding": false,
+      "binding_note": "A company statement about its test program. No contract is involved.",
+      "sources": [
+        {
+          "label": "American Nuclear Society, Nuclear Newswire — Status check: Where are the RPP reactors today? (2026-12-23)",
+          "url": "https://www.ans.org/news/article-8696/status-check-where-are-the-rpp-reactors-today/",
+          "quote": "we have elected to place CTR into a temporary layup, maintaining the reactor in a fueled, shutdown condition",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "antares-mark-0-test-stand-2026-12-23",
+      "date": "2026-12-23",
+      "headline": "Antares removes Mark-0 from Idaho and rebuilds it as a non-nuclear test stand",
+      "companies": [
+        "Antares Nuclear"
+      ],
+      "category": "construction",
+      "what_happened": "Antares finished low-power physics tests on its Mark-0 reactor in mid-August 2026, then defueled it, the American Nuclear Society reported on December 23, 2026. In October and November it lifted the vessel out of its pit at Idaho National Laboratory, and the reactor has been shipped to the company's headquarters in Torrance, California. Antares is rebuilding it without nuclear fuel to test control systems and train operators for Mark-1, its next test reactor.",
+      "why_it_matters": "Mark-0 will not run as a reactor again under this plan, so Antares' next nuclear operating data has to come from Mark-1, which is designed to run at full power and make electricity.",
+      "binding": false,
+      "binding_note": "A company statement about its test program. No contract is involved.",
+      "sources": [
+        {
+          "label": "American Nuclear Society, Nuclear Newswire — Status check: Where are the RPP reactors today? (2026-12-23)",
+          "url": "https://www.ans.org/news/article-8696/status-check-where-are-the-rpp-reactors-today/",
+          "quote": "We are rebuilding Mark-0 as a nonnuclear hardware-in-the-loop test stand that connects real reactor hardware to our control systems.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "terra-innovatum-mersen-machining-2026-12-23",
+      "date": "2026-12-23",
+      "headline": "Graphite machining equipment for Terra Innovatum's SOLO arrives at Mersen's plant in Italy",
+      "companies": [
+        "Terra Innovatum",
+        "Mersen"
+      ],
+      "category": "construction",
+      "what_happened": "On December 23, 2026 Terra Innovatum said new graphite machining equipment had arrived at Mersen's plant in Malonno, Italy. It is expected to speed up production of nuclear-grade graphite parts for SOLO, a 1 MWe reactor. The company still targets a first unit in 2027 and commercial deployments from 2028, subject to regulatory approvals.",
+      "why_it_matters": "This is a supplier step for a reactor that has no NRC construction permit. The release gives no production rate, cost or delivery date for the parts.",
+      "binding": false,
+      "binding_note": "The release describes equipment arriving at a supplier. It announces no new order or contract.",
+      "sources": [
+        {
+          "label": "Terra Innovatum, GlobeNewswire release on Finviz — Terra Innovatum Advances SOLO Manufacturing and Commercialization Readiness with New Graphite Machining Equipment at Mersen Facility (2026-12-23)",
+          "url": "https://finviz.com/news/436215/terra-innovatum-advances-solo-manufacturing-and-commercialization-readiness-with-new-graphite-machining-equipment-at-mersen-facility",
+          "quote": "the arrival of new graphite machining equipment at Mersen’s manufacturing facility in Malonno, Italy",
+          "status": "fetched"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+ "_meta": {
+  "captured": "2026-12-31",
+  "agent": "politics",
+  "scope": "Rules and deal design tab: policy and regulation. Type G checks on non-licensing policy rows (diesel excl. California, batteries, interconnection, ai); Type F dockets and Type N policy items dated after 2026-12-23.",
+  "angles_run": [
+   "Texas Backup Power Package technology mix (diesel row) - fetched, not a correction",
+   "FY2027 NDAA microreactor/nuclear provisions - status search",
+   "state microreactor laws signed December 2026",
+   "PUC/utility microreactor dockets filed Oct-Dec 2026",
+   "battery-major nuclear pairings (batteries row) - correction found",
+   "NRC commission votes / Part 57 final rule",
+   "CNSC and ONR regulatory changes",
+   "DOE FY2027 appropriations and Office of Nuclear Energy funding",
+   "DOE/DoD/Army policy after 2026-12-23",
+   "NJ S3870 and Arizona HB 2795/SB 1418 status (skip-list lookup)",
+   "Congress bills introduced December 2026"
+  ],
+  "absences": [
+   "No dated political or regulatory event after 2026-12-23 that I could cite from a fetched page; the Federal Register, White House and NRC year-end searches also found none in band.",
+   "FY2027 NDAA: S&P Global (2026-12-22, page returned 403 on fetch) reports Congress ended 2026 without passing the defense authorization bill. Dated before the 12-23 cutoff, so not filed as an item. The microreactor amendment text in H.R. 8800 / S. 4784 was not located.",
+   "FY2027 Energy and Water appropriations: no enacted bill found; House subcommittee summary (updated 2026-05-14) gives Nuclear Energy $1.8B; no microreactor line item found.",
+   "Texas Backup Power Package: the shipped 'nuclear is not an eligible source' reading is consistent with the fetched May 2026 trade article (technology mix of gas or propane, battery and solar), but the adopted rule text (16 TAC 25.513) was not fetched; no check written.",
+   "Part 57 microreactor rule: still proposed per October 2026 ANS coverage; no final-rule vote found.",
+   "No state microreactor law signed in December 2026 found. New Jersey S3870 was signed 2026-04-08 (outside the 90-day window); Arizona SB 1418 was vetoed 2026-06-19 and HB 2795 has no confirmed enactment; neither is an item.",
+   "No utility or PUC microreactor filing dated October-December 2026 found (Comanche Peak/Amazon approval 2026-12-18 concerns a 1.2 GW plant, not 1-20 MW).",
+   "No CNSC or ONR decision in December 2026 found; the ONR reform programme is dated September 2026.",
+   "No battery-major pairing beyond the Energy Vault and NuCube partnership found; Tesla, Fluence, Form Energy not re-searched.",
+   "NuCube / Launch Two and Radiant R-50 (web-leads watch list) not checked: out of this lane or no completed-action primary page found.",
+   "Unfetched: NRC news release 26-086, S&P Global 2026-12-22 article (403), Canary Media and ANS 2026-10 Part 57 pages (search summaries only)."
+  ]
+ },
+ "checks": [
+  {
+   "id": "check-no-battery-major-signed-nuclear-pairing-1",
+   "target": "no-battery-major-signed-nuclear-pairing",
+   "file": "policy",
+   "claim": "Targeted searches for Tesla Megapack, Fluence and Form Energy each paired with a nuclear developer found no signed partnership as of this capture. Even Equinix's string of reactor agreements reports no contracted battery component. Form Energy's iron-air pilots at two retiring coal sites are a siting-reuse story, and the closest adjacency found. The pairing exists in labs, vendor decks and papers; the commercial offer does not yet bundle it, which is an open first-mover slot rather than a settled market.",
+   "verdict": "wrong",
+   "evidence": "Shipped row is data/policy.json groups[1].pathways[3] (group 'batteries'). Its searches covered Tesla Megapack, Fluence and Form Energy only. Energy Vault, a battery energy storage company, announced a strategic partnership with NuCube Energy (NuSun microreactor, with B-VAULT battery storage) on 2025-01-16 per ess-news, and its own page dates the announcement to January 2025. Whether Energy Vault counts as a 'battery major' is a judgment call; the row's name claim is the one contradicted.",
+   "correction": "Targeted searches for Tesla Megapack, Fluence and Form Energy found no signed partnership as of this capture. Energy Vault, a battery storage company, announced a strategic partnership with NuCube Energy in January 2025 to pair NuSun microreactors with B-VAULT storage.",
+   "sources": [
+    {
+     "label": "Energy Vault — NuCube project page (announcement dated January 2025)",
+     "url": "https://energyvault.com/projects/nucube",
+     "quote": "Energy Vault and NuCube Energy have announced a strategic partnership to advance the deployment of NuSun",
+     "status": "fetched"
+    },
+    {
+     "label": "ESS News — Energy Vault inks deal to use batteries to store excess nuclear energy (2025-01-16)",
+     "url": "https://www.ess-news.com/?p=3808",
+     "quote": "Energy Vault has announced a strategic partnership with nuclear energy company NuCube Energy",
+     "status": "fetched"
+    }
+   ],
+   "review": "Upheld. Hand-applied by the main session to the row's name, mechanism and sources (policy pathways carry no id). Both cited pages read in full."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "captured": "2026-12-31",
+    "agent": "vendors",
+    "scope": "Vendors tab: Type G checks on the 8 shipped vendor rows (vendors.json) where a dated fact may have changed, and Type N items for vendor milestones dated after 2026-12-23 that skip/news.json lacks, including the 1-20 MWe vendors not in the table (Deployable Energy, NANO KRONOS/ZEUS, Last Energy, Natura, Blue Energy, Terra Innovatum, Steady Energy). Read skip/vendors.json, skip/news.json, skip/web-leads.md and skip/recently-checked.md. Radiant was not re-checked (recently checked 2026-12-30).",
+    "angles_run": [
+      "Valar Ward 250 news, Dec 2026 (found only the 12-17 DOE unrestricted-operations item already shipped)",
+      "Deployable Energy Unity-1 news, Dec 2026 and PDSA/criticality history (nothing dated after 12-23)",
+      "Deployable Energy Unity safety-hurdle milestone (pre-window, no new item)",
+      "Last Energy PWR-20 Texas, Dec 2026 (Caldwell LWA filing 10-20 already shipped; Texas grant covered by the shipped 12-09 TANDF entry)",
+      "Last Energy announcements Dec 2026",
+      "Aalo Atomics Aalo-X news, Dec 2026 (nothing after March 2026 except the shipped July criticality)",
+      "Terra Innovatum SOLO NRC readiness review (latest item August 2026)",
+      "Terra Innovatum announcements Dec 2026 (only a 12-23 Mersen graphite release, which is not after the band date)",
+      "Natura Resources MSR-1 update (latest item September 2026: salt delivery; no Oct-Dec item found)",
+      "Natura Resources announcements Dec 2026 (no relevant result)",
+      "Steady Energy LDR-50 2026 and Dec 2026 news (latest items early-to-mid 2026)",
+      "Blue Energy microreactor 2026 (its 2026 news is a 300 MW-class BWRX-300 project, not a 1-20 MWe design)",
+      "NANO Nuclear ZEUS 2026 (undated hardware assembly; no dated post-12-23 milestone)",
+      "NANO Nuclear announcements Dec 2026 (KRONOS items 12-01, 12-03 and 12-23 all on or before the band date or already shipped)",
+      "Westinghouse eVinci DOME return 2026 (latest is NCERC criticality August/September 2026, already shipped)",
+      "General Atomics GA-TES Fort Hood Janus 2026 (selection 2026-08-26; Army-stated target is a program-wide first reactor by September 2028)",
+      "Army Janus five-awardee announcement (fetched army.mil release dated 2026-08-26: the September 2028 target is stated for a first reactor program-wide, so the shipped General Atomics 'Not published' first_delivery_target is not contradicted; no check written)",
+      "Antares Janus Fort Bragg update Dec 2026 (no change to the Fort Bragg plan found; Dec ConverDyn deal already shipped)",
+      "Generic late-December DOE advanced-reactor authorization search (nothing dated 12-24 to 12-31)",
+      "Generic microreactor news 12-30 search (nothing dated 12-24 to 12-31)"
+    ],
+    "absences": [
+      "No vendor milestone dated after 2026-12-23 was found for any shipped vendor row or any of the seven non-table 1-20 MWe vendors. The search index is sparse for 2026-12-24 to 2026-12-31, so a silent gap is possible.",
+      "No Type G check was written. Searches found no fetched page that changes a shipped vendor field. The one candidate, General Atomics first_delivery_target 'Not published', is not contradicted: the Army's September 2028 target is program-wide, and the Army's release (fetched 2026-08-26 article) does not name a General Atomics delivery date.",
+      "Valar Ward 250: the shipped 2026-12-17 unrestricted-operations milestone is already in news and the vendor row. A press teaser dated 12-23 repeats it; not re-filed.",
+      "Last Energy Caldwell County Texas grant (up to $7.87M, reported as December 2026): covered by the shipped 2026-12-09 TANDF first-round entry; the date and primary Texas page were not confirmed, so not filed.",
+      "Terra Innovatum Mersen graphite release (2026-12-23): dated on the band boundary, not after it, and a supplier-equipment step; not filed.",
+      "Natura Resources: no primary page dated October to December 2026 found. Latest is salt delivery 2026-09-18.",
+      "Steady Energy LDR-50: no primary page dated after mid-2026 found; EIB financing (September 2026) and the joint regulator review (July 2026) are pre-window.",
+      "Deployable Energy Unity: no post-September 2026 milestone found; the NRC pre-application page was last updated 2026-10-28.",
+      "Blue Energy: no microreactor product milestone in 2026; its August 13 2026 GE Vernova Hitachi release is pre-window and concerns a BWRX-300 project.",
+      "NANO Nuclear ZEUS: hardware assembly date not published in the retrieved text."
+    ]
+  },
+  "checks": [],
+  "items": []
+}
