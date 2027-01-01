@@ -1,0 +1,64 @@
+{
+ "_meta": {
+  "captured": "2027-01-01",
+  "agent": "news",
+  "scope": "News tab: 1-20 MW microreactor events dated after 2026-12-23, then any gap in the prior 60 days (2026-10-24 to 2026-12-23) not already in skip/news.json. Candidates from skip/candidates.json checked first.",
+  "angles_run": [
+   "candidates.json: Kairos-Omterra turbine capacity (WNN 12-23) - out of band (Hermes 2 class, per web-leads); not filed",
+   "candidates.json: Vistra/Amazon/X-energy 960 MW Pennsylvania (Utility Dive 12-23) - out of band (utility-scale SMR); not filed",
+   "WNN newsroom listing, 12-23 to 12-31 - no in-band microreactor item; 12-30 Indonesia FPU-100 floating plant (2 x RITM-200M, 200 MWe combined) fetched and judged out of band",
+   "DOE Reactor Pilot Program criticality milestones - all six named milestones already shipped or dated before 12-23",
+   "Radiant Kaleidos DOME full-power / startup progress after 12-16 - no post-12-23 primary or trade report found",
+   "Radiant R-50 Part 70 license (docket 70-7045) - NRC review target 2026-12-18 passed; no issuance found in search results",
+   "Oklo December 2026 - Zeno Power americium-241 isotope offtake (Dec 7) found; not a reactor or reactor-fuel event for a 1-20 MW buyer, not filed; Lightbridge MOU update already settled out (skip list)",
+   "Aalo December 2026 - no December announcement found; criticality and hires already shipped",
+   "Valar Ward250 after December 2026 - nothing after the shipped 2026-12-17 clearance",
+   "Last Energy PWR-20 Caldwell County December 2026 - nothing newer than the shipped 2026-10-20 filing in results",
+   "Deployable Energy Unity, Terrestrial Energy TETRA (OTA 2026-01-06 is before the gap window), Kairos Hermes (NRC deadline extension 2026-05-13, Samsung C&T term sheet 2026-09-24, both outside the gap window), Westinghouse eVinci (latest 2026-09 NCERC test; Janus 2026-08-26 already shipped) - no post-12-23 event found",
+   "SPAC or IPO closing for a microreactor developer, December 2026 - none found (newcleo 2026-09 is not a 1-20 MW developer)",
+   "Holtec SMR-160 and General Atomics EMM, December 2026 - no in-band item found; search returned nothing on EMM",
+   "Fortune 2026-10-25 military and NASA microreactor piece - its $161M Antares DoD award is already shipped (2026-09-11)"
+  ],
+  "absences": [
+   "No in-band microreactor news event dated 2026-12-24 to 2027-01-01 could be found in primary pages or trade press available to the search tool. World Nuclear News listings for 12-23 to 12-31 show no microreactor item.",
+   "Radiant: no primary or trade report on Kaleidos full-power operations, the 150-hour run, or further DOME milestones after 2026-12-16. Radiant newsroom and NRC news are 403 to non-browser clients (per candidates.json), so no primary check was possible.",
+   "NRC decision on Radiant R-50 Part 70 license (docket 70-7045): review target 2026-12-18 has passed; no issuance or schedule slip found. Not filed: a target is not an event.",
+   "Oklo Zeno Power americium-241 offtake (Dec 7, 2026): real, dated, but not a 1-20 MW reactor or reactor-fuel event; not filed.",
+   "ANS Nuclear Newswire RSS is 404 (per candidates.json); energy.gov/ne/news returned 404, so the DOE Office of Nuclear Energy newsroom could not be listed directly.",
+   "General Atomics EMM, Holtec SMR-160 and Deployable Energy: search returned no December 2026 items.",
+   "Search budget: about 24 web searches and 3 fetches used of about 25 and 20; the index returned almost nothing dated after 2026-12-23, and what it did return for December was already shipped."
+  ],
+  "main_session": "The lane filed 0 items. The main session added the Eielson item from a deals-lane absence (proposal deadline extended to Jan. 12)."
+ },
+ "items": [
+  {
+   "id": "eielson-hookup-solicitation-extended-2026-12-31",
+   "date": "2026-12-31",
+   "headline": "Army Corps extends bidding to January 12 for the $114.5 million Eielson reactor hookup",
+   "companies": [
+    "U.S. Army Corps of Engineers",
+    "Eielson Air Force Base",
+    "Oklo"
+   ],
+   "category": "contract",
+   "what_happened": "On December 31, 2026 the Army Corps of Engineers gave builders until January 12, 2027 to compete for the job of connecting Eielson Air Force Base in Alaska to its planned microreactor of about 5 MW. The work is estimated at $114.5 million and covers overhead power lines, a steam pipe, a battery system, and controls that let the reactor run with the base's coal plant. The Corps opened the search on December 18. It now plans to choose a builder on February 24 and aims for a first agreement on April 8.",
+   "why_it_matters": "The hookup is a separate job from the reactor, with its own budget and its own risk. The April agreement would pay only for planning, and construction needs approval and money from Congress, where the 2027 defense bill stalled in December. Oklo, the intended reactor owner, has no federal license for the site.",
+   "binding": false,
+   "binding_note": "An open solicitation. No builder has been chosen and no agreement is signed.",
+   "sources": [
+    {
+     "label": "Alaska News — Army Corps gives builders until Jan. 12 to compete for Eielson reactor hookup job (2027-01-01)",
+     "url": "https://alaska.news/c/alaska-news/army-corps-gives-builders-until-jan-12-to-compete-for-eielson-reactor-hookup-job",
+     "quote": "Army Corps gives builders until Jan. 12 to compete for Eielson reactor hookup job",
+     "status": "fetched"
+    },
+    {
+     "label": "Sweetspot — SAM.gov notice W911KB27RWP09, EIE490 Microreactor Synchronization, with amendment history (updated 2026-12-31)",
+     "url": "https://console.sweetspotgov.com/federal-contracts/392df4b2-b872-5c7d-9ffb-24fd11c5a36e",
+     "quote": "Construct infrastructure extensions to deliver nuclear-generated electricity and industrial steam from an SMR initiative",
+     "status": "fetched"
+    }
+   ]
+  }
+ ]
+}

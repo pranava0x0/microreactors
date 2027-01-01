@@ -1,0 +1,64 @@
+{
+ "_meta": {
+  "captured": "2027-01-01",
+  "agent": "politics",
+  "scope": "Rules and deal design tab: politics and regulation. Dated political or regulatory events after 2026-12-23 (items), Type F dockets filed or decided in the last 90 days not already in skip/dockets.json (dockets), and Type G verdicts on non-licensing, non-California-diesel rows in skip/policy.json (checks). Licensing group not checked by assignment.",
+  "angles_run": [
+   "NRC Part 57 final rule status (licensing lane, status only)",
+   "FY2027 NDAA nuclear and microreactor provisions",
+   "FERC Talen-Amazon co-location rehearing or court action in 2026",
+   "Texas Backup Power Package nuclear eligibility (Type G check)",
+   "NRC Commission votes on microreactors, Dec 2026",
+   "State microreactor bills signed, Jan 2027",
+   "FY2027 Energy and Water appropriations, DOE Office of Nuclear Energy",
+   "State PUC SMR and microreactor filings, Oct to Dec 2026 (Georgia, Indiana, Louisiana, Duke, Entergy)",
+   "Army Janus program and DoD microreactor policy, Dec 2026 to Jan 2027",
+   "CNSC microreactor licence decisions, 2026",
+   "NJ S4878 committee action",
+   "Executive orders and DOE or DoD microreactor policy, Jan 2027"
+  ],
+  "absences": [
+   "No microreactor-relevant political or regulatory event dated after 2026-12-23 was found in Congress, the NRC Commission, DOE, DoD, state legislatures, PUCs or CNSC. No item filed.",
+   "Part 57 (licensing lane, not checked here): no final rule found in searches. ANS (Nov 2026) describes it as not yet finalized. The NRC page fetched was not read in full, so the Federal Register status is unverified.",
+   "FY2027 NDAA: House Armed Services passed H.R. 8800 (June 2026) with the Harrigan amendment directing a transportable microreactor program in the Indo-Pacific Command area. No December 2026 or later conference, floor, or signing status was found, so no event is filed.",
+   "FY2027 Energy and Water: House committee action is in the results (H.R. 9022, May 2026). Microreactor-specific lines were not found. Nuclear Energy figures conflict between sources ($1.53B request versus $1.8B in a University of Washington summary), so no figure is filed.",
+   "Talen-Amazon (Susquehanna): only the 2024 rejection and April 2025 rehearing denial were found. No 2026 FERC order or Fifth Circuit ruling was found, so the shipped 'twice' finding was not re-verified beyond the 2025 sources.",
+   "Texas Backup Power Package: the enrolled rule text (16 TAC 25.513) and the facility size limit were not retrieved. Only the mix (natural gas or propane, battery storage, solar) is confirmed in a fetched page.",
+   "NRC Commission votes: none on microreactors in December 2026. The NRC year-end release of 2026-12-23 reports construction permits for Natrium, Long Mott and Clinch River (BWRX-300). These are not microreactors and are dated on the cut-off day, so not filed.",
+   "State microreactor bills: no enactment in January 2027 found. NJ S4878 was introduced and referred to committee on 2026-11-23, with no committee action found. Already shipped in dockets.",
+   "State PUC dockets: no SMR or microreactor filing dated October to December 2026 surfaced for Georgia Power, Duke, Entergy, Indiana (IURC RM 26-01 and RM 26-05 are not SMR-specific), Louisiana or Virginia. Louisiana's August 2026 SMR feasibility fee was postponed to a September 16 vote, with no outcome found, and it falls outside the 90-day window.",
+   "Army Janus: the army.mil vendor selection (Antares, BWXT, General Atomics, Radiant, Westinghouse; installations Bragg, Campbell, Hood, Benning, Drum) is dated 2026-08-26, before the window, and is not filed. Its own text says 'for negotiation', so it is not binding.",
+   "CNSC: no microreactor licence decision in 2026 found. The Darlington BWRX-300 operating licence application (2026-03-25) is a large-reactor matter, not filed.",
+   "Executive orders and DOE or DoD policy dated January 2027: none found in one search.",
+   "CMS categorical waiver QSO-23-11-LSC (ai/diesel group, row 'CMS accepts non-generator emergency power'): the memo text was read from a saved PDF. The shipped claim is consistent with it. Not filed, because confirmation without a date within 60 days is not useful."
+  ]
+ },
+ "checks": [
+  {
+   "id": "check-diesel-texas-backup-power-package-excludes-nuclear-1",
+   "target": "diesel-texas-backup-power-package-excludes-nuclear",
+   "file": "policy",
+   "claim": "Nuclear is not an eligible source, so the one state actively courting nuclear investment has a funded backup-power program a microreactor cannot enter without an administrative or legislative amendment.",
+   "verdict": "confirmed",
+   "evidence": "EnergyChoiceMatters (8 May 2026) reports that the Texas PUC adopted final rules for the Texas Backup Power Package, and that the systems must include natural gas or propane generation, battery storage and solar. The article does not mention nuclear, a facility size limit, or the rule citation 16 TAC 25.513. Canary Media (10 June 2025) describes the same mix and states the program does not specify the mix of those sources. The shipped 'Nuclear is not an eligible source' is a reading from the closed list of named technologies, not a statement found in either fetched page. The rule text would settle it and was not retrieved.",
+   "sources": [
+    {
+     "label": "EnergyChoiceMatters — PUC clarifies TBPP islanding rules (2026-05-08)",
+     "url": "https://www.energychoicematters.com/stories/20260508b.html",
+     "quote": "The systems must include a combination of natural gas or propane generation, battery storage, and solar generation",
+     "status": "fetched"
+    },
+    {
+     "label": "Canary Media — Texas finalizes $1.8 billion for microgrid and backup power (2025-06-10)",
+     "url": "https://www.canarymedia.com/articles/clean-energy/texas-microgrid-funding-backup-power",
+     "quote": "requires solar, batteries, and either fossil gas or propane-fueled generation",
+     "status": "fetched"
+    }
+   ],
+   "agent_verdict": "unsupported",
+   "review": "Main session: the technology mix is confirmed by the row's own source. 'Nuclear is not an eligible source' was an inference from that list, so the row now says nuclear is not on the list, and it quotes the sentence that gives the mix."
+  }
+ ],
+ "dockets": [],
+ "items": []
+}
