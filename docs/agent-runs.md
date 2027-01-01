@@ -1198,3 +1198,19 @@ provision; the White House briefings index (curl-readable) shows December's only
 ## 2026-12-28: daily refresh (Haiku lanes, Opus 5.5 main session)
 
 Watcher and main-session searches empty, so news, politics and applications only. 0 news; 2 corrections: California SB 978 died ("From committee without further action", 11/30/26, Legislature history read in Playwright) and NASA LR-1 now launch-ready by December 2030 (ANS 2026-11-24). 3 applications held (two above band; Los Alamos County belongs with the utilities sector tab). Gates: verify_quotes MISMATCH 0, 158 tests OK. ~457K agent tokens. Run cut short by a usage limit: uat_paths not run, REFRESH.md Learned not updated.
+
+## 2026-12-29: daily refresh (Haiku lanes, Opus 5.5 main session)
+
+Odd day: news, deals, vendors and politics. The watcher found 2 candidates (Kairos Omterra turbines, Vistra-Amazon X-energy 960 MW), both out of band. Main-session searches (late-December microreactor news, the Radiant Part 70 decision, FY2027 NDAA signing) found nothing in band. 0 news, 0 corrections; 1 confirmed (canada-src cancellation, SRC FAQ read verbatim in the browser pane after a 403). Leads held: Antares rebuilding Mark-0 as a non-nuclear test stand (ANS 12-23 roundup, no primary page). Local main had diverged from a rewritten origin/main and was reset. Gates: verify_quotes MISMATCH 0, tests exit 0. ~685K agent tokens. Deploy check exit 0 (a7f2c0a).
+
+## 2026-12-30: daily refresh
+
+Even day: news, politics, deals, vendors, costs and ideas. Applications skipped under the 12-06 rule (no news shipped since its 12-28 run). The watcher found 2 candidates, both out of band; the Federal Register API and the White House's list of 103 bills signed 12-30 held nothing nuclear. The lanes filed 0 items and 1 confirmation (Radiant full power still open). 1 news, 1 correction, both main-session: the Louisiana PSC adopted its LANE rule 4-1 on 2026-10-22, found from a politics-lane absence and read in the Commission's transcript. Gates: verify_quotes MISMATCH 0 (1,214 checked, 201 not in cache), 159 tests OK, uat_paths mean 1.70. ~950K agent tokens. Deploy check exit 0 (a7f2c0a).
+
+## 2026-12-31: daily refresh
+
+Odd day: news, politics, deals and vendors. The watcher found 2 candidates, both out of band. The lanes filed 1 item (Oklo-Lightbridge MOU, dropped: its own prose says it supplies no 1-20 MW reactor), 3 confirmations and 1 upheld correction. 4 news, all main-session: Aalo's test reactor in temporary layup, Antares rebuilding Mark-0 as a non-nuclear test stand, graphite machining equipment for Terra Innovatum, and Aalo's executive hires. 1 correction: the policy row "No battery major has signed a nuclear pairing" missed Energy Vault and NuCube (January 2025); the Aalo-Crusoe timeline and two vendor rows were updated from the same ANS page. Gates: verify_quotes MISMATCH 0 (1,224 checked, 201 not in cache), 159 tests OK, uat_paths mean 1.70. ~675K agent tokens. Deploy check exit 0 (a7f2c0a). PR #53 is 2 days old, so not merged.
+
+## 2027-01-01: daily refresh
+
+Odd day: news, politics, deals and vendors. The watcher found 2 candidates, both out of band; the Federal Register API had nothing on microreactors since 12-28. The lanes filed 0 items and 3 checks: Eielson and Oklo-Switch confirmed, and a Texas Backup Power Package "unsupported" that was overruled, with the row's wording narrowed to what its source says. 1 news, main-session: the Army Corps moved the deadline for the $114.5 million Eielson reactor hookup to January 12, found from a deals-lane absence and confirmed in the SAM.gov amendment history. Gates: verify_quotes MISMATCH 0, 159 tests OK, uat_paths mean 1.71. ~650K agent tokens. Deploy check before the run exit 0 (a7f2c0a).

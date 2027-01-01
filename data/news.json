@@ -1,15 +1,15 @@
 {
   "_meta": {
-    "captured": "2026-12-26",
+    "captured": "2027-01-01",
     "what_this_is": "Dated events in the microreactor market, newest first. Each row says which instrument the event rests on.",
-    "binding_note": "73 of 139 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 66 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
-    "window": "2026-01-05 to 2026-12-23",
+    "binding_note": "75 of 145 items rest on something executed - a signed contract, a filed application, an achieved milestone or a formal regulatory step. The other 70 are selections, letters of intent, memoranda and non-binding term sheets. Both are reported; only one is a commitment.",
+    "window": "2026-01-05 to 2026-12-31",
     "refresh": "New items come from watching six trade and government news feeds and SEC filings. Each one is read against its source document before it goes up, because a headline alone cannot tell a selection from a signed contract."
   },
   "categories": [
     {
       "id": "regulatory",
-      "count": 30
+      "count": 31
     },
     {
       "id": "fuel",
@@ -17,7 +17,7 @@
     },
     {
       "id": "contract",
-      "count": 18
+      "count": 19
     },
     {
       "id": "award",
@@ -28,6 +28,10 @@
       "count": 15
     },
     {
+      "id": "construction",
+      "count": 11
+    },
+    {
       "id": "criticality",
       "count": 9
     },
@@ -36,19 +40,66 @@
       "count": 9
     },
     {
-      "id": "construction",
-      "count": 9
-    },
-    {
       "id": "setback",
-      "count": 5
+      "count": 6
     },
     {
       "id": "personnel",
-      "count": 1
+      "count": 2
     }
   ],
   "items": [
+    {
+      "id": "eielson-hookup-solicitation-extended-2026-12-31",
+      "date": "2026-12-31",
+      "headline": "Army Corps extends bidding to January 12 for the $114.5 million Eielson reactor hookup",
+      "companies": [
+        "U.S. Army Corps of Engineers",
+        "Eielson Air Force Base",
+        "Oklo"
+      ],
+      "category": "contract",
+      "what_happened": "On December 31, 2026 the Army Corps of Engineers gave builders until January 12, 2027 to compete for the job of connecting Eielson Air Force Base in Alaska to its planned microreactor of about 5 MW. The work is estimated at $114.5 million and covers overhead power lines, a steam pipe, a battery system, and controls that let the reactor run with the base's coal plant. The Corps opened the search on December 18. It now plans to choose a builder on February 24 and aims for a first agreement on April 8.",
+      "why_it_matters": "The hookup is a separate job from the reactor, with its own budget and its own risk. The April agreement would pay only for planning, and construction needs approval and money from Congress, where the 2027 defense bill stalled in December. Oklo, the intended reactor owner, has no federal license for the site.",
+      "binding": false,
+      "binding_note": "An open solicitation. No builder has been chosen and no agreement is signed.",
+      "sources": [
+        {
+          "label": "Alaska News — Army Corps gives builders until Jan. 12 to compete for Eielson reactor hookup job (2027-01-01)",
+          "url": "https://alaska.news/c/alaska-news/army-corps-gives-builders-until-jan-12-to-compete-for-eielson-reactor-hookup-job",
+          "quote": "Army Corps gives builders until Jan. 12 to compete for Eielson reactor hookup job",
+          "status": "fetched"
+        },
+        {
+          "label": "Sweetspot — SAM.gov notice W911KB27RWP09, EIE490 Microreactor Synchronization, with amendment history (updated 2026-12-31)",
+          "url": "https://console.sweetspotgov.com/federal-contracts/392df4b2-b872-5c7d-9ffb-24fd11c5a36e",
+          "quote": "Construct infrastructure extensions to deliver nuclear-generated electricity and industrial steam from an SMR initiative",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "terra-innovatum-mersen-machining-2026-12-23",
+      "date": "2026-12-23",
+      "headline": "Graphite machining equipment for Terra Innovatum's SOLO arrives at Mersen's plant in Italy",
+      "companies": [
+        "Terra Innovatum",
+        "Mersen"
+      ],
+      "category": "construction",
+      "what_happened": "On December 23, 2026 Terra Innovatum said new graphite machining equipment had arrived at Mersen's plant in Malonno, Italy. It is expected to speed up production of nuclear-grade graphite parts for SOLO, a 1 MWe reactor. The company still targets a first unit in 2027 and commercial deployments from 2028, subject to regulatory approvals.",
+      "why_it_matters": "This is a supplier step for a reactor that has no NRC construction permit. The release gives no production rate, cost or delivery date for the parts.",
+      "binding": false,
+      "binding_note": "The release describes equipment arriving at a supplier. It announces no new order or contract.",
+      "sources": [
+        {
+          "label": "Terra Innovatum, GlobeNewswire release on Finviz — Terra Innovatum Advances SOLO Manufacturing and Commercialization Readiness with New Graphite Machining Equipment at Mersen Facility (2026-12-23)",
+          "url": "https://finviz.com/news/436215/terra-innovatum-advances-solo-manufacturing-and-commercialization-readiness-with-new-graphite-machining-equipment-at-mersen-facility",
+          "quote": "the arrival of new graphite machining equipment at Mersen’s manufacturing facility in Malonno, Italy",
+          "status": "fetched"
+        }
+      ]
+    },
     {
       "id": "nano-kronos-draft-safety-evaluation-2026-12-23",
       "date": "2026-12-23",
@@ -66,6 +117,48 @@
           "label": "NANO Nuclear release (GlobeNewswire, text on StockTitan): U.S. Nuclear Regulatory Commission Accelerates Safety Review Schedule for University of Illinois Urbana-Champaign's Construction Permit Application for NANO Nuclear's KRONOS MMR (2026-12-23)",
           "url": "https://www.stocktitan.net/news/NNE/u-s-nuclear-regulatory-commission-accelerates-safety-review-schedule-931a5jg6acy2.html",
           "quote": "The NRC completed its draft SE milestone in December 2026, approximately two months ahead of the originally scheduled February 2027 milestone.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "antares-mark-0-test-stand-2026-12-23",
+      "date": "2026-12-23",
+      "headline": "Antares removes Mark-0 from Idaho and rebuilds it as a non-nuclear test stand",
+      "companies": [
+        "Antares Nuclear"
+      ],
+      "category": "construction",
+      "what_happened": "Antares finished low-power physics tests on its Mark-0 reactor in mid-August 2026, then defueled it, the American Nuclear Society reported on December 23, 2026. In October and November it lifted the vessel out of its pit at Idaho National Laboratory, and the reactor has been shipped to the company's headquarters in Torrance, California. Antares is rebuilding it without nuclear fuel to test control systems and train operators for Mark-1, its next test reactor.",
+      "why_it_matters": "Mark-0 will not run as a reactor again under this plan, so Antares' next nuclear operating data has to come from Mark-1, which is designed to run at full power and make electricity.",
+      "binding": false,
+      "binding_note": "A company statement about its test program. No contract is involved.",
+      "sources": [
+        {
+          "label": "American Nuclear Society, Nuclear Newswire — Status check: Where are the RPP reactors today? (2026-12-23)",
+          "url": "https://www.ans.org/news/article-8696/status-check-where-are-the-rpp-reactors-today/",
+          "quote": "We are rebuilding Mark-0 as a nonnuclear hardware-in-the-loop test stand that connects real reactor hardware to our control systems.",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "aalo-ctr-temporary-layup-2026-12-23",
+      "date": "2026-12-23",
+      "headline": "Aalo puts its critical test reactor in temporary layup and skips remaining physics tests",
+      "companies": [
+        "Aalo Atomics"
+      ],
+      "category": "setback",
+      "what_happened": "Aalo has put its Critical Test Reactor at Idaho National Laboratory into a temporary layup, fueled but shut down, the American Nuclear Society reported on December 23, 2026. J.R. Biggs, who runs nuclear operations at Aalo, said the design of the Aalo-X demonstration reactor has moved away from the test reactor's fuel configuration, so finishing the planned tests is worth less. He gave 2027-2028 for the startups of Aalo-X and of Aalo-0, an electrically heated sodium test loop.",
+      "why_it_matters": "Aalo-X is the machine that has to run before a buyer can judge Aalo's power plant. Aalo now gives 2027-2028 for that startup and the test loop's together, and the core that went critical in July differs from the current Aalo-X design.",
+      "binding": false,
+      "binding_note": "A company statement about its test program. No contract is involved.",
+      "sources": [
+        {
+          "label": "American Nuclear Society, Nuclear Newswire — Status check: Where are the RPP reactors today? (2026-12-23)",
+          "url": "https://www.ans.org/news/article-8696/status-check-where-are-the-rpp-reactors-today/",
+          "quote": "we have elected to place CTR into a temporary layup, maintaining the reactor in a fueled, shutdown condition",
           "status": "fetched"
         }
       ]
@@ -224,6 +317,33 @@
           "label": "Radiant — Radiant starts full-power test with criticality (2026-12-16)",
           "url": "https://www.radiantnuclear.com/news/radiant-starts-full-power-test-with-criticality",
           "quote": "Radiant successfully initiated a self-sustaining nuclear chain reaction in Kaleidos using its full commercial fuel load and reactor core",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "aalo-executive-hires-2026-12-15",
+      "date": "2026-12-15",
+      "headline": "Aalo hires a Bloom Energy finance veteran as CFO and an INL startup lead for operations",
+      "companies": [
+        "Aalo Atomics"
+      ],
+      "category": "personnel",
+      "what_happened": "Aalo Atomics named Scott Reynolds as chief financial officer on December 15, 2026, after nearly 20 years at Bloom Energy. The same release lists other executives hired in recent months. Mo Shams, who spent 17 years at the NRC, runs regulatory affairs. J.R. Biggs, who chaired the Joint Test Group for advanced reactor startups at Idaho National Laboratory, runs nuclear operations. Amira Aouni runs deployment and construction.",
+      "why_it_matters": "Reynolds negotiated offtake contracts and raised tax equity and bank debt at Bloom, the same financing a buyer of an Aalo plant would need lined up. The release names no new customer, site or delivery date.",
+      "binding": true,
+      "binding_note": "Completed hires, announced by the company.",
+      "sources": [
+        {
+          "label": "Aalo Atomics, Business Wire release on Morningstar — Aalo Atomics Expands Executive Leadership Team to Speed Commercial Deployment of Nuclear Power Plants (2026-12-15)",
+          "url": "https://www.morningstar.com/news/business-wire/20261215277964/aalo-atomics-expands-executive-leadership-team-to-speed-commercial-deployment-of-nuclear-power-plants",
+          "quote": "today announced several key additions to its executive leadership team, including Chief Financial Officer (CFO) Scott Reynolds",
+          "status": "fetched"
+        },
+        {
+          "label": "Aalo Atomics — Aalo Names Scott Reynolds as Chief Financial Officer (2026)",
+          "url": "https://www.aalo.com/post/aalo-names-scott-reynolds-as-chief-financial-officer",
+          "quote": "Scott Reynolds has been named Aalo's Chief Financial Officer",
           "status": "fetched"
         }
       ]
@@ -1214,6 +1334,35 @@
           "label": "Orrick — NRC Finalizes DOE-to-NRC Licensing Pathway Rulemaking (23 Oct 2026)",
           "url": "https://www.orrick.com/en/Insights/2026/10/NRC-Finalizes-DOE-to-NRC-Licensing-Pathway-Rulemaking-The-Regulatory-Crosswalk-Takes-Shape",
           "quote": "NRC Reviews of Reactor Designs Previously Authorized by U.S. Department of Energy or Department of War",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "lpsc-lane-rule-adopted-2026-10-22",
+      "date": "2026-10-22",
+      "headline": "Louisiana orders its big utilities to study small and micro reactors",
+      "companies": [
+        "Entergy Louisiana",
+        "Cleco Power",
+        "SWEPCO"
+      ],
+      "category": "regulatory",
+      "what_happened": "The Louisiana Public Service Commission voted 4-1 on October 22, 2026 to adopt the Louisiana Advanced Nuclear Exploration rule. It requires the state's investor-owned utilities to take part and lets electric cooperatives join. Each participating utility may spend up to $2 million over three years, and can recover it through base rates only if customers' rates do not rise.",
+      "why_it_matters": "The rule names microreactors and covers feasibility studies, site assessments and early licensing work, so it creates paid study work with utilities. It does not commit any utility to buy a reactor.",
+      "binding": true,
+      "binding_note": "An adopted commission rule. It orders participation in a study program, not a reactor purchase.",
+      "sources": [
+        {
+          "label": "Louisiana Public Service Commission: transcript of October 22, 2026 Open Session (item R-37871)",
+          "url": "https://lpsc.louisiana.gov/docs/transcripts/October-22-2026-BE.pdf",
+          "quote": "rule was to require the IOUs to participate and allow interested electric cooperatives",
+          "status": "fetched"
+        },
+        {
+          "label": "KPLC: Louisiana PSC approves advanced nuclear research program (2026-10-29)",
+          "url": "https://www.kplctv.com/2026/10/29/louisiana-psc-approves-advanced-nuclear-research-program/",
+          "quote": "Entergy is one of the utilities participating in the three-year research program.",
           "status": "fetched"
         }
       ]

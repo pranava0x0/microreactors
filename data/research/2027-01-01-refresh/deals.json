@@ -1,0 +1,63 @@
+{
+  "_meta": {
+    "captured": "2027-01-01",
+    "agent": "deals",
+    "scope": "Deals tab: Type G checks on shipped opportunities rows (not on recently-checked list) and Type N buyer-deal items dated after 2026-12-23 missing from skip/news.json",
+    "angles_run": [
+      "Eielson ANPI: NOITA status, Army Corps grid/steam solicitation date (fetched Alaska News, HigherGov)",
+      "Eielson 2023 contract revocation (historical; superseded by 2025 NOITA, not filed)",
+      "Oklo-Switch master agreement binding status (fetched Switch release)",
+      "ANPI Malmstrom (Westinghouse) selection and timeline (search only)",
+      "ANPI JBSA (Antares) timeline (TPR fetched, no year given; Antares page 404)",
+      "ANPI Buckley (Radiant) status (search only; no post-April 2026 Buckley news found)",
+      "Equinix-Radiant 20-unit preorder site and timing (search only; no site named)",
+      "Last Energy / DP World London Gateway (gov.uk fetched: plan, no date; 2030 target not in fetched page)",
+      "New buyer deals dated 2026-12-24 to 2027-01-01 (four searches: MOU, PPA, LOI, offtake; no in-band microreactor buyer deal found)"
+    ],
+    "absences": [
+      "No new buyer deal (PPA, MOU, LOI, contract or site selection naming a microreactor buyer, site and vendor) dated 2026-12-24 to 2027-01-01 found in search. Vistra/X-energy/Amazon (2026-12-21, 12 Xe-100 SMRs) is full-size SMR and out of band; Radiant-Centrus and Radiant-Standard Nuclear fuel contracts are fuel supply, undated in results, not buyer deals.",
+      "Antares JBSA timeline: the shipped 'deployment targeted 2028 or earlier' was not re-verified. The Antares ANPI page returned 404, the TPR article (2026-04-22) gives no year, and a 2029 'powering assets on the base' remark appears only in a search summary, so it is not filed.",
+      "Last Energy 2030 online target: not in any fetched page. The gov.uk release (2025-09-15) describes a plan with no date. ONR's site-licence aspiration (December 2027) and the NGED 22 MWe grid offer appear only in search summaries.",
+      "Equinix-Radiant facility sites: none named in any source found; an analysis claiming phased 2027-2030 colocation deployment is unconfirmed.",
+      "Malmstrom (Westinghouse eVinci) and Buckley (Radiant) rows: not fetched. Search showed the April 2026 selections unchanged, and no post-April Buckley project news was found.",
+      "Eielson Army Corps solicitation (EIE490): the SAM.gov page returned no content and the tender aggregator was 403. The Alaska News article's header date (2026-12-19) and its body date (2026-12-18) differ by one day; the shipped 2026-12-18 date matches the body.",
+      "Eielson proposal deadline: the Alaska News article gives Jan. 4, 2027, later extended to Jan. 12, 2027. The shipped row does not carry it; it is an addition, not a correction, and is not filed here.",
+      "Oklo-Switch 2026 binding PPAs: none found. Searches returned only the December 2024 announcement and Oklo's Q1 2026 results headline."
+    ]
+  },
+  "checks": [
+    {
+      "id": "check-eielson-1",
+      "target": "eielson",
+      "file": "opportunities",
+      "claim": "NOITA announced 2025-06-11; Army Corps opened bidding for the grid and steam hookup 2026-12-18; Air Force forecasts completion in 2030; Oklo was preparing for NRC pre-application talks as of November 2026",
+      "verdict": "confirmed",
+      "evidence": "Alaska News, published 2026-12-18 per the article's history (header says 2026-12-19), reports the Army Corps of Engineers 'on Friday invited builders to compete for a $114.5 million job connecting Eielson Air Force Base'. Work would run from March 2028 to March 2030 if it goes ahead. The proposal deadline was later extended to Jan. 12, 2027. The 2026-12-18 date matches the article body.",
+      "sources": [
+        {
+          "label": "Alaska News — Army Corps seeks builder to connect Eielson to planned nuclear reactor (2026-12-18)",
+          "url": "https://alaska.news/c/alaska-news/army-corps-seeks-builder-to-connect-eielson-to-planned-nuclear-reactor",
+          "quote": "invited builders to compete for a $114.5 million job connecting Eielson Air Force Base",
+          "status": "fetched"
+        }
+      ]
+    },
+    {
+      "id": "check-oklo-switch-1",
+      "target": "oklo-switch",
+      "file": "opportunities",
+      "claim": "Framework signed 2024-12; individual binding PPAs to follow per project",
+      "verdict": "confirmed",
+      "evidence": "Switch's release, dated 2024-12-18, describes a non-binding Master Power Agreement for 12 GW of Oklo Aurora powerhouse projects through 2044. It says individual binding agreements will be finalized as project milestones are reached. No 2026 binding PPA under the master agreement was found in search.",
+      "sources": [
+        {
+          "label": "Switch — Oklo and Switch form landmark strategic relationship (2024-12-18)",
+          "url": "https://www.switch.com/oklo-and-switch-form-landmark-strategic-relationship/",
+          "quote": "a 12-gigawatts non-binding Master Power Agreement",
+          "status": "fetched"
+        }
+      ]
+    }
+  ],
+  "items": []
+}

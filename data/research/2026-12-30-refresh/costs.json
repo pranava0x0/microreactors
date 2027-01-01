@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "captured": "2026-12-30",
+    "agent": "costs",
+    "scope": "Costs tab: Type G checks on data/costs.json skip keys (capex, learning_curve, archetypes, assumptions, displaced_alternatives, reading; microreactor_lcoe and incentives excluded as confirmed 2026-12-24) and Type N items for dated fuel-supply or financing events after 2026-12-23 not in skip/news.json.",
+    "angles_run": [
+      "Alaska FY2027 PCE final order (per-utility displaced-diesel row): fetched RCA notice U-26-010 (dated 2026-05-01, proposal of 22.11 c/kWh confirmed as 'proposes to adjust'); RCA notice 224914 is a TMG tariff filing, not a PCE base order",
+      "HALEU deliveries and DOE HALEU allocations in late December 2026",
+      "DOE enrichment task orders and contracts in late December 2026 (Centrus, General Matter, Orano, Urenco)",
+      "DOE HALEU allocation round four",
+      "TRISO fuel supply agreements for microreactors in December 2026 (Standard Nuclear, BWXT)",
+      "DOE loan and conditional commitments for nuclear in December 2026",
+      "DOE-Radiant and DOE-NASA HALEU contract signing after the July 2026 conditional commitment",
+      "Microreactor financing rounds around 2026-12-29"
+    ],
+    "absences": [
+      "Alaska FY2027 Power Cost Equalization final order: not found. The shipped row's 22.11 c/kWh is the May 2026 proposal, and the per-utility FY2024 appendix that the row calls definitive has not been checked against a FY2027 order. No check emitted because no fetched page states the final status within the window.",
+      "HALEU deliveries for microreactor fuel dated 2026-12-24 to 2026-12-30: none found. Latest found: Standard Nuclear feedstock (early January 2026 announcement), NNSA Japan shipment (May 2026).",
+      "DOE enrichment task orders or contracts dated after 2026-12-23: none found. Latest found: Centrus HALEU contract (ANS 2026-07-06); DOE $2.7B task orders (January 2026, already shipped).",
+      "DOE HALEU allocation round four: none found. Round three (NASA and Radiant, DOE 2026-07-23) is a conditional commitment; the contracting step is still pending in sources found.",
+      "TRISO fuel supply agreements for microreactors dated late December 2026: none found. Latest found: Standard Nuclear and Antares (August 2026), BWXT and Antares (2026-10-27).",
+      "DOE loans or conditional commitments for nuclear dated late December 2026: none found. Latest found: Constellation uprates loan (2026-10-27), AP1000 supply-chain loans (2026-06-23); neither is a microreactor fuel or financing event in the window.",
+      "DOE-Radiant and DOE-NASA HALEU contract signing: not found; no source reports the contracts signed.",
+      "Microreactor financing rounds around 2026-12-29: none found. Results were 2025 rounds (Antares, Last Energy, Radiant).",
+      "NuCube Energy / Launch Two business combination: a leads-file item in the news lane, not checked here. Not a fuel or financing event found in this pass."
+    ]
+  },
+  "checks": [],
+  "items": []
+}

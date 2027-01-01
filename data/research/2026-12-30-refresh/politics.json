@@ -1,0 +1,75 @@
+{
+ "_meta": {
+  "captured": "2026-12-30",
+  "agent": "politics",
+  "scope": "Rules and deal design tab: politics and regulation. Type G checks on non-licensing policy.json rows (diesel excluding California, batteries, interconnection, ai); Type F dockets not in skip/dockets.json filed or decided in the last 90 days; Type N items after 2026-12-23 (Congress, NRC, DOE/DoD/Army, state laws, international regulators).",
+  "angles_run": [
+   "FY2027 NDAA nuclear and microreactor provisions (Congress status, December 2026)",
+   "NRC Commission votes and Part 57 microreactor rule status (December 2026)",
+   "State PUC and utility filings naming SMRs or microreactors (last 90 days)",
+   "Texas Backup Power Package Program eligibility (check of diesel row)",
+   "Louisiana PSC nuclear tariff proceeding (docket scan)",
+   "Army Janus and Air Force ANPI policy (late December 2026)",
+   "State laws signed or enacted on advanced nuclear (late December 2026)",
+   "Project Prometheus DOE award status (check of ai row)",
+   "FY2027 Energy and Water appropriations (DOE microreactor lines)",
+   "CNSC microreactor licence decisions (December 2026)",
+   "Utility IRPs filed November 2026 naming SMRs (docket scan)",
+   "ONR generic design assessment decisions (December 2026)",
+   "Federal Register NRC and DOE reactor notices (December 28-29, 2026)",
+   "APS 2026 IRP and Arizona SMR siting study (docket scan)",
+   "Colorado PUC Pueblo SMR proceeding (docket scan)",
+   "Governor signings of advanced nuclear laws (December 2026)",
+   "Texas TBPP adopted rule 16 TAC 25.513 (primary Texas Register text, check verification)"
+  ],
+  "absences": [
+   "No dated political or regulatory event after 2026-12-23 was found in any angle: no items filed. The window is the holiday week and the search index returned nothing dated 2026-12-24 to 2026-12-30 on NRC, DOE, DoD, Congress, state governors or international regulators.",
+   "FY2027 NDAA (H.R. 8800 / S. 4784): S&P Global, dated 2026-12-22, reports Congress ended its final scheduled 2026 business without passing the defense authorization bill. Its date is before the 2026-12-23 cutoff, so not filed. The House Armed Services Committee text carries the Harrigan transportable-microreactor amendment; no floor passage by either chamber was found.",
+   "NRC Part 57 final rule: no December 2026 Commission vote or Federal Register notice found. The Oct 2026 ANS report says Part 57 is not yet final. Part 57 is the licensing group, which this run does not check.",
+   "FY2027 Energy and Water appropriations: House subcommittee (2026-05-15) and full committee (2026-05-20) approved; Senate draft dated July 2026. No enactment or microreactor line item was confirmed.",
+   "Louisiana PSC nuclear tariff (20-cent monthly fee for SMR and microreactor feasibility work): vote postponed from 2026-08-12 to a 2026-09-16 meeting. Outcome not found. Decision and filing both predate the 90-day window, so not filed as a docket.",
+   "Texas Backup Power Package (16 TAC 25.513): adopted May 2026 per trade press (EnergyChoiceMatters, 2026-05-08, quoting the mix sentence). The Texas Register primary page was not retrievable (404 on the archive URL), so no check was written. A confirmed verdict needs a primary or recent page.",
+   "Project Prometheus (DOE Genesis Mission, $60M Phase II): sources still describe the award as subject to negotiation and appropriations; no completed action found. Not filed.",
+   "Canadian CNSC: no microreactor licence decision in December 2026. Global First Power MMR review is listed as paused on the CNSC page.",
+   "UK ONR: no advanced modular reactor decision dated December 2026. Generic design assessment milestones found were undated.",
+   "Army Janus and Air Force ANPI: no late-December 2026 policy announcement found; the latest coverage is April 2026.",
+   "State legislation: no microreactor bill signed in late December 2026 found. California AB 2647 and New Jersey S4849/S4878 are already on the skip list.",
+   "State PUC and utility dockets filed or decided in the last 90 days naming SMRs or microreactors: none new beyond skip/dockets.json. Checked Arizona APS 2026 IRP (filed 2026-11-02; sources name nuclear exploration generically, not SMRs or microreactors); Colorado PUC Pueblo SMR study (no docket found); Minnesota Xcel IRP docket 26-212 (planned November 2026 filing, not confirmed as naming SMRs).",
+   "Federal Register: no NRC or DOE reactor notice found for 2026-12-28 or 2026-12-29."
+  ],
+  "main_session_note": "The lane left the Louisiana PSC vote as an absence. The main session read the Commission's October 22, 2026 transcript (roll call: Francis, Coussan, Campbell, Skrmetta yes; Lewis no), filed this item and corrected dockets/lpsc-lane-microreactor-vendor-directive-2026 by hand. The final order text itself was not opened."
+ },
+ "checks": [],
+ "dockets": [],
+ "items": [
+  {
+   "id": "lpsc-lane-rule-adopted-2026-10-22",
+   "date": "2026-10-22",
+   "headline": "Louisiana orders its big utilities to study small and micro reactors",
+   "companies": [
+    "Entergy Louisiana",
+    "Cleco Power",
+    "SWEPCO"
+   ],
+   "category": "regulatory",
+   "what_happened": "The Louisiana Public Service Commission voted 4-1 on October 22, 2026 to adopt the Louisiana Advanced Nuclear Exploration rule. It requires the state's investor-owned utilities to take part and lets electric cooperatives join. Each participating utility may spend up to $2 million over three years, and can recover it through base rates only if customers' rates do not rise.",
+   "why_it_matters": "The rule names microreactors and covers feasibility studies, site assessments and early licensing work, so it creates paid study work with utilities. It does not commit any utility to buy a reactor.",
+   "binding": true,
+   "binding_note": "An adopted commission rule. It orders participation in a study program, not a reactor purchase.",
+   "sources": [
+    {
+     "label": "Louisiana Public Service Commission: transcript of October 22, 2026 Open Session (item R-37871)",
+     "url": "https://lpsc.louisiana.gov/docs/transcripts/October-22-2026-BE.pdf",
+     "quote": "rule was to require the IOUs to participate and allow interested electric cooperatives",
+     "status": "fetched"
+    },
+    {
+     "label": "KPLC: Louisiana PSC approves advanced nuclear research program (2026-10-29)",
+     "url": "https://www.kplctv.com/2026/10/29/louisiana-psc-approves-advanced-nuclear-research-program/",
+     "quote": "Entergy is one of the utilities participating in the three-year research program.",
+     "status": "fetched"
+    }
+   ]
+  }
+ ]
+}

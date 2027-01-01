@@ -85,12 +85,12 @@
           "name": "Texas Backup Power Package Program excludes nuclear",
           "status": "enacted",
           "kind": "enacted",
-          "mechanism": "The $1.8B program (16 TAC §25.513, adopted May 2026) funds critical facilities under 2.5 MW to install a hybrid backup package, but fixes the technology mix to natural gas or propane generation, battery storage and solar. Nuclear is not an eligible source, so the one state actively courting nuclear investment has a funded backup-power program a microreactor cannot enter without an administrative or legislative amendment.",
+          "mechanism": "The $1.8B program (16 TAC §25.513, adopted May 2026) funds critical facilities under 2.5 MW to install a hybrid backup package, but fixes the technology mix to natural gas or propane generation, battery storage and solar. Nuclear is not on that list, so the one state actively courting nuclear investment has a funded backup-power program a microreactor cannot enter without an administrative or legislative amendment.",
           "sources": [
             {
               "label": "EnergyChoiceMatters — PUC clarifies TBPP islanding rules",
               "url": "https://www.energychoicematters.com/stories/20260508b.html",
-              "quote": "must not export power to the electric grid",
+              "quote": "The systems must include a combination of natural gas or propane generation, battery storage, and solar generation",
               "status": "fetched"
             },
             {
@@ -247,15 +247,27 @@
           ]
         },
         {
-          "name": "No battery major has signed a nuclear pairing",
+          "name": "One battery company has announced a nuclear pairing",
           "status": "finding",
           "kind": "finding",
-          "mechanism": "Targeted searches for Tesla Megapack, Fluence and Form Energy each paired with a nuclear developer found no signed partnership as of this capture. Even Equinix's string of reactor agreements reports no contracted battery component. Form Energy's iron-air pilots at two retiring coal sites are a siting-reuse story, and the closest adjacency found. The pairing exists in labs, vendor decks and papers; the commercial offer does not yet bundle it, which is an open first-mover slot rather than a settled market.",
+          "mechanism": "Energy Vault, which builds grid batteries, announced a partnership with NuCube Energy in January 2025 to pair its B-VAULT batteries and control software with NuCube's NuSun microreactors for data centers. Neither source names a site, a customer or a price. Targeted searches for Tesla Megapack, Fluence and Form Energy each paired with a nuclear developer found no signed partnership. Even Equinix's string of reactor agreements reports no contracted battery component. Form Energy's iron-air pilots at two retiring coal sites are a siting-reuse story. These searches found no reactor-plus-battery product on sale, so the first-mover slot looks open.",
           "sources": [
             {
               "label": "World Nuclear News — Equinix's SMR and microreactor agreements",
               "url": "https://www.world-nuclear-news.org/articles/equinix-signs-further-agreements-with-smr-developers",
               "quote": "twenty 1 MWe Kaleidos high-temperature gas-cooled portable microreactors",
+              "status": "fetched"
+            },
+            {
+              "label": "Energy Vault — NuCube project page (announced January 2025)",
+              "url": "https://www.energyvault.com/projects/nucube",
+              "quote": "Energy Vault and NuCube Energy have announced a strategic partnership to advance the deployment of NuSun",
+              "status": "fetched"
+            },
+            {
+              "label": "ESS News — Energy Vault inks deal to use batteries to store excess nuclear energy (2025-01-16)",
+              "url": "https://www.ess-news.com/2025/01/16/energy-vault-inks-deal-to-use-batteries-to-store-excess-nuclear-energy/",
+              "quote": "Energy Vault has announced a strategic partnership with nuclear energy company NuCube Energy",
               "status": "fetched"
             }
           ]

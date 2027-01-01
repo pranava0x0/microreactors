@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "captured": "2027-01-01",
+    "agent": "vendors",
+    "scope": "Vendors tab: Type G checks on shipped vendor rows (excluding recently-checked antares, radiant, aalo-x) and Type N items for vendor milestones dated after 2026-12-23 not in skip/news.json, including 1-20 MWe vendors not in the table.",
+    "angles_run": [
+      "new-vendor milestones after 2026-12-23: Deployable Energy, Last Energy, NANO Nuclear ZEUS, Steady Energy, Natura, Terra Innovatum",
+      "Valar Ward 250 post-2026-12-17 news",
+      "Oklo Aurora-INL schedule (first_delivery_target vs Q3 call)",
+      "eVinci DOME slot and NRIC 2027 round",
+      "General Atomics GA-TES Janus status",
+      "BWXT BANR Janus status"
+    ],
+    "absences": [
+      "No vendor milestone dated 2026-12-24 to 2027-01-01 found for Deployable Energy, Last Energy, NANO Nuclear ZEUS, Steady Energy, Natura or Terra Innovatum. Steady Energy returned no results for LOKI at all.",
+      "Last Energy PWR-5 pilot: the WNN article dated 2026-10-08 reports DOE approval of the Documented Safety Analysis, but gives no approval date, so it is not a dated item. The earlier Preliminary Documented Safety Analysis is dated only to May 2026 in that article.",
+      "Oklo Aurora-INL first_delivery_target (2028-2029): a Nasdaq/Zacks summary gives late 2027 to early 2028, but the fetch of that page timed out and the summary is secondary, so no check was written.",
+      "Valar Ward 250: a search summary cites a $1 billion round and a Utah 456-reactor campus; the round is single-sourced and the campus is already reflected in the shipped row, so neither was filed.",
+      "Steady Energy: no LOKI milestone found in search. Natura MSR-1: no December 2026 milestone found; the FLiBe salt delivery (2026-09-18) is older than the window.",
+      "Deployable Energy: the DOME full-power test is scheduled for 2027 per the INL release of 2026-09-30; no December 2026 event found.",
+      "Blue Energy: out of band per skip/web-leads.md, not searched.",
+      "Antares, Radiant and Aalo-X were not checked: listed in skip/recently-checked.md."
+    ]
+  },
+  "checks": [],
+  "items": []
+}
